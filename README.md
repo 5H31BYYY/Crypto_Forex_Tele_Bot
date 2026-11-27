@@ -25,7 +25,7 @@ Automated Telegram news alert bot for **Crypto** and **Forex**, powered by **Git
 .
 ├── .github/workflows/
 │   ├── news-alert.yml      # Cron every 15 minutes (*/15 * * * *)
-│   └── daily-digest.yml    # Daily summary at 01:00 UTC (08:00 AM UTC+7)
+│   └── daily-digest.yml    # Daily summary at 00:00 UTC (07:00 AM UTC+7)
 ├── data/
 │   └── state.json          # Persisted seen IDs, 24h digest buffer, FF cache
 ├── tests/
@@ -91,7 +91,7 @@ Under **Settings -> Secrets and variables -> Actions -> Variables**, you can opt
 | `MAX_ALERTS_PER_RUN` | `10` | Max breaking alerts sent per 15-minute cycle |
 | `DIGEST_MAX_ITEMS_PER_CATEGORY` | `10` | Max Crypto headlines & max Forex headlines in the Daily Digest |
 
-To change the **Daily Digest time**, edit the `cron:` line in `.github/workflows/daily-digest.yml` (GitHub Actions cron uses **UTC**, so `0 1 * * *` = 08:00 AM UTC+7).
+To change the **Daily Digest time**, edit the `cron:` line in `.github/workflows/daily-digest.yml` (GitHub Actions cron uses **UTC**, so `0 0 * * *` = 07:00 AM UTC+7).
 
 ---
 
