@@ -1,0 +1,73 @@
+name: Daily Crypto & Forex Digest
+
+on:
+  schedule:
+    # Runs once daily at 01:00 UTC (08:00 AM UTC+7). Adjust to your preferred UTC hour.
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      force_digest:
+        description: 'Force send even if digest was already sent today'
+        required: false
+        default: true
+        type: boolean
+      dry_run:
+        description: 'Dry run (print digest to logs without sending to Telegram)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crypto-forex-tele-bot
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Send Daily Crypto & Forex Digest
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+          BOT_TIMEZONE: ${{ vars.BOT_TIMEZONE || 'UTC+7' }}
+          FF_IMPACTS: ${{ vars.FF_IMPACTS || 'High,Medium' }}
+          DIGEST_MAX_ITEMS_PER_CATEGORY: ${{ vars.DIGEST_MAX_ITEMS_PER_CATEGORY || '10' }}
+        run: |
+          FLAGS="--mode digest"
+          if [ "${{ inputs.force_digest }}" = "true" ]; then
+            FLAGS="$FLAGS --force-digest"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            FLAGS="$FLAGS --dry-run"
+          fi
+          python bot.py $FLAGS
+
+      - name: Commit and push updated state
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: record daily digest state [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
