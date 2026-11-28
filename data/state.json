@@ -922,58 +922,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Goldman Sachs sees EUR/USD recovering toward 1.12 by year-end"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1195b6dca8545347e883084f",
-      "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-      "previous": "",
-      "published_at": "2026-11-27T10:00:00+00:00",
-      "source": "CoinDesk",
-      "summary": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%.",
-      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years."
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "773d59f48df6cae3d0e72d0e",
-      "link": "https://www.investing.com/news/economic-indicators/france-gdp-drops-02-in-q3-as-exports-fall-sharply-93CH-5053205",
-      "previous": "",
-      "published_at": "2026-11-27T09:56:44+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "France GDP drops 0.2% in Q3 as exports fall sharply"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "83a2440cf04a6831a8f17d52",
-      "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-      "previous": "",
-      "published_at": "2026-11-27T09:49:55+00:00",
-      "source": "CoinDesk",
-      "summary": "U.S. equity futures extended Wednesday’s rebound after markets closed for Thanksgiving, with AI infrastructure stocks leading premarket gains.",
-      "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "92b94ed2b3a416191e796f9b",
-      "link": "https://www.investing.com/news/economic-indicators/germanys-employment-falls-05-yearonyear-in-october-2026-5053193",
-      "previous": "",
-      "published_at": "2026-11-27T09:49:26+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Germany’s employment falls 0.5% year-on-year in October"
     }
   ],
   "ff_cache": {
