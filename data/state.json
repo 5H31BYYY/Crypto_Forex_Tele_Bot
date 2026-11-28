@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "046c126c75bb2b25c3dd1eea",
+      "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
+      "previous": "",
+      "published_at": "2026-11-27T18:13:45+00:00",
+      "source": "The Block",
+      "summary": "Bitcoin needs USDT supply to start growing again for a sustained price recovery, according to CryptoQuant.",
+      "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -649,71 +662,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Binance lifts withdrawal suspension after $6.3 billion crypto heist"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "44447fbbd287c84b5b673a4e",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUc4WG9ENXhCb3pYbkROeHlGUFFQRWVhYzFienJfUDJxSmdJbUsxYjMyVldjMm44ZFNrWW1IVmhvUVBDd3d0ek1fSUpySzgzc19sdE5iZkNBRU5NdmVzaWdRUExsU2pmRVFpbnJBakI3eVdjalhNanVEa3RUZmg0cW5USEE4cWo1Z1psb3otY05ScUpJcG13X1NuSWdfQU1uY0EzTTB3?oc=5",
-      "previous": "",
-      "published_at": "2026-11-26T17:45:38+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Canadian dollar edges lower as investors await key GDP data"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "14116ba24d3fd5ba11234442",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-26T17:43:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "European stocks end higher on easing tariff fears, ECB leadership continuity"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5b344ddec33b1e8c8f73c414",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
-      "previous": "",
-      "published_at": "2026-11-26T17:32:00+00:00",
-      "source": "The Block",
-      "summary": "The Cash Leg Moves Onchain An onchain trade requires both the tokenized asset itself and an onchain payment that clears it. Most of this year’s progress has been focused on the asset. Last week bank money started to move onchain too. Last...",
-      "title": "Tokenized Anthropic Holders Doubled in 3 Days"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d6c4184f2bb64ee86d8c3380",
-      "link": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-      "previous": "",
-      "published_at": "2026-11-26T17:30:00+00:00",
-      "source": "CoinDesk",
-      "summary": "A Bitcoin Core contributor found that the wallet's habit of resending stuck payments lets anyone link an address to the computer watching it, for under 35 cents.",
-      "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5d66980d5d935dbb3eee3643",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHhmUFduZ0tRbWFBQ2xIRmtIZDU0S012anU5bEx3SGVzOXVmV1JkNGxIZkNXV0RYTWJlNEVqUTFoS0tnQ1QtcXI0bVlJT25XQ1Y4TFZvczVTbTFPWTc3eUF6MzF6M0swR3JYTGR0ZjNwZVhhb2dWUjNBSjBod1ZfWU4zajFXMnBYUU1YY3pNQXNDWlRQa2VILWVJc25tcnJpV3ljRW95RjViUXM?oc=5",
-      "previous": "",
-      "published_at": "2026-11-26T17:09:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Mexico urges Asian trade partners to crack down on tariff dodging"
     }
   ],
   "ff_cache": {
@@ -953,12 +901,13 @@
         "title": "Tokyo Core CPI y/y"
       }
     ],
-    "fetched_at": "2026-11-27T17:04:10.924535+00:00"
+    "fetched_at": "2026-11-28T00:22:43.217217+00:00"
   },
   "last_digest_date": "",
   "seen_ids": {
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
+    "046c126c75bb2b25c3dd1eea": "2026-11-28T00:22:43.217217+00:00",
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
     "1195b6dca8545347e883084f": "2026-11-27T17:04:10.924535+00:00",
     "11ee37508184ee51e30a9e3e": "2026-11-27T17:04:10.924535+00:00",
@@ -1051,6 +1000,7 @@
     "9e46395c5b909f4a": "2026-11-27T17:04:10.924535+00:00",
     "a529202fc756a65a": "2026-11-27T17:04:10.924535+00:00",
     "a5b8a1bc61274f76": "2026-11-27T17:04:10.924535+00:00",
+    "ad7ddef6a1d5f9b1": "2026-11-28T00:22:43.217217+00:00",
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
     "c00b73578c06bcbf": "2026-11-27T17:04:10.924535+00:00",
     "c572d78ccd6811ed": "2026-11-27T17:04:10.924535+00:00",
