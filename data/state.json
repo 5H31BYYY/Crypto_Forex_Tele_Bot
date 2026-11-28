@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9f36388ce072d704f35e9ded",
+      "link": "https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+      "previous": "",
+      "published_at": "2026-11-28T18:25:35+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Trump-backed World Liberty crypto token plunges 50% amid Binance scrutiny"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -38,6 +51,19 @@
       "source": "CoinDesk",
       "summary": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "04f1d7d6b32e3cb76b3831bf",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
+      "previous": "",
+      "published_at": "2026-11-28T15:22:08+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "India markets regulator considering platform for trading pre-IPO shares"
     },
     {
       "category": "crypto",
@@ -753,45 +779,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "India central bank cuts reserve ratio maintenance to 90% from 99%"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "81c198f32a7a4a5abecc3563",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmMyRk93emxjM0lZb0Y2MkttZVFNV0tKOGR0UlRhbV9fWFRNRjBhdVVyUXM2ZU94YjFuQmVLTkZjYUlGOF80eTFGaGduZnRLX3NKRTFHTXMxSDFWZ3BQNW84WHFPdGIzdExyN1JMZXNmV0swbVp2TGZLQlNHc1JkWHJxTTI2bUFwOURwVFQwcFFHQmtqcXBKUEtLdEFzMnkta2RlZUNlOUs2OW9pT1daLWlzb0d5a0RuRXc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-27T12:29:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Foreign investors to gain wider access to Indian commodity markets from June 2027"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9a8b53a8629697551a4fce6b",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUh5OURIMC1MRmNIM3pMa2ZMUnBhZjl4TjRVUWl6QTg4Mk9FdXluQWVubzNSOUNMUmROMGdnWGp2Wlp3Y1NxdFdaQ0tubFFoZTVlS3hydlBkcDJUWURvLVZKamppQTlvSm8yYkV0NE5rRlp6TVUtSzNsOUtGYUJtR1pWMl94TjA5UFRta3lPVldBaGtxQm95Wng2UVlwckszVVhaTHFYQ044cjNPQUE?oc=5",
-      "previous": "",
-      "published_at": "2026-11-27T12:25:44+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Global diesel market to run into deficit in second quarter of 2027"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "673a946b8b6c2d18cf365894",
-      "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "previous": "",
-      "published_at": "2026-11-27T12:16:07+00:00",
-      "source": "CoinDesk",
-      "summary": "Your day-ahead look for Nov. 27, 2026",
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13."
     }
   ],
   "ff_cache": {
@@ -1039,6 +1026,7 @@
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
     "046c126c75bb2b25c3dd1eea": "2026-11-28T00:22:43.217217+00:00",
+    "04f1d7d6b32e3cb76b3831bf": "2026-11-28T18:30:36.819948+00:00",
     "099555db6b6ebfc2e5fbb7d4": "2026-11-28T08:16:46.503039+00:00",
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
     "0a2791454683dadc1ffdbc00": "2026-11-28T12:18:37.946202+00:00",
@@ -1102,6 +1090,7 @@
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
     "9bb8cd11c050bd8ea5cd0647": "2026-11-27T17:04:10.924535+00:00",
+    "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
     "aa03fb8804afc40b4c1c95c8": "2026-11-27T17:04:10.924535+00:00",
     "ab6a627817d69d2847d687f0": "2026-11-27T17:04:10.924535+00:00",
@@ -1143,6 +1132,7 @@
     "162ab8cda6840519": "2026-11-27T17:04:10.924535+00:00",
     "16487608787d7128": "2026-11-27T17:04:10.924535+00:00",
     "1730225d0a54681e": "2026-11-27T17:04:10.924535+00:00",
+    "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
     "1d4109774bd633ed": "2026-11-28T14:30:37.621047+00:00",
     "1d7efa057c0b0cf7": "2026-11-27T17:04:10.924535+00:00",
@@ -1236,6 +1226,7 @@
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
     "fbd82ce5a72eec4f": "2026-11-27T17:04:10.924535+00:00",
-    "fd01638d40c79ab2": "2026-11-27T17:04:10.924535+00:00"
+    "fd01638d40c79ab2": "2026-11-27T17:04:10.924535+00:00",
+    "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00"
   }
 }
