@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "9222598a7e56f25d509834c1",
+      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "previous": "",
+      "published_at": "2026-11-28T16:01:54+00:00",
+      "source": "CoinDesk",
+      "summary": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a95ba35670bd00e14b0ccdce",
       "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
       "previous": "",
@@ -909,19 +922,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Dollar drifts lower in holiday-thinned trade, set to snap 4-wk winning streak"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4fd63d65bbe2433d8536a36b",
-      "link": "https://www.investing.com/news/forex-news/goldman-sachs-sees-eurusd-recovering-toward-112-by-yearend-93CH-5053234",
-      "previous": "",
-      "published_at": "2026-11-27T10:01:37+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Goldman Sachs sees EUR/USD recovering toward 1.12 by year-end"
     }
   ],
   "ff_cache": {
@@ -1225,6 +1225,7 @@
     "8f304e93b54e696a1a8b6806": "2026-11-27T17:04:10.924535+00:00",
     "918ae7ab5ec105e4fb350543": "2026-11-28T12:18:37.946202+00:00",
     "91b53179e470df627a019b2d": "2026-11-27T17:04:10.924535+00:00",
+    "9222598a7e56f25d509834c1": "2026-11-28T16:15:26.084831+00:00",
     "92b94ed2b3a416191e796f9b": "2026-11-27T17:04:10.924535+00:00",
     "92ed222f8e6d917b22d4cb40": "2026-11-28T12:30:12.941285+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
@@ -1350,6 +1351,7 @@
     "de38cd6fc6aaf141": "2026-11-28T12:30:12.941285+00:00",
     "e2cad52c96d0223f": "2026-11-27T17:04:10.924535+00:00",
     "e50dc06be006ca02": "2026-11-27T17:04:10.924535+00:00",
+    "e7820a37b68d08cb": "2026-11-28T16:15:26.084831+00:00",
     "e83ece3d8e89f855": "2026-11-27T17:04:10.924535+00:00",
     "ebac52b7a9e02a07": "2026-11-28T12:30:12.941285+00:00",
     "edf244b56fffee26": "2026-11-27T17:04:10.924535+00:00",
