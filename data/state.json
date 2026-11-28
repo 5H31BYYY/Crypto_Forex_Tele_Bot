@@ -818,19 +818,6 @@
       "source": "CoinDesk",
       "summary": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
       "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "09b52cfdfdc07799dc1e744f",
-      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "previous": "",
-      "published_at": "2026-11-27T11:34:37+00:00",
-      "source": "CoinDesk",
-      "summary": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting"
     }
   ],
   "ff_cache": {
@@ -1070,7 +1057,7 @@
         "title": "Tokyo Core CPI y/y"
       }
     ],
-    "fetched_at": "2026-11-28T16:45:26.700180+00:00"
+    "fetched_at": "2026-11-28T17:45:28.710338+00:00"
   },
   "last_digest_date": "2026-11-28",
   "seen_ids": {
