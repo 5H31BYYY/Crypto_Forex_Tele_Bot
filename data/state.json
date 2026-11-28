@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "dbde53e4318988e6bd4e41df",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "previous": "",
+      "published_at": "2026-11-28T19:06:11+00:00",
+      "source": "CoinDesk",
+      "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "9f36388ce072d704f35e9ded",
       "link": "https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
       "previous": "",
@@ -285,6 +298,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold’s bad year is getting worse. Why its price keeps falling"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "aa47bbf248593e1bea63d725",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RekZvVTFXTjA2S2ljYTJoWlVPRWEwSnA3d05uVG5fRGY0TXFGclhDUVFCZ2pWMS1QdENsb0VlaTdOWHhQQW9mZDhMemhhNG8zRDg1Vkl6YWlCb3Bodlg3M0ZDdUkxTk0?oc=5",
+      "previous": "",
+      "published_at": "2026-11-27T22:12:12+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week"
     },
     {
       "category": "forex",
@@ -727,19 +753,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "ECB may have to raise rates further as inflation stays above 3%"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ef406142412177b1fbf7871d",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYi1jdVlSZFB3ZmtjSjhqWnNSQk5FTUVkR0pCbW5uTklLZlpGd3BQTTdxVWNDdVRwSnRJSGRzTFRadnljdHN6V09SNmJsNHZtQlF1U2pJbm10a3RJTE5ORGtSVmpsSmZhRDVaVF9Dd0tqMm1mV1NNMDNoemhVbE9pU2ZBVnZTaHE2d1RONTBvamFNNnVGd0Zj0gGXAUFVX3lxTE9iLWN1WVJkUHdma2NKOGpac1JCTkVNRWRHSkJtbm5OSUtmWkZ3cFBNN3FVY0N1VHBKdElIZHNMVFp2eWN0c3pXT1I2Ymw0dm1CUXVTaklubXRrdElMTk5Ea1JWamxKZmFENVpUX0N3S2oybWZXU00wM2h6aFVsT2lTZkFWdlNocTZ3VE41MG9qYU02dUZ3RmM?oc=5",
-      "previous": "",
-      "published_at": "2026-11-27T13:11:26+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "ECB's Nagel: We Expect Inflation Durably Above 3% In 2027"
     }
   ],
   "ff_cache": {
@@ -1054,6 +1067,7 @@
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
     "aa03fb8804afc40b4c1c95c8": "2026-11-27T17:04:10.924535+00:00",
+    "aa47bbf248593e1bea63d725": "2026-11-28T19:15:34.271835+00:00",
     "ab6a627817d69d2847d687f0": "2026-11-27T17:04:10.924535+00:00",
     "ac0fce7d3f7af14eb720310a": "2026-11-27T17:04:10.924535+00:00",
     "af3f49c716f2bb20c13830ce": "2026-11-27T17:04:10.924535+00:00",
@@ -1069,6 +1083,7 @@
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
     "d9b1d326b2d6442e08d30cae": "2026-11-27T17:04:10.924535+00:00",
     "db401e669dce75a0e8a2e1d1": "2026-11-28T12:18:37.946202+00:00",
+    "dbde53e4318988e6bd4e41df": "2026-11-28T19:15:34.271835+00:00",
     "e095592c1d2a3a74afe6b996": "2026-11-28T08:16:46.503039+00:00",
     "e0f9ebaa9f7384e4b94755c3": "2026-11-28T12:30:12.941285+00:00",
     "e282611a15ddf2797646500f": "2026-11-28T12:30:12.941285+00:00",
@@ -1088,6 +1103,7 @@
   },
   "seen_titles": {
     "0992f2558f028491": "2026-11-27T17:04:10.924535+00:00",
+    "0da7b7e8b85cb32e": "2026-11-28T19:15:34.271835+00:00",
     "0e860c914ad0394e": "2026-11-27T17:04:10.924535+00:00",
     "15470f2f6968e2ae": "2026-11-28T13:15:27.546430+00:00",
     "162ab8cda6840519": "2026-11-27T17:04:10.924535+00:00",
@@ -1095,6 +1111,7 @@
     "1730225d0a54681e": "2026-11-27T17:04:10.924535+00:00",
     "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
+    "1cb10ef03a7953e7": "2026-11-28T19:15:34.271835+00:00",
     "1d4109774bd633ed": "2026-11-28T14:30:37.621047+00:00",
     "1d7efa057c0b0cf7": "2026-11-27T17:04:10.924535+00:00",
     "23679453651d0ca6": "2026-11-28T12:30:12.941285+00:00",
