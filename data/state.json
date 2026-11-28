@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d1c41ac4a89646eed1a01adb",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "previous": "",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "source": "CoinDesk",
+      "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it."
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "b909a722f8012e6b622d914a",
       "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
       "previous": "",
@@ -909,19 +922,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Germany’s employment falls 0.5% year-on-year in October"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "317838fad5beea2fa387b472",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-      "previous": "",
-      "published_at": "2026-11-27T07:51:14+00:00",
-      "source": "The Block",
-      "summary": "Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegotá.",
-      "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15"
     }
   ],
   "ff_cache": {
@@ -1238,6 +1238,7 @@
     "c227b5aa4a7181774013fcbf": "2026-11-27T17:04:10.924535+00:00",
     "c5f4f2e5acd222dba0b05e43": "2026-11-28T12:18:37.946202+00:00",
     "ca43f527b6d28f22bdf9fdeb": "2026-11-27T17:04:10.924535+00:00",
+    "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
     "d6c4184f2bb64ee86d8c3380": "2026-11-27T17:04:10.924535+00:00",
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
     "d9b1d326b2d6442e08d30cae": "2026-11-27T17:04:10.924535+00:00",
@@ -1332,6 +1333,7 @@
     "c57442dedc38d80d": "2026-11-27T17:04:10.924535+00:00",
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
+    "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
