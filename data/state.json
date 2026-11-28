@@ -584,32 +584,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "US inflation has shoppers hunting for value. That bodes well for Black Friday"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "84dcf4706d66662903e986c1",
-      "link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
-      "previous": "",
-      "published_at": "2026-11-27T15:00:21+00:00",
-      "source": "The Block",
-      "summary": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.",
-      "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c227b5aa4a7181774013fcbf",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-recovers-to-615k-set-for-first-positive-week-in-8-5052949",
-      "previous": "",
-      "published_at": "2026-11-27T14:57:17+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin retreats below $60k; still on track for first positive week in 8"
     }
   ],
   "ff_cache": {
@@ -849,7 +823,7 @@
         "title": "Tokyo Core CPI y/y"
       }
     ],
-    "fetched_at": "2026-11-28T20:00:39.643901+00:00"
+    "fetched_at": "2026-11-28T21:00:42.890910+00:00"
   },
   "last_digest_date": "2026-11-28",
   "seen_ids": {
