@@ -2,8 +2,10 @@ name: Daily Crypto & Forex Digest
 
 on:
   schedule:
-    # Runs once daily at 00:00 UTC (07:00 AM UTC+7). Adjust to your preferred UTC hour.
+    # Backup schedule at 00:00 UTC (07:00 AM UTC+7); use cron-job.org for exact timing
     - cron: '0 0 * * *'
+  repository_dispatch:
+    types: [run-digest]
   workflow_dispatch:
     inputs:
       force_digest:

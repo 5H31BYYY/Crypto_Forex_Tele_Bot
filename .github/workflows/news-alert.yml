@@ -2,8 +2,10 @@ name: Crypto & Forex News Alert (15m)
 
 on:
   schedule:
-    # Runs every 15 minutes
+    # Backup schedule (GitHub may delay cron; use cron-job.org for exact 15m timing)
     - cron: '*/15 * * * *'
+  repository_dispatch:
+    types: [run-alerts]
   workflow_dispatch:
     inputs:
       dry_run:

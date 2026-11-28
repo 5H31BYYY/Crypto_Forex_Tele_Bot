@@ -11,7 +11,7 @@ Automated Telegram news alert bot for **Crypto** and **Forex**, powered by **Git
 
 | # | Source | Category | Feed Type |
 |---|---|---|---|
-| 1 | **Forex Factory** | Economic Calendar | Official weekly JSON feed (XML fallback + 60-min cache) — filtered to **High & Medium** impact |
+| 1 | **Forex Factory** | Breaking Forex News & Economic Calendar | Live News (`forexfactory.com/news` + RSS fallback) + weekly JSON calendar (XML fallback + 60-min cache) filtered to **High & Medium** impact |
 | 2 | **Reuters** | Crypto & Forex | Google News RSS scoped to `site:reuters.com` (Crypto + Forex/Macro) |
 | 3 | **CoinDesk** | Crypto | Official Arc RSS (with Google News fallback) |
 | 4 | **Investing.com** | Forex, Crypto & Economy | Official RSS (`news_1.rss`, `news_301.rss`, `news_95.rss`) with fallback |

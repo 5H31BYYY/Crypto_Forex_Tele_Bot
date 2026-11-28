@@ -26,7 +26,10 @@ from config import (
     FF_CACHE_MINUTES,
     FOREX_FACTORY_CALENDAR_URL,
     FOREX_FACTORY_JSON_URL,
+    FOREX_FACTORY_NEWS_FALLBACK_RSS,
+    FOREX_FACTORY_NEWS_URL,
     FOREX_FACTORY_XML_URL,
+    FOREX_KEYWORDS,
     HTTP_HEADERS,
     MAX_ARTICLE_AGE_HOURS,
     REQUEST_TIMEOUT_SECONDS,
@@ -252,7 +255,7 @@ def fetch_all_rss_news(
     now: datetime | None = None,
     max_age_hours: int = MAX_ARTICLE_AGE_HOURS,
 ) -> list[NewsItem]:
-    """Fetch news from Reuters, CoinDesk, Investing.com, and The Block."""
+    """Fetch news from Forex Factory News, Reuters, CoinDesk, Investing.com, and The Block."""
     now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=max_age_hours)
     own_session = session is None
@@ -262,19 +265,29 @@ def fetch_all_rss_news(
     seen_ids: set[str] = set()
     seen_titles: set[str] = set()
 
+    def _add_items(items: list[NewsItem]) -> int:
+        kept = 0
+        for item in items:
+            if item.published_at < cutoff:
+                continue
+            if item.item_id in seen_ids or item.title_key in seen_titles:
+                continue
+            seen_ids.add(item.item_id)
+            seen_titles.add(item.title_key)
+            all_items.append(item)
+            kept += 1
+        return kept
+
     try:
+        # 1. Forex Factory News (HTML page with Google News RSS fallback)
+        ff_news = fetch_forex_factory_news(sess, now=now)
+        kept_ff = _add_items(ff_news)
+        logger.info("[Forex Factory - news] Fetched %d fresh items", kept_ff)
+
+        # 2. RSS sources (Reuters, CoinDesk, Investing.com, The Block)
         for source in RSS_SOURCES:
             fetched = fetch_rss_source(source, sess, now=now)
-            kept = 0
-            for item in fetched:
-                if item.published_at < cutoff:
-                    continue
-                if item.item_id in seen_ids or item.title_key in seen_titles:
-                    continue
-                seen_ids.add(item.item_id)
-                seen_titles.add(item.title_key)
-                all_items.append(item)
-                kept += 1
+            kept = _add_items(fetched)
             logger.info("[%s - %s] Fetched %d fresh items", source.name, source.category, kept)
     finally:
         if own_session:
@@ -282,6 +295,118 @@ def fetch_all_rss_news(
 
     all_items.sort(key=lambda x: x.published_at, reverse=True)
     return all_items
+
+
+# ---------------------------------------------------------------------------
+# Forex Factory News HTML Parser & Fetcher (with Google News RSS Fallback)
+# ---------------------------------------------------------------------------
+
+def parse_relative_time(raw: str, now: datetime) -> datetime | None:
+    """Parse relative timestamps like '15 min ago', '3 hr ago', '1 day ago', 'just now'."""
+    text = re.sub(r"\s+", " ", (raw or "").strip().lower())
+    if not text:
+        return None
+    if text in ("just now", "now", "< 1 min ago"):
+        return now
+
+    m = re.search(r"(\d+)\s*(sec|second|min|minute|hr|hour|day|wk|week)s?\s+ago", text)
+    if m:
+        amount = int(m.group(1))
+        unit = m.group(2)
+        if unit.startswith("sec"):
+            return now - timedelta(seconds=amount)
+        if unit.startswith("min"):
+            return now - timedelta(minutes=amount)
+        if unit.startswith("hr") or unit.startswith("hour"):
+            return now - timedelta(hours=amount)
+        if unit.startswith("day"):
+            return now - timedelta(days=amount)
+        if unit.startswith("wk") or unit.startswith("week"):
+            return now - timedelta(weeks=amount)
+
+    return parse_datetime_flexible(raw)
+
+
+def parse_forex_factory_news_html(
+    html_content: str,
+    now: datetime | None = None,
+) -> list[NewsItem]:
+    """Parse breaking Forex news stories from https://www.forexfactory.com/news HTML."""
+    now = now or datetime.now(timezone.utc)
+    soup = BeautifulSoup(html_content or "", "html.parser")
+    items: list[NewsItem] = []
+    seen_urls: set[str] = set()
+
+    for block in soup.select(".news-block__item"):
+        title_link = block.select_one(".news-block__title a[href]")
+        if not title_link:
+            continue
+
+        title = clean_title(title_link.get_text(" ", strip=True), (" - Forex Factory", " | Forex Factory"))
+        href = str(title_link.get("href") or "").strip()
+        if not title or not href:
+            continue
+
+        if href.startswith("/"):
+            link = f"https://www.forexfactory.com{href}"
+        elif href.startswith("http"):
+            link = href
+        else:
+            continue
+
+        canonical = canonicalize_url(link)
+        if canonical in seen_urls:
+            continue
+        seen_urls.add(canonical)
+
+        # Parse relative timestamp (e.g. "15 min ago", "3 hr ago")
+        time_el = block.select_one(".news-block__details .nowrap")
+        raw_time = time_el.get_text(" ", strip=True) if time_el else ""
+        published_at = parse_relative_time(raw_time, now) or now
+
+        preview_el = block.select_one(".news-block__preview")
+        summary = clean_html_text(preview_el.get_text(" ", strip=True)) if preview_el else ""
+
+        item_id = stable_id("forex factory news", canonical)
+        items.append(
+            NewsItem(
+                item_id=item_id,
+                title=title,
+                link=link,
+                source="Forex Factory",
+                category="forex",
+                published_at=published_at,
+                summary=summary,
+            )
+        )
+
+    return items
+
+
+def fetch_forex_factory_news(
+    session: requests.Session,
+    now: datetime | None = None,
+) -> list[NewsItem]:
+    """Fetch Forex Factory News directly from HTML, falling back to Google News RSS if blocked."""
+    now = now or datetime.now(timezone.utc)
+    try:
+        resp = session.get(FOREX_FACTORY_NEWS_URL, headers=HTTP_HEADERS, timeout=REQUEST_TIMEOUT_SECONDS)
+        resp.raise_for_status()
+        parsed = parse_forex_factory_news_html(resp.text, now=now)
+        if parsed:
+            return parsed
+        logger.warning("[Forex Factory - news] Direct HTML returned 0 stories; trying RSS fallback...")
+    except requests.RequestException as exc:
+        logger.warning("[Forex Factory - news] Direct HTML failed (%s); trying RSS fallback...", exc)
+
+    fallback_source = FeedSource(
+        name="Forex Factory",
+        category="forex",
+        url=FOREX_FACTORY_NEWS_FALLBACK_RSS,
+        strip_suffixes=(" - Forex Factory", " | Forex Factory"),
+        required_keywords=FOREX_KEYWORDS,
+    )
+    return fetch_rss_source(fallback_source, session, now=now)
 
 
 # ---------------------------------------------------------------------------

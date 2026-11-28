@@ -12,7 +12,9 @@ from config import FeedSource, parse_timezone
 from fetchers import (
     clean_html_text,
     parse_forex_factory_json,
+    parse_forex_factory_news_html,
     parse_forex_factory_xml,
+    parse_relative_time,
     parse_rss_xml,
 )
 from formatter import format_alert, format_daily_digest, split_telegram_message
@@ -147,6 +149,44 @@ class TestFetchersAndParsers(unittest.TestCase):
         items = parse_rss_xml(rss, source)
         self.assertEqual(len(items), 1)
         self.assertIn("Bitcoin", items[0].title)
+
+    def test_parse_forex_factory_news_html(self) -> None:
+        html_doc = """
+        <div class="news-block__item">
+          <div class="news-block__title">
+            <a href="/news/1439076-gold-outlook-can-xauusd-sustain-its-recent-rebound">
+              Gold Outlook: Can XAU/USD Sustain Its Recent Rebound?
+            </a>
+          </div>
+          <div class="news-block__body">
+            <div class="news-block__content">
+              <div class="news-block__details">
+                <a href="/news/1439076/hit">From fxstreet.com</a>
+                <em>|</em>
+                <span class="nowrap">25 min ago</span>
+              </div>
+              <div class="news-block__preview">Gold prices held steady above key support levels.</div>
+            </div>
+          </div>
+        </div>
+        """
+        now = datetime(2026, 11, 28, 12, 0, tzinfo=timezone.utc)
+        items = parse_forex_factory_news_html(html_doc, now=now)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].source, "Forex Factory")
+        self.assertEqual(items[0].category, "forex")
+        self.assertEqual(
+            items[0].link,
+            "https://www.forexfactory.com/news/1439076-gold-outlook-can-xauusd-sustain-its-recent-rebound",
+        )
+        self.assertEqual(items[0].published_at, now - timedelta(minutes=25))
+        self.assertIn("Gold prices held steady", items[0].summary)
+
+    def test_parse_relative_time(self) -> None:
+        now = datetime(2026, 11, 28, 12, 0, tzinfo=timezone.utc)
+        self.assertEqual(parse_relative_time("3 hr ago", now), now - timedelta(hours=3))
+        self.assertEqual(parse_relative_time("10 min ago", now), now - timedelta(minutes=10))
+        self.assertEqual(parse_relative_time("just now", now), now)
 
 
 class TestWindowAndState(unittest.TestCase):

@@ -39,7 +39,9 @@ FOREX_KEYWORDS: tuple[str, ...] = (
     "rate cut", "rate hike", "inflation", "cpi", "ppi", "pce",
     "gdp", "payroll", "nonfarm", "unemployment", "jobs report",
     "treasury", "bond yield", "yields", "tariff", "trade deficit",
-    "gold", "xau", "recession", "monetary policy",
+    "gold", "xau", "silver", "oil", "crude", "opec", "recession",
+    "monetary policy", "economy", "economic", "markets", "market",
+    "week ahead", "bank", "stocks", "equities", "bonds", "gilts",
 )
 
 
@@ -50,6 +52,11 @@ FOREX_KEYWORDS: tuple[str, ...] = (
 FOREX_FACTORY_JSON_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 FOREX_FACTORY_XML_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
 FOREX_FACTORY_CALENDAR_URL = "https://www.forexfactory.com/calendar"
+FOREX_FACTORY_NEWS_URL = "https://www.forexfactory.com/news"
+FOREX_FACTORY_NEWS_FALLBACK_RSS = (
+    "https://news.google.com/rss/search?"
+    "q=site:forexfactory.com/news+when:1d&hl=en-US&gl=US&ceid=US:en"
+)
 
 RSS_SOURCES: tuple[FeedSource, ...] = (
     # 1. Reuters (via Google News RSS since Reuters discontinued native public RSS)
