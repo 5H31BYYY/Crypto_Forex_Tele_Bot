@@ -831,32 +831,6 @@
       "source": "CoinDesk",
       "summary": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
       "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f005e75ab1bf979ab0cafb83",
-      "link": "https://www.investing.com/news/economic-indicators/ireland-retail-sales-dip-01-in-october-up-39-annually-93CH-5053317",
-      "previous": "",
-      "published_at": "2026-11-27T11:09:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Ireland retail sales dip 0.1% in October, up 3.9% annually"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f97052666bc7df961cba5af7",
-      "link": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "previous": "",
-      "published_at": "2026-11-27T11:07:17+00:00",
-      "source": "CoinDesk",
-      "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading"
     }
   ],
   "ff_cache": {
