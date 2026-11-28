@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "e738387f7844d4c257a1cd75",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+      "previous": "",
+      "published_at": "2026-11-28T16:46:13+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "9222598a7e56f25d509834c1",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
       "previous": "",
@@ -844,19 +857,6 @@
       "source": "CoinDesk",
       "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
       "title": "Injective asks SEC to allow order books for tokenized stock trading"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5abe68f893f1aa7ce396a445",
-      "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "previous": "",
-      "published_at": "2026-11-27T10:51:27+00:00",
-      "source": "CoinDesk",
-      "summary": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin"
     }
   ],
   "ff_cache": {
@@ -1187,6 +1187,7 @@
     "e0f9ebaa9f7384e4b94755c3": "2026-11-28T12:30:12.941285+00:00",
     "e282611a15ddf2797646500f": "2026-11-28T12:30:12.941285+00:00",
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
+    "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
     "ecd9f346f8bc6e2434799ab2": "2026-11-27T17:04:10.924535+00:00",
     "ed7de8a929b92a34e8fe2373": "2026-11-27T17:04:10.924535+00:00",
@@ -1211,6 +1212,7 @@
     "1d7efa057c0b0cf7": "2026-11-27T17:04:10.924535+00:00",
     "23679453651d0ca6": "2026-11-28T12:30:12.941285+00:00",
     "23bbddcbe1b5590a": "2026-11-27T17:04:10.924535+00:00",
+    "247636879125b944": "2026-11-28T17:00:42.562024+00:00",
     "27ab4864d1bcfff9": "2026-11-27T17:04:10.924535+00:00",
     "29b78ad7d66f285c": "2026-11-28T12:18:37.946202+00:00",
     "2acb620510ab0427": "2026-11-27T17:04:10.924535+00:00",
