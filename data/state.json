@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "f80f9bab2ec4eddaf7a837a9",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94YnJ5Wm1Uc2RDT0djSTJpWU1uaVZwWTF3VGgwOVJTa1UwOVlLT2oxekVpX3JoLWE2LUF4c1NUbFBVd2hsUVFMOS1OaTJkNHl2aGNfdlFrMlMydmh1akFBUUpZOTZQc2I1SlpmdtIBckFVX3lxTE1ESjMySHMyVGtISktWU0lzLWxUMXRKTEZya0NBLVhlYU9lajB6XzBabGl5SXZUdkZiazRVVnQ5aDZ1QU1aeTdWMXZjbkhhcVI5Wi1CWjdRUG5lN2t6YUloZmxDbTBRaTJMWHdVaktiaWxwUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-11-28T21:00:54+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Will the Fed Blink?"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -571,19 +584,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "French economy sinks deeper into gloom"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5982d38910e67fb93eaa53e1",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0JqUDVMXzYtVW9UQ0RjOUVFT2tPcHh2V1ZPVzhmRTI1OXpZcU5PWUJNZXJTVGdQYzVicFFjdnpDTXBVMk1xVVRITUJXR2s0UU8wanEzdzF5b0FrU251SEJZdmhhVW1VcUlLZVAzMnUzTDdUbEpnVTk1MWtkR2tDMVJBX2N2eFhSdWV5bWtLcnp2M0xG0gGaAUFVX3lxTFB6XzNmRzNIYnZDNWVPWmpMQTI3SFFLaEc5Mmt0aWFzYnNZXzZnTEtKdnl0OXB2c1NsRWFUMlJLenVwTWJlc0dZUFNPaEEtaHJsZXpZWTVhSzdWSTFLdElZOU9kN1NLdXVWMDA5RU5jQ1c3YjFfRFpjSmttVjBhY0RDX0phcXVfc3JhcG9BZWdUODFvUUZsMmM5RWc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-27T15:11:06+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "US inflation has shoppers hunting for value. That bodes well for Black Friday"
     }
   ],
   "ff_cache": {
@@ -929,6 +929,7 @@
     "f005e75ab1bf979ab0cafb83": "2026-11-27T17:04:10.924535+00:00",
     "f2a09457b2674fca7000af79": "2026-11-28T12:30:12.941285+00:00",
     "f5f9ec4c189fe8a76af1886e": "2026-11-27T17:04:10.924535+00:00",
+    "f80f9bab2ec4eddaf7a837a9": "2026-11-28T21:15:29.452695+00:00",
     "f84bc141e5bcc31fef5ed78e": "2026-11-28T12:30:12.941285+00:00",
     "f97052666bc7df961cba5af7": "2026-11-27T17:04:10.924535+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00"
@@ -1033,6 +1034,7 @@
     "f00fad44200e6b5e": "2026-11-28T15:30:39.472443+00:00",
     "f108a48295f72034": "2026-11-28T15:30:39.472443+00:00",
     "f5943f6f37a14a62": "2026-11-27T17:04:10.924535+00:00",
+    "f68a177a76b1e07f": "2026-11-28T21:15:29.452695+00:00",
     "f94f326f2e6b1e6e": "2026-11-28T12:18:37.946202+00:00",
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
