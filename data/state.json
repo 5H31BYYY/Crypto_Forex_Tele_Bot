@@ -311,19 +311,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "918ae7ab5ec105e4fb350543",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "previous": "",
-      "published_at": "2026-11-28T09:32:51+00:00",
-      "source": "CoinDesk",
-      "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows"
     }
   ],
   "ff_cache": {
@@ -641,7 +628,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-29T14:45:25.204002+00:00"
+    "fetched_at": "2026-11-29T15:45:26.446755+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
