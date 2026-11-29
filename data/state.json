@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "97cc4a62bc17d81e434f1f0e",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTBEcTg0NEx3SWJrLTBQSGp1QmdMYkJwTDhxVGFmRVVfamZOLXQzc2tVdVZjYTZSRkwxMF8zSzU3N0p6QTJNbTMxcVp4Y1pXY0xSVl9uMEZpVGM0QW9SdllIRmVCSUtEMVFhRmF1SVZtak1UaF9ocnUzMDVjcXhBeDhhMHJqcWZodzRoaUJsa2tuSDBwTzJlOE5R0gGeAUFVX3lxTFBWb1NYc1hKT3JXdU5mZC00ekJ5VFZOVUVhT3Eyd0loT2otbTdSZC1SanZHaHlSM2p5R1h4SjhuQjBob192VnJoTmtLYWpNeVJtaFRVbDBjeUdJZ05zVzZ6R25kUkVHRTZoZG4zMXNUSXhGQmVpcHlZZzBVdmZEQkhDTTNfZWtqZHBEc3hYaXFDWk5FR3FZc05pUi02dG13?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T23:00:41+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Australian Dollar Outlook: Bullock, GDP and NFP Raise the Stakes for AUD/USD"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -324,19 +337,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Oil and Stocks Drive Rates Lower, and Take Some Shine Off the US Dollar"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4fea9cd505519744dabceb4c",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "previous": "",
-      "published_at": "2026-11-28T17:03:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh"
     }
   ],
   "ff_cache": {
@@ -738,6 +738,7 @@
     "9222598a7e56f25d509834c1": "2026-11-28T16:15:26.084831+00:00",
     "92b94ed2b3a416191e796f9b": "2026-11-27T17:04:10.924535+00:00",
     "92ed222f8e6d917b22d4cb40": "2026-11-28T12:30:12.941285+00:00",
+    "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
     "9bb8cd11c050bd8ea5cd0647": "2026-11-27T17:04:10.924535+00:00",
@@ -842,6 +843,7 @@
     "63465f9c8b7185b2": "2026-11-29T21:15:25.809021+00:00",
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
+    "7515f06ad3bc9267": "2026-11-29T23:15:28.458983+00:00",
     "759fcf402851adb2": "2026-11-28T12:18:37.946202+00:00",
     "77f77ab95d754d39": "2026-11-28T12:18:37.946202+00:00",
     "78561c8b22526ea3": "2026-11-27T17:04:10.924535+00:00",
