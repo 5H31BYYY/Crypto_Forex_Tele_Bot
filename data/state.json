@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "6ac65c8296357f4b17d36560",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+      "previous": "",
+      "published_at": "2026-11-29T06:15:29+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -653,6 +666,7 @@
     "5d4e090332c2b617e9bdd3d0": "2026-11-28T15:30:39.472443+00:00",
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
+    "6ac65c8296357f4b17d36560": "2026-11-29T06:30:32.904418+00:00",
     "6e4a2bf99d633f3f5e88c340": "2026-11-28T15:45:31.596423+00:00",
     "721ff54bee908503b01b9488": "2026-11-28T12:30:12.941285+00:00",
     "7223c7ddf9fbb1ae902755bf": "2026-11-28T12:32:57.123908+00:00",
@@ -800,6 +814,7 @@
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
     "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
+    "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
