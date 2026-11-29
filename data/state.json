@@ -83,6 +83,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "4718b8b1901fde510d013d60",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnFsWnEyNkx5ZmRXYngzUlUxdTZEZGxiNW5IbURqd1p1bkZVcy1RLW9GTEdRSDhjZ1JVUF9Wb19aNFRNcnZvY0lWNmV0UHgwbE43azR5dTk1UzZkVU1wSUZ1LTdJVmtiY2duVTVURndZZURIWnlkcDNSd0FXVUJWY1Y1ZmlMRzMyZEpJ0gGQAUFVX3lxTE5JLVFMSXZnM0RVak0zQW0xUnJJLWdDRUYwS1FNY1BJSGNUalZKRENFRGhoMmdBYWd2TWNmYzk3NERkeFBSOExXemRQbWlIX0FyQTUwWXNXd2ttLVQ2OVFnRTRNblVrbzFqZjdtSGloSVJrUDRTVjBzN3pIRm95UEw1MzhyOFRYX0JRUkR4TVh4Sg?oc=5",
+      "previous": "",
+      "published_at": "2026-11-28T18:20:03+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Oil and Stocks Drive Rates Lower, and Take Some Shine Off the US Dollar"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "4fea9cd505519744dabceb4c",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
       "previous": "",
@@ -591,7 +604,7 @@
     ],
     "fetched_at": "2026-11-29T04:15:30.864474+00:00"
   },
-  "last_digest_date": "2026-11-28",
+  "last_digest_date": "2026-11-29",
   "seen_ids": {
     "00dcd63ec71c983ecb6faaee": "2026-11-28T08:16:46.503039+00:00",
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
