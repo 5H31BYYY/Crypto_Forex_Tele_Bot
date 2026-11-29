@@ -337,19 +337,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b909a722f8012e6b622d914a",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "previous": "",
-      "published_at": "2026-11-28T13:02:18+00:00",
-      "source": "CoinDesk",
-      "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value"
     }
   ],
   "ff_cache": {
@@ -667,7 +654,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-29T18:15:25.516929+00:00"
+    "fetched_at": "2026-11-29T19:15:28.290204+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
