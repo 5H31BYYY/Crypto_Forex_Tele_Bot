@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "eba8dcf9727888881dd80b9f",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEZXdDBVV19yUzZGSnUyOXU5bXgwUE9fTHE2U2x4dU1jUHlud2xWU1hXQ1ZqWVFyOUp3WjVMeThSX055OVdFWWttWkFDM19XUk9QSkwyNkNUaUxWamRpcUpERTBkak1DSl9wT3AxSWphY3duaE1Va0pLUkVseHVUNkRobXQzRjhadUHSAY8BQVVfeXFMT1JhbExITm1kc1E0YTJxSW9CMnRlMDZWOXlRemZlWkNxZklOVXdHTjFRbTlmUVFkRkpGdGxYLXU1cXVIbFhKbkFNT1puMl9YWlA3V2dtXzU2bU5LS3I5N3l2NWx3Nkd3WVdLOWhhRl9sazdXaEJkQnM2WElDOFkxak01SHQzMWlsbjZvdDlMRHc?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T13:01:22+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Iran rial hits record low near 3 million per dollar as sanctions and blockade weigh"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -324,19 +337,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "The Global Week Ahead: The Set Up"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "517f7c0b083f86514ffcded5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWZxQTQ5dlVzQ3VsckhtaVRSSnlKNHgtYl9Ha0F3N2pLNUNwaV82QzBGdjNHY0dMeEV4UnJUNFUzbGdpaDJvVGFYckw3SnpUZ291VEpCN1FybkFTSDFjNUdNVEozMFFZOWcwQzM1N3VKR0VVaHZHeGtuaGVzMHA0UV9YZ2d3SnlyanlZVk5aaDhFYlk3dzFUTXZ3T0k3UzllQ3YxdkZZOFhNbkhYM2s5Q25xMUU?oc=5",
-      "previous": "",
-      "published_at": "2026-11-28T07:18:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Binance gets preliminary approval to establish Asia hub in Bhutan"
     }
   ],
   "ff_cache": {
@@ -654,7 +654,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-29T12:30:35.248671+00:00"
+    "fetched_at": "2026-11-29T13:30:36.601691+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
@@ -761,6 +761,7 @@
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
     "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
+    "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
     "ecd9f346f8bc6e2434799ab2": "2026-11-27T17:04:10.924535+00:00",
     "ed7de8a929b92a34e8fe2373": "2026-11-27T17:04:10.924535+00:00",
     "edf36c9af3f037e8566362bd": "2026-11-27T17:04:10.924535+00:00",
@@ -865,6 +866,7 @@
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
+    "da6e5f90d48cdd46": "2026-11-29T13:30:36.601691+00:00",
     "db9420c61e7ddf89": "2026-11-27T17:04:10.924535+00:00",
     "dc0bfc1eb741c4f7": "2026-11-28T12:30:12.941285+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
