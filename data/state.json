@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "bfc19326b4d73225dd1339f6",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T15:04:12+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Emerging markets will overtake developed economies by 2034, report says"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "eba8dcf9727888881dd80b9f",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEZXdDBVV19yUzZGSnUyOXU5bXgwUE9fTHE2U2x4dU1jUHlud2xWU1hXQ1ZqWVFyOUp3WjVMeThSX055OVdFWWttWkFDM19XUk9QSkwyNkNUaUxWamRpcUpERTBkak1DSl9wT3AxSWphY3duaE1Va0pLUkVseHVUNkRobXQzRjhadUHSAY8BQVVfeXFMT1JhbExITm1kc1E0YTJxSW9CMnRlMDZWOXlRemZlWkNxZklOVXdHTjFRbTlmUVFkRkpGdGxYLXU1cXVIbFhKbkFNT1puMl9YWlA3V2dtXzU2bU5LS3I5N3l2NWx3Nkd3WVdLOWhhRl9sazdXaEJkQnM2WElDOFkxak01SHQzMWlsbjZvdDlMRHc?oc=5",
       "previous": "",
@@ -311,19 +324,6 @@
       "source": "CoinDesk",
       "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0a2791454683dadc1ffdbc00",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
-      "previous": "",
-      "published_at": "2026-11-28T09:05:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Weather, supply uncertainties may accelerate India inflation, report says"
     }
   ],
   "ff_cache": {
@@ -731,6 +731,7 @@
     "b5f4e03e3de4e1f1f3477c04": "2026-11-27T17:04:10.924535+00:00",
     "b88cf41d002489028b3ae858": "2026-11-27T17:04:10.924535+00:00",
     "b909a722f8012e6b622d914a": "2026-11-28T13:15:27.546430+00:00",
+    "bfc19326b4d73225dd1339f6": "2026-11-29T15:15:27.456498+00:00",
     "c0ebd965c045b689d531ec8e": "2026-11-28T12:18:37.946202+00:00",
     "c227b5aa4a7181774013fcbf": "2026-11-27T17:04:10.924535+00:00",
     "c5f4f2e5acd222dba0b05e43": "2026-11-28T12:18:37.946202+00:00",
@@ -871,6 +872,7 @@
     "f5943f6f37a14a62": "2026-11-27T17:04:10.924535+00:00",
     "f68a177a76b1e07f": "2026-11-28T21:15:29.452695+00:00",
     "f94f326f2e6b1e6e": "2026-11-28T12:18:37.946202+00:00",
+    "f988d13fcfd46f13": "2026-11-29T15:15:27.456498+00:00",
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
     "fbd82ce5a72eec4f": "2026-11-27T17:04:10.924535+00:00",
