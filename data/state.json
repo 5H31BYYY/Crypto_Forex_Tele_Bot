@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "5d0e6df98ac8b93aaeb30205",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkdQdlVUSGtybVpmUUJLTndLRFo3MDhCTWdwNWhXLUN2RzBnV3BKdF81SmRMNEMzSlVhRW1NUThvdWpVWUFGa2txcVRVaWZEZ2pfeG9Bdl9Lcm1lWGdybmdpVWtpcFFyXzZKbmJjNklLNkdIc3NWLWpzMllyUjZHV0RxYl9BVGxKSGRrb1JYV0lFQlXSAZgBQVVfeXFMT3BDVFczU1d2VExhSDM3LTIxUHNGQXFDdVB2dUxNUWFiYkNyV01YV3hOTVdfZ0tuLTR1VFgzbEt4WmxCRTQ3cEU2UW1yVk9mcDNOREFWTlA0VVpvRG9pWHVfckxHMEplU3A5RHk3c3dDamtIdkt1bHVLa0xMUS0zVlhWcjktUWpMd1psb3E0Q05NdmVyWHZucW4?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T02:59:47+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Fed's Hammack: Inflation going in wrong direction"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -337,19 +350,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold’s bad year is getting worse. Why its price keeps falling"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "aa47bbf248593e1bea63d725",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RekZvVTFXTjA2S2ljYTJoWlVPRWEwSnA3d05uVG5fRGY0TXFGclhDUVFCZ2pWMS1QdENsb0VlaTdOWHhQQW9mZDhMemhhNG8zRDg1Vkl6YWlCb3Bodlg3M0ZDdUkxTk0?oc=5",
-      "previous": "",
-      "published_at": "2026-11-27T22:12:12+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Wall Street ends higher as battered AI stocks gain in volatile week"
     }
   ],
   "ff_cache": {
@@ -589,7 +589,7 @@
         "title": "Tokyo Core CPI y/y"
       }
     ],
-    "fetched_at": "2026-11-29T03:15:29.878249+00:00"
+    "fetched_at": "2026-11-29T04:15:30.864474+00:00"
   },
   "last_digest_date": "2026-11-28",
   "seen_ids": {
@@ -634,6 +634,7 @@
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
     "5c41855982b58cf62008cd24": "2026-11-27T17:04:10.924535+00:00",
     "5c9e173bf93b301924e39112": "2026-11-27T17:04:10.924535+00:00",
+    "5d0e6df98ac8b93aaeb30205": "2026-11-29T04:15:30.864474+00:00",
     "5d16964866ef89021c8a75e2": "2026-11-28T12:18:37.946202+00:00",
     "5d4e090332c2b617e9bdd3d0": "2026-11-28T15:30:39.472443+00:00",
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
@@ -741,6 +742,7 @@
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
+    "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
     "5c41d9037b699ac3": "2026-11-27T17:04:10.924535+00:00",
     "5fde1ed80c3c61ba": "2026-11-27T17:04:10.924535+00:00",
     "61ce95cb689b08dd": "2026-11-28T12:30:12.941285+00:00",
