@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "6bdf51a69b4c8d137c748ed9",
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "previous": "",
+      "published_at": "2026-11-29T12:43:57+00:00",
+      "source": "CoinDesk",
+      "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -695,6 +708,7 @@
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
     "6ac65c8296357f4b17d36560": "2026-11-29T06:30:32.904418+00:00",
+    "6bdf51a69b4c8d137c748ed9": "2026-11-29T12:45:27.736498+00:00",
     "6e4a2bf99d633f3f5e88c340": "2026-11-28T15:45:31.596423+00:00",
     "721ff54bee908503b01b9488": "2026-11-28T12:30:12.941285+00:00",
     "7223c7ddf9fbb1ae902755bf": "2026-11-28T12:32:57.123908+00:00",
@@ -761,6 +775,7 @@
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00"
   },
   "seen_titles": {
+    "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "0992f2558f028491": "2026-11-27T17:04:10.924535+00:00",
     "0da7b7e8b85cb32e": "2026-11-28T19:15:34.271835+00:00",
     "0e860c914ad0394e": "2026-11-27T17:04:10.924535+00:00",
