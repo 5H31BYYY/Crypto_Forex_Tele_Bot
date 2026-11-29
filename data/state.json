@@ -66,6 +66,19 @@
       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e218e8a6cf7306ed0827a264",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGtic25aZlJjQy1BbnFtVU5paVhJSHJ2XzZRWmtERFRmRll0WFpNcWh4N2RBZTZHSnB5MmNjR19MLTFYYVdKcktkU25NZ0FyTjJYcllMZlBuTDdTWUJRQ3AwTm9KclhXOHE1dG85bTJ0VG90WEZ6c05NekJaSzJaX1FpVXlGQi1ZeXdRTjBrbENkT0JZSDlr?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T06:48:24+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "The dangers of leverage in the forex"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -654,7 +667,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-29T17:00:40.764810+00:00"
+    "fetched_at": "2026-11-29T18:15:25.516929+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
@@ -760,6 +773,7 @@
     "dbde53e4318988e6bd4e41df": "2026-11-28T19:15:34.271835+00:00",
     "e095592c1d2a3a74afe6b996": "2026-11-28T08:16:46.503039+00:00",
     "e0f9ebaa9f7384e4b94755c3": "2026-11-28T12:30:12.941285+00:00",
+    "e218e8a6cf7306ed0827a264": "2026-11-29T18:15:25.516929+00:00",
     "e282611a15ddf2797646500f": "2026-11-28T12:30:12.941285+00:00",
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
     "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
@@ -805,6 +819,7 @@
     "2cd2a7a3c5ca7e1f": "2026-11-28T08:16:46.503039+00:00",
     "3035749951162be5": "2026-11-27T17:04:10.924535+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
+    "33001f6fbc1a5bf9": "2026-11-29T18:15:25.516929+00:00",
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
     "3fef176813f1cbaf": "2026-11-29T09:45:26.189080+00:00",
     "44104a07addcc0be": "2026-11-27T17:04:10.924535+00:00",
