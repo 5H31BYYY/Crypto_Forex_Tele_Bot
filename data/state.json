@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8fd40e0dd5a4edb9ceebbd07",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVpCa2drR2xLdEhLcExIa1g4aE5FN1M4OGJYTUFhaDBERXVJWUVYeGotVFpBcWxLVjJIQTZmeXNDRUdUTENQd3NmTEdRTkhvWjBhNEFzQU8xa1FiOThjOWhmdlFxRDVPa1JQamZROHN6V2NVM0RySkxtdnlSZG5tdjBKbm9qd2Y5RnVnTWQyaHVPSnZ60gGaAUFVX3lxTFBYV1hZMjFqeDRSMHZGV2RaYkNGcXlmNWk5QjJtQTFzVXJFcmpRVHRaRVpWaG1WTHQyemtWdlQzcS0waF94Q2FGcjNOQzhiS0Y0UFRQTlJ6cXFKTl9KZkVQRTZuQkxPUGd6akdOdk11N1J2TGppWFdoQjBJQmVpYVFxWHRlWklvUXlNNXZrSG9qS2pqX2dRaGhkbXc?oc=5",
+      "previous": "",
+      "published_at": "2026-11-29T21:01:24+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "France slips into recession: What next for ailing economy as elections loom"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -311,19 +324,6 @@
       "source": "The Block",
       "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
       "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5d4e090332c2b617e9bdd3d0",
-      "link": "https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
-      "previous": "",
-      "published_at": "2026-11-28T15:14:45+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Binance receives preliminary approval for Asia hub in Bhutan"
     }
   ],
   "ff_cache": {
@@ -715,6 +715,7 @@
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
     "8e0b0a2a85be665c6c9af9af": "2026-11-27T17:04:10.924535+00:00",
     "8f304e93b54e696a1a8b6806": "2026-11-27T17:04:10.924535+00:00",
+    "8fd40e0dd5a4edb9ceebbd07": "2026-11-29T21:15:25.809021+00:00",
     "918ae7ab5ec105e4fb350543": "2026-11-28T12:18:37.946202+00:00",
     "91b53179e470df627a019b2d": "2026-11-27T17:04:10.924535+00:00",
     "9222598a7e56f25d509834c1": "2026-11-28T16:15:26.084831+00:00",
@@ -820,6 +821,7 @@
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "61ce95cb689b08dd": "2026-11-28T12:30:12.941285+00:00",
     "62eece1512f7159d": "2026-11-27T17:04:10.924535+00:00",
+    "63465f9c8b7185b2": "2026-11-29T21:15:25.809021+00:00",
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
     "759fcf402851adb2": "2026-11-28T12:18:37.946202+00:00",
