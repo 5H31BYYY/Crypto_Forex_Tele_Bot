@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "94c190702a341564bf930260",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObUJYM0szb1JxbTI5bV9YNXRZZzVCOGtqT0dWZlVEakZzd0FSRFdiSl9jSFQxMlltcEhmTlRIVVZuajBKWWZ3WmRBMENUQzBjTDFUdUxIU2g0V0JCWDdfalFET1pRd3Y4LWx4a1VTRVFuWnA3UzFYOGZWU0IwNEFxcUhfUHV3RUZRd2fSAY8BQVVfeXFMTVFsXzFxR2hIdzJaX3BXanpLTVk0SEJxTWNrRUNoQTBaVlRzU3NkRjhZWkdHSVZZUzluUkZxRWsyVmdxUGJZY25OR25DM0ZIblhSS2FxLUNKSkQyTlVqcWN0blV6X0RLOF9leGZtWkVIc1JuZ3ZLOXNfbjNobV9QS2RuWXZUVlgtM1plQV93bk0?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T00:00:50+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "f51ec32ccc125a6380dd0dbe",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
       "previous": "",
@@ -667,7 +680,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-29T23:00:41.699842+00:00"
+    "fetched_at": "2026-11-30T00:15:36.412687+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
@@ -751,6 +764,7 @@
     "9222598a7e56f25d509834c1": "2026-11-28T16:15:26.084831+00:00",
     "92b94ed2b3a416191e796f9b": "2026-11-27T17:04:10.924535+00:00",
     "92ed222f8e6d917b22d4cb40": "2026-11-28T12:30:12.941285+00:00",
+    "94c190702a341564bf930260": "2026-11-30T00:15:36.412687+00:00",
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
@@ -869,6 +883,7 @@
     "828b273c49a3b723": "2026-11-28T15:45:31.596423+00:00",
     "828de9a0285a79b2": "2026-11-28T08:16:46.503039+00:00",
     "858a27663e15d7b2": "2026-11-29T22:30:35.124693+00:00",
+    "86c0a59a12f762ce": "2026-11-30T00:15:36.412687+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "904131ddfa885a14": "2026-11-27T17:04:10.924535+00:00",
     "9339cf510e10188f": "2026-11-28T12:31:20.350160+00:00",
