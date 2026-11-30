@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2453b5ac6be7a753f0f0ad0e",
+      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "previous": "",
+      "published_at": "2026-11-30T20:38:01+00:00",
+      "source": "CoinDesk",
+      "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "47b2ec7ac54b5007a457a1ea",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3djd2x0ZlNlWng4c2xMSmFpaHplcEFBTWZtR0hwRHVLZmdaMDZzc2QxSndZcXF0Q0JIR3BPemlJbmdSa3lmcXo2QXUwSzZORVdRUFRiRkxrTWJubjR5eWkzaEFwQVpYR3dwWnljOVVzUDB0RTcxYVRfWnNoZlFHT2RSNU9qdGJTU2JuQmFTMUVVU250WTZoQWFnSdIBoAFBVV95cUxPUWg5MVhYZkN1UWlnMW94S2pQU1RZbW5NbEt4dE1Wc0Q5eUNtcm5wYlR2RlFJallscDAtd2VQNTZENW5GWTMzS1lvTkJyMWgyTmIzU0JHYjhFeU11NjJNOEpsSEpIdlV5Vk5fY3k5T3JGUnM5SnRzb0NsQW5wc1dSYkZqTGRKSl9aR2h2S3hyRDktTExEc1B4VUpvOVlQMzJQ?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T20:34:15+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Bessent: 3 million rials to the dollar. Congratulations to the IRGC and the politicians whose decisions pushed the rial to an all-time-low"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -571,6 +597,19 @@
       "source": "CoinDesk",
       "summary": "Your day-ahead look for Nov. 30, 2026",
       "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "bae2b14be904599f1bfb3459",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3RzaVF6V1BzMmZkTWo5aFRkTDkyQXZKdWlBWjBnTTFjRWVldGN1Rk1tMDUzdEJ2amhVX2NQcm5TMUlNa2NkQTYwcGdna2xESVg5MlVlMldJTEdkSlV6VS1KWmhPUEl3UU5YTjZUcDV4V3YtZklEdXZFeXlFdzJkSUpmVdIBiAFBVV95cUxNdzBfNnBHcjkxMWQ1Sms1YUJ4S25hS29RMWlHdnJ3VEUxNXZFMm5FOTJMRWRTTXc5MmJQQ0g2aDdlTnNFNDFPNFAwX2pVdW1Dc0JWVlhnaExYVVdZYlNYajBTN1ZhRkpGS2lncUwzcVNwT2FMOFJCLWVtSGRMbUNFVzFSbWJMMlhw?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T12:34:21+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "OPEC+ Buys Time but Market Won't Wait"
     },
     {
       "category": "crypto",
@@ -1996,6 +2035,7 @@
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
+    "2453b5ac6be7a753f0f0ad0e": "2026-11-30T20:45:25.265225+00:00",
     "24de904111a77da9168c0e63": "2026-11-28T12:18:37.946202+00:00",
     "2561f9d302fc696f4fab5581": "2026-11-29T20:15:27.000238+00:00",
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
@@ -2029,6 +2069,7 @@
     "4718b8b1901fde510d013d60": "2026-11-28T12:30:12.941285+00:00",
     "475055bf05f870bbed6bcf22": "2026-11-27T17:04:10.924535+00:00",
     "47aab9806e83be41817060de": "2026-11-30T13:45:27.161674+00:00",
+    "47b2ec7ac54b5007a457a1ea": "2026-11-30T20:45:25.265225+00:00",
     "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
@@ -2138,6 +2179,7 @@
     "b88cf41d002489028b3ae858": "2026-11-27T17:04:10.924535+00:00",
     "b909a722f8012e6b622d914a": "2026-11-28T13:15:27.546430+00:00",
     "ba62269b467c4b166fab1929": "2026-11-30T05:15:26.262185+00:00",
+    "bae2b14be904599f1bfb3459": "2026-11-30T20:45:25.265225+00:00",
     "bb024a7edbb73d68d05b0ec0": "2026-11-30T17:00:44.129248+00:00",
     "bbc234a1afc04d839371d82f": "2026-11-30T15:00:53.296621+00:00",
     "bf084bc8573e635b7ee9f857": "2026-11-30T14:45:28.048939+00:00",
@@ -2208,6 +2250,7 @@
   },
   "seen_titles": {
     "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
+    "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "0992f2558f028491": "2026-11-27T17:04:10.924535+00:00",
@@ -2238,6 +2281,7 @@
     "27ab4864d1bcfff9": "2026-11-27T17:04:10.924535+00:00",
     "29b78ad7d66f285c": "2026-11-28T12:18:37.946202+00:00",
     "29d36c4ee12c96fe": "2026-11-30T06:00:39.322489+00:00",
+    "29e64d288f9a2c9d": "2026-11-30T20:45:25.265225+00:00",
     "2acb620510ab0427": "2026-11-27T17:04:10.924535+00:00",
     "2b3c13800cb0656a": "2026-11-30T03:45:36.154627+00:00",
     "2bec9dcc231280d8": "2026-11-28T08:16:46.503039+00:00",
@@ -2279,6 +2323,7 @@
     "4e2aa83a330dbc56": "2026-11-27T17:04:10.924535+00:00",
     "4eebfdff3754a3ff": "2026-11-30T10:30:38.109947+00:00",
     "4ffbcf9b8790f1f8": "2026-11-30T06:00:39.322489+00:00",
+    "5084c98d92d546a6": "2026-11-30T20:45:25.265225+00:00",
     "50da108c36d9d84f": "2026-11-27T17:04:10.924535+00:00",
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
