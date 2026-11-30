@@ -564,6 +564,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "6a87a48b13eef4bc0c9d4efd",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc1J2Nms4NE9KOFlfXzF5dUZCblZBYWJhWWVUU3lSckRvRW1xVXFBTWxnTk5henZ0al8yVzkzdW9HakVQVEs5d0NiX0lra1RGV0w2a0p5c3N4N1BiRFBhOTQ3Vm12Z0xLcG9qVlFmMjI2QWtCUFlaTUM1Y1VQc3R5UEFoZ2NCMnRiUjZ5Q3NGaUNXWXp6T1BLVG9yZS1KRmhJUHhCT2VuRWZoUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T10:19:29+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "European stocks rise as tech rebound, Spain lift mood"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c6b136900a32ff7458da9e0b",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXk0NGdxMXd4WWpNS2pRYmQzTnljLWl1c0ZpN242NjN3V2E5V0VDZlpPbjVEWnBTTlE3aHh6amRHb2RYTTBzLXNoeGE3aUNwdDN1OVJBMzVYVXF2SktXSHZRMFFRVkhiLWw4MGk3VVJIOVpKc0dzYkVrc0JmOERWZ1ZabW5iYlpla1BqU0RQTzN1bl9lRjYtRHVKMzBHb3VmbW4tdXduRF9tQ3dSemdMbg?oc=5",
       "previous": "",
@@ -1798,7 +1811,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T17:00:44.129248+00:00"
+    "fetched_at": "2026-11-30T18:00:49.125837+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -1897,6 +1910,7 @@
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
     "69a6c460818b0afd48d31ea7": "2026-11-30T16:45:27.618600+00:00",
     "6a4b26c481f8a9e437ab09aa": "2026-11-29T22:30:35.124693+00:00",
+    "6a87a48b13eef4bc0c9d4efd": "2026-11-30T18:00:49.125837+00:00",
     "6ac65c8296357f4b17d36560": "2026-11-29T06:30:32.904418+00:00",
     "6bdf51a69b4c8d137c748ed9": "2026-11-29T12:45:27.736498+00:00",
     "6d537cb7d26502e8239ca942": "2026-11-30T02:15:27.963483+00:00",
@@ -2124,6 +2138,7 @@
     "6329846360b5fa98": "2026-11-30T10:45:37.352047+00:00",
     "63465f9c8b7185b2": "2026-11-29T21:15:25.809021+00:00",
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
+    "65bd6bd3336deea7": "2026-11-30T18:00:49.125837+00:00",
     "666b103b262e46b3": "2026-11-30T05:15:26.262185+00:00",
     "6a810128688ed4a0": "2026-11-30T10:00:41.644786+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
