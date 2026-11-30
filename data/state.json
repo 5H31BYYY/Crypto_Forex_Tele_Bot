@@ -66,6 +66,19 @@
       "title": "Strategy sells common stock and buys bitcoin in weekly update"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ec94634dcb4479df2e68073b",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmU5X19veWRjSFlUVGFkZ0R1TGozeV83Rk9hY0V4d1BpVGlLaWFISGxQanRWdVpmNVg1LWYyUkpYMGtNV1JNTDFwdnB0ZlFNOU56UUhtNVhKMFlfWHRCelFjZWt0QkZzVHFTNVBXZ21WaUE0UnpWWEZiVWVwUkJTUW11TnBPcndHb3RiYkwwVm0zTkxWMlhYbUE0aE8wazZpUkFHc3ozZjlBN0hfY1ZobGhLYXVkWVU?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T12:54:31+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "UK public's inflation expectations rise in November, Citi/YouGov survey shows"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -441,6 +454,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Swiss KOF Economic Barometer declines, yet outlook remains steady"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a4e7ffa7d0c845fc42913cbb",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTZZT2dQOEo0bjk2elRmM3JOM2s0WFhzZXFHZGc3UHJMd1o3Vk5KaGlvRklqQTdLd1BNaWZtLUJyT2R1MDIxaWc0ODIzcUVvZ0hWOFJHVDZ1Y1hoQ1l0Uy1fRk5yNnBtSG5HSzNKdHEyTGkxdHJSWVlqTDV5S3pTU0VNY0lJRFdOVFZDdUlqbU5LdERDOVdOeThQUWVLLXZiZGFiWEdfcVpNVjRqQXpOU3lOSlpPTnNWYkMwVE92Q3NIcXlfdXhjZlhR?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T07:45:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Egypt still attractive to gas investors despite output slump, ex-oil minister says"
     },
     {
       "category": "forex",
@@ -1559,6 +1585,7 @@
     "51f4c2fee1593ae2c4b59557": "2026-11-30T05:15:26.262185+00:00",
     "51f6c541cda51988ec9249f2": "2026-11-27T17:04:10.924535+00:00",
     "52a2dbd3fb3936e5f1368360": "2026-11-27T17:04:10.924535+00:00",
+    "535970c669df00bb477cf8b8": "2026-11-30T14:00:41.741494+00:00",
     "54169385945d957f084c77cd": "2026-11-29T05:45:30.259046+00:00",
     "582a3cdc5b62e21d3ae54204": "2026-11-28T14:30:37.621047+00:00",
     "5982d38910e67fb93eaa53e1": "2026-11-28T12:31:20.350160+00:00",
@@ -1623,6 +1650,7 @@
     "9f11588bba2b1486d8b8123b": "2026-11-30T13:00:47.675671+00:00",
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
+    "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
     "a9b2b574e11ded8176b31145": "2026-11-29T09:45:26.189080+00:00",
     "aa03fb8804afc40b4c1c95c8": "2026-11-27T17:04:10.924535+00:00",
@@ -1677,6 +1705,7 @@
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
+    "ec94634dcb4479df2e68073b": "2026-11-30T14:00:41.741494+00:00",
     "ecd9f346f8bc6e2434799ab2": "2026-11-27T17:04:10.924535+00:00",
     "ed7de8a929b92a34e8fe2373": "2026-11-27T17:04:10.924535+00:00",
     "edf36c9af3f037e8566362bd": "2026-11-27T17:04:10.924535+00:00",
@@ -1697,6 +1726,7 @@
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00"
   },
   "seen_titles": {
+    "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "0992f2558f028491": "2026-11-27T17:04:10.924535+00:00",
@@ -1765,6 +1795,7 @@
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
     "5c41d9037b699ac3": "2026-11-27T17:04:10.924535+00:00",
+    "5d181c080693e631": "2026-11-30T14:00:41.741494+00:00",
     "5fde1ed80c3c61ba": "2026-11-27T17:04:10.924535+00:00",
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "61ce95cb689b08dd": "2026-11-28T12:30:12.941285+00:00",
