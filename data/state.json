@@ -629,6 +629,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "30360f99b7d013e44875374c",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTZhN1ZheTN0ZTBKLTFQVVVXWW5NdzRCQnR6TEVER3JOZUVxMEtmWjB0RU5vN2tHMTBiN2dIaEcwYlVEcEpFaV9NZTljb0kweFY2TjV3LVFNU09GQ05CYkwyaGZva0hDcGJ2VkhSTVZsWmhTMGhTVHdtT0tobl9qNnl2UnhsS1BKSHpZWdIBkgFBVV95cUxOdi1RakxrV19RUVg1dF9McWdxS1U1aWRYZi1EdlkwTFJaVVg1SmNwcjJjYkdyOG1Qc3o4bFBLTTFIYTY4T2NNTXFwLU04dGxoRndCb3phc1dmUEllM2EzVFF0UXp4VGxIZW1iTk5CWEhWNlBxRnZxOTd5MlJYcXV5ckJqU3FuaFlIendoLXNPZXpadw?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T01:05:13+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "EUR/USD Remains Near March 2025 Lows as Fed Decision Approaches"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "94577ac429b321c88505aea1",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
       "previous": "",
@@ -1278,7 +1291,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T10:15:26.302110+00:00"
+    "fetched_at": "2026-11-30T11:15:33.214918+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -1315,6 +1328,7 @@
     "2a9ed52e6d16cbdb2cc6d54f": "2026-11-30T00:45:38.183886+00:00",
     "2abf0cd818bfda83a921cc58": "2026-11-30T07:00:41.994938+00:00",
     "2fde025d31fcc5803e963389": "2026-11-29T09:45:26.189080+00:00",
+    "30360f99b7d013e44875374c": "2026-11-30T11:15:33.214918+00:00",
     "3143691cb147ebb16dabd42f": "2026-11-27T17:04:10.924535+00:00",
     "317838fad5beea2fa387b472": "2026-11-27T17:04:10.924535+00:00",
     "31b4d21423b32be17fb230b4": "2026-11-27T17:04:10.924535+00:00",
@@ -1506,6 +1520,7 @@
     "31f411639eeabb80": "2026-11-30T10:30:38.109947+00:00",
     "33001f6fbc1a5bf9": "2026-11-29T18:15:25.516929+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
+    "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
     "3d5ae8977f397bae": "2026-11-30T11:00:46.457257+00:00",
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
