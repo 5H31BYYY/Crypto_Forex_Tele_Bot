@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7aca7fe3932286533c196d58",
+      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "previous": "",
+      "published_at": "2026-11-30T04:15:23+00:00",
+      "source": "CoinDesk",
+      "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -797,7 +810,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T03:30:37.235451+00:00"
+    "fetched_at": "2026-11-30T04:30:47.735144+00:00"
   },
   "last_digest_date": "2026-11-29",
   "seen_ids": {
@@ -873,6 +886,7 @@
     "738e277170345d9da413cb44": "2026-11-28T12:30:12.941285+00:00",
     "75f56dc66bff4625a7cd0dea": "2026-11-28T12:31:20.350160+00:00",
     "773d59f48df6cae3d0e72d0e": "2026-11-27T17:04:10.924535+00:00",
+    "7aca7fe3932286533c196d58": "2026-11-30T04:30:47.735144+00:00",
     "7b787de6b7ef6d1f87ec658e": "2026-11-27T17:04:10.924535+00:00",
     "7bd8843f65080541f24201ad": "2026-11-27T17:04:10.924535+00:00",
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
@@ -1068,6 +1082,7 @@
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
+    "d6120101fd0490e7": "2026-11-30T04:30:47.735144+00:00",
     "d6377249238b547f": "2026-11-29T17:30:35.416717+00:00",
     "da6e5f90d48cdd46": "2026-11-29T13:30:36.601691+00:00",
     "db9420c61e7ddf89": "2026-11-27T17:04:10.924535+00:00",
