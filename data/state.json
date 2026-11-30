@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "47aab9806e83be41817060de",
+      "link": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019",
+      "previous": "",
+      "published_at": "2026-11-30T13:18:42+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Cyber Monday online spend set to hit over $15 billion, Adobe Analytics forecasts"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -25,6 +38,19 @@
       "source": "The Block",
       "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
       "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d2965f9fa3621e3fe1ecea33",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZVVubDNWT2psODJqNXpnS2Fwemd6b0tFT0tYRHJVYmJRR2h4RGxicGdNNkdhV0tORWJMdjlPWEl6V0JNM1NrWE1ETDdVS2dtOXdXb0tmMjlrOWlLaW1uc0dMVVJmRURQUGhPemdKTy1qSkpSZk9FVXpQN1VvQk14MHRCeEN3aGVXemRPdVRDN3BpVDJvWlHSAZsBQVVfeXFMTWp1RjdQTEEtdi1ZbG1Qb1RFZERlaGRWdG9sTE5fSHpaZG1PTDU5enlOc3QtQTQzWEFYOWRITXRYWTNMalRZekpWZVlpVHU2NGJ0ZkNmLU50czRTT0lGZ0VEVG9EWDhjcFJwdXd3c0JEMGxsOUV4R0Z5RGFMZFA5TEQyS3Q5RHZ0R25TRzdkUG8yOUdjd2tYUUQxSjA?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T13:07:38+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Germany inflation rate of +2.6% expected in November 2026"
     },
     {
       "category": "crypto",
@@ -1460,7 +1486,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T12:30:39.209505+00:00"
+    "fetched_at": "2026-11-30T13:45:27.161674+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -1525,6 +1551,7 @@
     "46accf0c52e2966c9d0af38d": "2026-11-27T17:04:10.924535+00:00",
     "4718b8b1901fde510d013d60": "2026-11-28T12:30:12.941285+00:00",
     "475055bf05f870bbed6bcf22": "2026-11-27T17:04:10.924535+00:00",
+    "47aab9806e83be41817060de": "2026-11-30T13:45:27.161674+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -1628,6 +1655,7 @@
     "cdb53a77db8aab7871ff3cb8": "2026-11-29T22:30:35.124693+00:00",
     "cf62f5b0e67f4bdec534b7ea": "2026-11-30T07:45:32.824522+00:00",
     "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
+    "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
     "d6c4184f2bb64ee86d8c3380": "2026-11-27T17:04:10.924535+00:00",
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
     "d9b1d326b2d6442e08d30cae": "2026-11-27T17:04:10.924535+00:00",
@@ -1819,7 +1847,9 @@
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
     "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
+    "cc9a7e4467dd132b": "2026-11-30T13:45:27.161674+00:00",
     "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
+    "ce2626058b3b86b7": "2026-11-30T13:45:27.161674+00:00",
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
