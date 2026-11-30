@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9596cceac320956f09bc0b71",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "previous": "",
+      "published_at": "2026-11-30T14:18:05+00:00",
+      "source": "The Block",
+      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "47ef193dae33a4941e916be4",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T13:43:50+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US stocks set for higher open as AI trade steadies after volatile run"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1195,19 +1221,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold Outlook: Can XAU/USD Sustain Its Recent Rebound?"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2fde025d31fcc5803e963389",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T08:28:33+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist"
     }
   ],
   "ff_cache": {
@@ -1591,6 +1604,7 @@
     "4718b8b1901fde510d013d60": "2026-11-28T12:30:12.941285+00:00",
     "475055bf05f870bbed6bcf22": "2026-11-27T17:04:10.924535+00:00",
     "47aab9806e83be41817060de": "2026-11-30T13:45:27.161674+00:00",
+    "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -1655,6 +1669,7 @@
     "94577ac429b321c88505aea1": "2026-11-30T11:00:46.457257+00:00",
     "9473f733caeba4ca519da64a": "2026-11-30T12:45:31.672051+00:00",
     "94c190702a341564bf930260": "2026-11-30T00:15:36.412687+00:00",
+    "9596cceac320956f09bc0b71": "2026-11-30T14:30:36.603290+00:00",
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
@@ -1754,6 +1769,7 @@
     "16487608787d7128": "2026-11-27T17:04:10.924535+00:00",
     "1730225d0a54681e": "2026-11-27T17:04:10.924535+00:00",
     "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
+    "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
     "1cb10ef03a7953e7": "2026-11-28T19:15:34.271835+00:00",
     "1d4109774bd633ed": "2026-11-28T14:30:37.621047+00:00",
@@ -1912,6 +1928,7 @@
     "dff29f0845291c1a": "2026-11-28T20:45:25.210007+00:00",
     "e01e6d2d9deee13d": "2026-11-30T07:45:32.824522+00:00",
     "e0e23ddde809ee48": "2026-11-30T07:00:41.994938+00:00",
+    "e23c05e460bc40b4": "2026-11-30T14:30:36.603290+00:00",
     "e2cad52c96d0223f": "2026-11-27T17:04:10.924535+00:00",
     "e50dc06be006ca02": "2026-11-27T17:04:10.924535+00:00",
     "e62624a28f5752bd": "2026-11-30T08:30:34.181514+00:00",
