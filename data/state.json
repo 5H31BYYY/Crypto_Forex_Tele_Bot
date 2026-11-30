@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1174f34332a660fe6ff2c4b4",
+      "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+      "previous": "",
+      "published_at": "2026-11-30T12:10:44+00:00",
+      "source": "CoinDesk",
+      "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
+      "title": "Live updates: Bitcoin holding near $59,000, with stocks set to open higher"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3e41b68538f05481de653ad7",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T12:02:32+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1330,7 +1356,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T11:15:33.214918+00:00"
+    "fetched_at": "2026-11-30T12:30:39.209505+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -1344,6 +1370,7 @@
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
     "0a2791454683dadc1ffdbc00": "2026-11-28T12:18:37.946202+00:00",
     "0bc672b89c0f41c0695f74ec": "2026-11-30T03:00:50.705907+00:00",
+    "1174f34332a660fe6ff2c4b4": "2026-11-30T12:30:39.209505+00:00",
     "1195b6dca8545347e883084f": "2026-11-27T17:04:10.924535+00:00",
     "11ee37508184ee51e30a9e3e": "2026-11-27T17:04:10.924535+00:00",
     "136705e463d0c34daad18f33": "2026-11-28T20:45:25.210007+00:00",
@@ -1379,6 +1406,7 @@
     "3b1c98f857a5bb0d91fbd68a": "2026-11-28T08:16:46.503039+00:00",
     "3b67f463288d21fb03b876fb": "2026-11-29T21:30:38.384514+00:00",
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
+    "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
     "43f146c0f4f192289dc88436": "2026-11-30T08:30:34.181514+00:00",
     "44447fbbd287c84b5b673a4e": "2026-11-27T17:04:10.924535+00:00",
@@ -1670,6 +1698,7 @@
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
     "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
+    "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
@@ -1698,6 +1727,7 @@
     "edf244b56fffee26": "2026-11-27T17:04:10.924535+00:00",
     "ef03248add85687e": "2026-11-30T10:30:38.109947+00:00",
     "f00fad44200e6b5e": "2026-11-28T15:30:39.472443+00:00",
+    "f0d8d4989c9e9ebd": "2026-11-30T12:30:39.209505+00:00",
     "f108a48295f72034": "2026-11-28T15:30:39.472443+00:00",
     "f14385fa33d12687": "2026-11-30T08:30:34.181514+00:00",
     "f16bb209c598bef5": "2026-11-30T05:15:26.262185+00:00",
