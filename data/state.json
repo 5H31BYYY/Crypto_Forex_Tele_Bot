@@ -1650,19 +1650,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Oil and Stocks Drive Rates Lower, and Take Some Shine Off the US Dollar"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bfc19326b4d73225dd1339f6",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T15:04:12+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Emerging markets will overtake developed economies by 2034, report says"
     }
   ],
   "ff_cache": {
@@ -1904,7 +1891,7 @@
       {
         "category": "calendar",
         "currency": "CAD",
-        "forecast": "20.3K",
+        "forecast": "19.2K",
         "impact": "High",
         "item_id": "b9cf76e1f80804351213db0f",
         "link": "https://www.forexfactory.com/calendar",
@@ -1943,7 +1930,7 @@
       {
         "category": "calendar",
         "currency": "USD",
-        "forecast": "92K",
+        "forecast": "94K",
         "impact": "High",
         "item_id": "ab9e3d411f51a89f2e7a7b01",
         "link": "https://www.forexfactory.com/calendar",
@@ -1969,7 +1956,7 @@
       {
         "category": "calendar",
         "currency": "USD",
-        "forecast": "53.1",
+        "forecast": "53.4",
         "impact": "Medium",
         "item_id": "60c8b1da41ecc2dbc7b149ef",
         "link": "https://www.forexfactory.com/calendar",
@@ -1993,7 +1980,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T20:15:29.768099+00:00"
+    "fetched_at": "2026-11-30T21:15:30.800076+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
