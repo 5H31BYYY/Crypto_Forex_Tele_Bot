@@ -14,6 +14,19 @@
       "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "bbc8f18df219c695063c875f",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzYyOE5uR3FUNU5TblZpZFBZZDlfQlJvaG5UNFRWQlE4MVFEZ3hrSDVrYVc5WHVXN1pCd2tFUXJUbFlvdEJIaWY2SWxNTDZHemFUdHBxN2NhNzdxTHRQanFRRm43NDcxWWRRbTdOVFY2ZWZUeDZxZU1YOW4yYUtROVQwSGlmNEwwYjgtRWZ2V0VCZUt0Q1HSAZsBQVVfeXFMTkl4NUpXUW5JNnY4ZjhWb3lfdTJ6OUhrTWFjcWpqaVFJbU02MkQxa1p3ZWZ2Y0otQlFSeEtSS3hXZGtpNmZ3WWlRemVnVWNic2Rkc0trdnowbXBzMHJMb2NfLVRDdnFUb0tlLVdyS1JEOUFQNV94WXZFNTY4aEV4d2drY042QkY0RmR3clZIN1JkcmtyWkdhZFJOcjg?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T22:01:15+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Where’s the “Dollar Debasement Trade” Now? Hype Works until it Doesn’t. But Long-Term, there Are Real Issues"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -805,6 +818,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "Italy EU-harmonised CPI stable at 5.6% y/y in November, in line with forecasts"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e5edafbd088ddde3e2653596",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVpuX0R2eXBuNF9UYWJpS3pGbmExR1dHYXQzQlk5SEcxZVgzUUNQZWpqbDJsRG4xRXZkd3N5VC1iSU5FQS1ldmpPUmZnRTZUd24yZno4Q2lGZmxtbFpOM0JSbXJ0N0NvOHM1bDhvRzIzNHVsdkxTNHduWlB0UEVfLVFBNUxPSnRZcno3azdIcWhKek1kQjQ2OEJjR1JEX3RJXzVrLTh3Y21oSWFGbHg1dQ?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T10:21:43+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan"
     },
     {
       "category": "forex",
@@ -2006,7 +2032,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T21:15:30.800076+00:00"
+    "fetched_at": "2026-11-30T22:30:38.227622+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2197,6 +2223,7 @@
     "bae2b14be904599f1bfb3459": "2026-11-30T20:45:25.265225+00:00",
     "bb024a7edbb73d68d05b0ec0": "2026-11-30T17:00:44.129248+00:00",
     "bbc234a1afc04d839371d82f": "2026-11-30T15:00:53.296621+00:00",
+    "bbc8f18df219c695063c875f": "2026-11-30T22:30:38.227622+00:00",
     "bf084bc8573e635b7ee9f857": "2026-11-30T14:45:28.048939+00:00",
     "bfc19326b4d73225dd1339f6": "2026-11-29T15:15:27.456498+00:00",
     "c0ebd965c045b689d531ec8e": "2026-11-28T12:18:37.946202+00:00",
@@ -2233,6 +2260,7 @@
     "e3db0f73464b86793ac64688": "2026-11-30T08:00:41.126944+00:00",
     "e4ea70bea1f9252296b85232": "2026-11-30T01:45:26.141928+00:00",
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
+    "e5edafbd088ddde3e2653596": "2026-11-30T22:30:38.227622+00:00",
     "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
     "e7657e9f87736125dff45199": "2026-11-30T03:00:50.705907+00:00",
     "e8516bbac116f1c55e2d138d": "2026-11-30T09:30:39.824061+00:00",
@@ -2314,6 +2342,7 @@
     "32537c4f22cf7ea2": "2026-11-30T17:00:44.129248+00:00",
     "33001f6fbc1a5bf9": "2026-11-29T18:15:25.516929+00:00",
     "352a1850064f67db": "2026-11-30T15:00:53.296621+00:00",
+    "3681621333d49f69": "2026-11-30T22:30:38.227622+00:00",
     "387c4d9a4befbf74": "2026-11-30T20:00:43.020795+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
     "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
@@ -2479,6 +2508,7 @@
     "e738410769c2d36b": "2026-11-30T13:15:25.771455+00:00",
     "e7820a37b68d08cb": "2026-11-28T16:15:26.084831+00:00",
     "e83ece3d8e89f855": "2026-11-27T17:04:10.924535+00:00",
+    "e85e7941d3078144": "2026-11-30T22:30:38.227622+00:00",
     "e8a1e887ab971001": "2026-11-30T17:15:28.467497+00:00",
     "e94096a933299775": "2026-11-30T09:00:44.759638+00:00",
     "e9dfc55235bcd166": "2026-11-29T22:30:35.124693+00:00",
