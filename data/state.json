@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "0489c5747f6939de9fa7187e",
+      "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "previous": "",
+      "published_at": "2026-11-30T15:08:11+00:00",
+      "source": "CoinDesk",
+      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1637,6 +1650,7 @@
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
     "046c126c75bb2b25c3dd1eea": "2026-11-28T00:22:43.217217+00:00",
+    "0489c5747f6939de9fa7187e": "2026-11-30T15:15:34.198580+00:00",
     "04e2d2ef15e8fe7ab8c51450": "2026-11-30T03:00:50.705907+00:00",
     "04f1d7d6b32e3cb76b3831bf": "2026-11-28T18:30:36.819948+00:00",
     "06d3783eaa541c0b2de27f0c": "2026-11-30T13:15:25.771455+00:00",
@@ -1923,6 +1937,7 @@
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
+    "5b0d96663d342cb1": "2026-11-30T15:15:34.198580+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
     "5c41d9037b699ac3": "2026-11-27T17:04:10.924535+00:00",
     "5d181c080693e631": "2026-11-30T14:00:41.741494+00:00",
