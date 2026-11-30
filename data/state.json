@@ -40,6 +40,19 @@
       "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "015fc66e9d54ba0e8388d6e1",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaC1mU2dFaWJrNm11LVVubWl2WnZHWXBqRUhCa1FNWkpqcFV2WGdxME1hNElqWUU0b3d4YVVDY2lIenZNa0hucGhWTEQzNGZ4OTJlRmZzaWc3UTNWV0VCc3hLWHhKZDhUSEZ1Y0tReXFaRWNEbWltRUEyVnNIT29jOXlLbEYzQ2E5Q2dtLVFWeWFxZ3pxNjdIRjFR0gGfAUFVX3lxTFB2MHFTV1VldlNWNDd0YlpzRmJtbGdwTTlsM1BHT1hSdFBCMzVHT05DdERyR0dOQ1Z1TEZTdHhXUDZvVUpIcnlfZXZDMXdLMmcxYmxfbzY0SjI5OEs5ckRkNWxlRWx2cVZpNEpydW1ERWp6c2JZNzloRk04VmZITkpQUWNkUU5rNEFPZklfUUpfZm11a09wUlFzaDdYM2JQYw?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T22:35:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "EM currency weakness puts foreign currency debt back in focus"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -194,6 +207,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Ranked: The Multimillion Dollar Cost of AI Breaches, by Type"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e3172f530a215bf2ace29571",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOV82eUVkcnpFcFhQQXVXV1Jta202djBpRUpNczRib3lLQ2dib3BIUEdJRnlpS2hDQzBOZzRwLWNuX2JqQU03dFoydXdpYVJCUG1WOFp2bnNRTkJZZjVreGlrdno3c1pPa0pRTVVKTEVkTlAtY0pGeEFUM3JENVNrUWJlQVdKSmdpcFB6YjBhcWZWcHR2azBXSmtiQnYzTkFiYXJDa0tkSEJJcEJITWowN1RiQ1pwRjNTNHJZdlg0MTYyNkkyUGlQejVJaWFDRVBLaGJZMi1ldw?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T18:39:38+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Sol-Gel's skin cancer prevention gel meets main goal in late-stage study"
     },
     {
       "category": "forex",
@@ -2077,6 +2103,7 @@
   "seen_ids": {
     "00dcd63ec71c983ecb6faaee": "2026-11-28T08:16:46.503039+00:00",
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
+    "015fc66e9d54ba0e8388d6e1": "2026-11-30T23:45:26.572343+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
     "046c126c75bb2b25c3dd1eea": "2026-11-28T00:22:43.217217+00:00",
     "0489c5747f6939de9fa7187e": "2026-11-30T15:15:34.198580+00:00",
@@ -2300,6 +2327,7 @@
     "e282611a15ddf2797646500f": "2026-11-28T12:30:12.941285+00:00",
     "e283fe355372073a723bfa74": "2026-11-30T15:30:37.673964+00:00",
     "e2beec851e5c1816add8a744": "2026-11-30T15:00:53.296621+00:00",
+    "e3172f530a215bf2ace29571": "2026-11-30T23:45:26.572343+00:00",
     "e3db0f73464b86793ac64688": "2026-11-30T08:00:41.126944+00:00",
     "e4ea70bea1f9252296b85232": "2026-11-30T01:45:26.141928+00:00",
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
@@ -2420,6 +2448,7 @@
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
+    "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
@@ -2465,6 +2494,7 @@
     "858a27663e15d7b2": "2026-11-29T22:30:35.124693+00:00",
     "86c0a59a12f762ce": "2026-11-30T00:15:36.412687+00:00",
     "87affbcae62e9451": "2026-11-30T23:30:47.688764+00:00",
+    "880d61d3704bfea9": "2026-11-30T23:45:26.572343+00:00",
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
