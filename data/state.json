@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "af4a32ce4dde67252c3462a8",
+      "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
+      "previous": "",
+      "published_at": "2026-11-30T12:48:17+00:00",
+      "source": "The Block",
+      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and...",
+      "title": "DeFi Basics"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "1f24b89b6210442822ed90f0",
       "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
       "previous": "",
@@ -1078,19 +1091,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e218e8a6cf7306ed0827a264",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGtic25aZlJjQy1BbnFtVU5paVhJSHJ2XzZRWmtERFRmRll0WFpNcWh4N2RBZTZHSnB5MmNjR19MLTFYYVdKcktkU25NZ0FyTjJYcllMZlBuTDdTWUJRQ3AwTm9KclhXOHE1dG85bTJ0VG90WEZ6c05NekJaSzJaX1FpVXlGQi1ZeXdRTjBrbENkT0JZSDlr?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T06:48:24+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "The dangers of leverage in the forex"
     }
   ],
   "ff_cache": {
@@ -1537,6 +1537,7 @@
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
     "9bb8cd11c050bd8ea5cd0647": "2026-11-27T17:04:10.924535+00:00",
+    "9f11588bba2b1486d8b8123b": "2026-11-30T13:00:47.675671+00:00",
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
@@ -1550,6 +1551,7 @@
     "ad63a23260b3e98b2551e76d": "2026-11-30T04:00:46.015903+00:00",
     "ae142b91d196cf95760c7d42": "2026-11-30T07:15:28.850851+00:00",
     "af3f49c716f2bb20c13830ce": "2026-11-27T17:04:10.924535+00:00",
+    "af4a32ce4dde67252c3462a8": "2026-11-30T13:00:47.675671+00:00",
     "b1319699c6766a6ba508d962": "2026-11-30T11:00:46.457257+00:00",
     "b3cc19256c200a17c8fe583e": "2026-11-30T09:00:44.759638+00:00",
     "b4d984a2b2b52e7d12de84f3": "2026-11-30T03:00:50.705907+00:00",
@@ -1728,6 +1730,7 @@
     "9d11b6adba2f223e": "2026-11-29T17:30:35.416717+00:00",
     "9e46395c5b909f4a": "2026-11-27T17:04:10.924535+00:00",
     "9e8d4f753102ef78": "2026-11-29T22:45:26.145544+00:00",
+    "a1868925ae46b0ce": "2026-11-30T13:00:47.675671+00:00",
     "a1d3c713d1912837": "2026-11-28T12:30:12.941285+00:00",
     "a4fa06c4d70c0238": "2026-11-30T01:45:26.141928+00:00",
     "a529202fc756a65a": "2026-11-27T17:04:10.924535+00:00",
