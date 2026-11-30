@@ -66,6 +66,19 @@
       "title": "German retail sales rise 0.5% in October after September drop"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "b59f46e716e0645d11f41f86",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVp3OVlpWV9VRVdMcXRzTWY4RFNoc2paaTlTeEEzX0NWTGNnay1MWU5xS2xjQjVMN0VQOENhd0k2T0RrYjlVaGRldW9lTGFZWUQ0MnNSNG9XaHVDajczNi1zQkVvSFJhZjhLQlFFMlU4MjAzdEt6YThoa1VGNjFpaUc1N0h6N1FmbEdj0gGQAUFVX3lxTE9lSWNQQ0VZcUxhWVVpekdPMENScUUxZ2ZJTTJtNUt5MXdlRUdZbkZ4UHVBQnVUNXBvWkRyM2wyRjdYU3JuOHVWWWprU0gzTlpGU2hDSmY1YjNibnVJLTBkUm9UZEpTX0Z5dkJyYUcxYURKVGwxanFmd3h1WHlDRllvSWxMck9tZGllUFRpVW5TaA?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T06:57:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1151,6 +1164,7 @@
     "ae142b91d196cf95760c7d42": "2026-11-30T07:15:28.850851+00:00",
     "af3f49c716f2bb20c13830ce": "2026-11-27T17:04:10.924535+00:00",
     "b4d984a2b2b52e7d12de84f3": "2026-11-30T03:00:50.705907+00:00",
+    "b59f46e716e0645d11f41f86": "2026-11-30T08:15:27.039070+00:00",
     "b5f4e03e3de4e1f1f3477c04": "2026-11-27T17:04:10.924535+00:00",
     "b88cf41d002489028b3ae858": "2026-11-27T17:04:10.924535+00:00",
     "b909a722f8012e6b622d914a": "2026-11-28T13:15:27.546430+00:00",
@@ -1230,6 +1244,7 @@
     "2c0483c7c4de8802": "2026-11-27T17:04:10.924535+00:00",
     "2c295c88cc8ce585": "2026-11-27T17:04:10.924535+00:00",
     "2cd2a7a3c5ca7e1f": "2026-11-28T08:16:46.503039+00:00",
+    "2f2ec14b92447725": "2026-11-30T08:15:27.039070+00:00",
     "3035749951162be5": "2026-11-27T17:04:10.924535+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
     "33001f6fbc1a5bf9": "2026-11-29T18:15:25.516929+00:00",
