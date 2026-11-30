@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "09d67a10237f3547c2a5b152",
+      "link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "previous": "",
+      "published_at": "2026-11-30T19:09:31+00:00",
+      "source": "CoinDesk",
+      "summary": "Agent orders are growing fast, but remain a sliver of commerce: Forter saw 115× year-over-year growth, while agents made 68.3 million blockchain payments worth $3.7 million in Q3.",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1507,32 +1520,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Emerging markets will overtake developed economies by 2034, report says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6d537cb7d26502e8239ca942",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG1KQjBVN1dNUXZKZWZKWHRYQmI1WHp4ZVBYZnRBWXdJcEgzYmdFRHJjMEYxWDFFSXFHNzV4Ri1BdnN5dkJpT1FhZ05YZU5mMmhFQkpLSzRGODZMbHVGQXY0aUNoQ0pnbHNBeWxPeDBGOVo0VTRVMWNBNmFscGhZYUZLdGo0M3JLN2JXdDlfT2g5UEhFaGV2cUZVTU14dG91ejlNeDVJaWdiNFZEeVgyTjdMNlVVbVVaOWRkc1ZHS00wTzFpY0g2Tktaaw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T13:11:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "eba8dcf9727888881dd80b9f",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEZXdDBVV19yUzZGSnUyOXU5bXgwUE9fTHE2U2x4dU1jUHlud2xWU1hXQ1ZqWVFyOUp3WjVMeThSX055OVdFWWttWkFDM19XUk9QSkwyNkNUaUxWamRpcUpERTBkak1DSl9wT3AxSWphY3duaE1Va0pLUkVseHVUNkRobXQzRjhadUHSAY8BQVVfeXFMT1JhbExITm1kc1E0YTJxSW9CMnRlMDZWOXlRemZlWkNxZklOVXdHTjFRbTlmUVFkRkpGdGxYLXU1cXVIbFhKbkFNT1puMl9YWlA3V2dtXzU2bU5LS3I5N3l2NWx3Nkd3WVdLOWhhRl9sazdXaEJkQnM2WElDOFkxak01SHQzMWlsbjZvdDlMRHc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T13:01:22+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Iran rial hits record low near 3 million per dollar as sanctions and blockade weigh"
     }
   ],
   "ff_cache": {
@@ -1850,7 +1837,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T18:00:49.125837+00:00"
+    "fetched_at": "2026-11-30T19:15:27.676535+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -1865,6 +1852,7 @@
     "0972e0bc5f3aaaffddde1793": "2026-11-30T13:15:25.771455+00:00",
     "099555db6b6ebfc2e5fbb7d4": "2026-11-28T08:16:46.503039+00:00",
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
+    "09d67a10237f3547c2a5b152": "2026-11-30T19:15:27.676535+00:00",
     "0a2791454683dadc1ffdbc00": "2026-11-28T12:18:37.946202+00:00",
     "0bc672b89c0f41c0695f74ec": "2026-11-30T03:00:50.705907+00:00",
     "1174f34332a660fe6ff2c4b4": "2026-11-30T12:30:39.209505+00:00",
@@ -2167,6 +2155,7 @@
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
+    "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
