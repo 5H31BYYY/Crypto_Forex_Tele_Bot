@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "36b5c6a475505d2b2444c0ad",
+      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "previous": "",
+      "published_at": "2026-11-30T23:29:27+00:00",
+      "source": "CoinDesk",
+      "summary": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "8122414acabe9fdb5b909c9f",
       "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
       "previous": "",
@@ -701,6 +714,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "OPEC+ Buys Time but Market Won't Wait"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ffa782e756c4200dab129ca2",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnVLRDRpNGRkR3BKTFJfbktuNUhzSHJXYlYwcFlwOURzUTJQczJleFAyZlB4RnBoanUwdENDVmQ2dDlJWTMzTUtFel9YeGdvdjY0RzIwUEZGRDJlV19KcThHT1Z2UjZ2Ui11am1BdjBTT05JbHNBeGRIYXZQb0NRQlVTLXBLbENwN2J3azN4RWVRak5oeG14MklKbVB1ajlFeUQ4VTBXZVNGNXNIXzUxLTRVNjVNZVZFZUllZllNZ2V4dUdXaGkycGZCT3E?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T12:14:08+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Iraq's SOMO delays some Basra crude loading to December from November due to over-allocation"
     },
     {
       "category": "crypto",
@@ -1715,19 +1741,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold’s bad year is getting worse. Why its price keeps falling"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2561f9d302fc696f4fab5581",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkxnaVdqekZIZUl0SU1mU09va2FJbFBfaUZKUVBrQ0NVczJUTnBDMnJyQ2ZHVHlWX2VYZl9maUt3ekM5TmxBbktsQnRaQ0JtWlFscjZzOTJEQTBiNFdGRzNsYjNfSjdwSmRUNko0c2k4eEZaMzlqMnFrVmhrNlhMOXplMkZVZUk4Y05zaNIBkgFBVV95cUxQUjJiUTVWQXY1eFV1a01YR2NLU1A0MUVFTmp6bHdxNThzbXg2UFZqdFAxUWNXS21iUG9Qd1ZYT3JjMkhPTlVDcU1meEpLQkxSOTVvbkIwNE9WeFVTODVQcFBnZlJxLXRNLUN5TExqVFdXYVhzbE03Yk8yY1hRXzZ0THlOR1ljVElDcDQtQ3RZRHJidw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T17:23:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "42nd OPEC and non-OPEC Ministerial Meeting"
     }
   ],
   "ff_cache": {
@@ -2058,7 +2071,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T22:30:38.227622+00:00"
+    "fetched_at": "2026-11-30T23:30:47.688764+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2118,6 +2131,7 @@
     "31b4d21423b32be17fb230b4": "2026-11-27T17:04:10.924535+00:00",
     "323ea469729094017da8843e": "2026-11-30T10:30:38.109947+00:00",
     "32f1b01db6a43e52cdb3a2d4": "2026-11-27T17:04:10.924535+00:00",
+    "36b5c6a475505d2b2444c0ad": "2026-11-30T23:30:47.688764+00:00",
     "36c156e10e7fb3e1b8f2e799": "2026-11-30T19:30:35.864299+00:00",
     "3753ab5b9890d9ce8eb0d5e3": "2026-11-29T17:30:35.416717+00:00",
     "377f82f018108966398c8c84": "2026-11-30T19:00:40.658710+00:00",
@@ -2319,7 +2333,8 @@
     "fa1daa2b463c78aea3e3c96f": "2026-11-30T14:15:40.667179+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
-    "ff58916a993cb8d8143708a2": "2026-11-30T21:30:46.429741+00:00"
+    "ff58916a993cb8d8143708a2": "2026-11-30T21:30:46.429741+00:00",
+    "ffa782e756c4200dab129ca2": "2026-11-30T23:30:47.688764+00:00"
   },
   "seen_titles": {
     "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
@@ -2449,6 +2464,7 @@
     "857d5efa290ba4a4": "2026-11-30T15:00:53.296621+00:00",
     "858a27663e15d7b2": "2026-11-29T22:30:35.124693+00:00",
     "86c0a59a12f762ce": "2026-11-30T00:15:36.412687+00:00",
+    "87affbcae62e9451": "2026-11-30T23:30:47.688764+00:00",
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
@@ -2490,6 +2506,7 @@
     "af1e19ad42c01392": "2026-11-29T22:30:35.124693+00:00",
     "b0782e3b405b8b0d": "2026-11-30T12:45:31.672051+00:00",
     "b1fe54b86ac23102": "2026-11-28T12:18:37.946202+00:00",
+    "b2eaec935db5cf6c": "2026-11-30T23:30:47.688764+00:00",
     "b5a11cf6dab0bcdb": "2026-11-30T02:15:27.963483+00:00",
     "b6136862464df304": "2026-11-30T16:30:36.798167+00:00",
     "b8b627837b4a3cae": "2026-11-28T12:18:37.946202+00:00",
