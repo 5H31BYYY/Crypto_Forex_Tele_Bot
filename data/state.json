@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8fbbf56451e6f22465b05eb9",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWM3MDBJLXd6ZmFUOGQtRHY0d0RUaU9yNC1lQzZBRy1wUFpWeHFJZUZ6NWtkTVdCTnB6eE52ZVNQLWg4el9HSFJEQzczVkhCMFRKLW5SOTZpMl9tWTJJRmFCUUNrLW5LOFlBMzl0YTZwOGJWamFvM05jRlJIRzVwRkZZLW9qTFVJenc3Z2c1RDNuLW05aWl6M0Z2WHg1Z3FO0gGmAUFVX3lxTE8zS1JLR09ISXFvU0tCeWFiQnZ3bmFRRFRpbE9lREJaQXZxUXUtbWp3c05ZX1lkZUctVERPNXVzeXhQd3ZPcTNVNzVyU3BlUENsS3J6MFpYNTN0aEpmTWdTdW5HWUxPSGptRmw3eDRaS0Q3dU5lTUdJSlpzWXRoMUttZzhWY0ttM0RNbGNSUEJoQXpRd1EtLVV6cXk2Wkd4a1I2eUVmS0E?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T11:57:31+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Reuters: Three sources said Iraq is considering suspending its OPEC membership due to disagreements with Saudi Arabia over production capacity"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1437,6 +1450,7 @@
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
     "8e0b0a2a85be665c6c9af9af": "2026-11-27T17:04:10.924535+00:00",
     "8f304e93b54e696a1a8b6806": "2026-11-27T17:04:10.924535+00:00",
+    "8fbbf56451e6f22465b05eb9": "2026-11-30T12:11:15.484249+00:00",
     "8fd40e0dd5a4edb9ceebbd07": "2026-11-29T21:15:25.809021+00:00",
     "90d5ff502728fe582464c6b0": "2026-11-30T02:15:27.963483+00:00",
     "90e7d4abb7fcd8c57fde442b": "2026-11-30T08:30:34.181514+00:00",
@@ -1660,6 +1674,7 @@
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
     "c00b73578c06bcbf": "2026-11-27T17:04:10.924535+00:00",
     "c0ce42048744dd84": "2026-11-28T12:31:20.350160+00:00",
+    "c1c6dc1a7fea6f46": "2026-11-30T12:11:15.484249+00:00",
     "c2cac7ee3a5f1cdd": "2026-11-30T07:45:32.824522+00:00",
     "c4e4ae1c74fe0e05": "2026-11-30T10:30:38.109947+00:00",
     "c572d78ccd6811ed": "2026-11-27T17:04:10.924535+00:00",
