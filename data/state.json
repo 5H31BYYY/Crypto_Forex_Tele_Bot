@@ -5,6 +5,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "1deaf1cb039d14c8ac6dac44",
+      "link": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+      "previous": "",
+      "published_at": "2026-12-01T14:19:30+00:00",
+      "source": "The Block",
+      "summary": "American Bitcoin shares rose in pre-market trading after the company agreed to monetize mining site interests with Hut 8 for up to $460M.",
+      "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "82c3240340e3957bf5bb1b2f",
+      "link": "https://www.investing.com/news/cryptocurrency-news/cayman-surpasses-us15bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation-5058835",
+      "previous": "",
+      "published_at": "2026-12-01T14:07:20+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Cayman Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "63440636cc4885a0f882fc60",
       "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
       "previous": "",
@@ -2547,19 +2573,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "German retail sales rise less than expected in October"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6f9479564a524c3eb327e6e3",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaVdSWDZTRDdqOFVfZ3ZxcklidGhxMG1xcUhXeEp2cjN1TkYwOVExdS13X21YRzNxRnlXdmZJd3EyRVkzUF9UdmwtRzk0MWlYcnlrbnJjeGJhWGZtQXctUWdxSHBER1VHWlFYR0ZjbmZhQWNOV0dZM0plZ3RUVVZPUWZZZ28xU3BFLTQ0enc1dS14QllJWXNhZHR0QlpoVkhuTGtaVDc4bkZCdjlWdEZtc3dXdHZhSWZ6M1p5V1FtdnlWbGs?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T08:28:11+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Iraq in talks with OPEC to raise oil quota to 5.9 million bpd, deputy PM for energy says"
     }
   ],
   "ff_cache": {
@@ -2890,7 +2903,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T13:15:35.949234+00:00"
+    "fetched_at": "2026-12-01T14:30:36.086842+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2943,6 +2956,7 @@
     "1d2a7e6be73674864dd9c6fb": "2026-11-30T10:00:41.644786+00:00",
     "1d56e6932a87501e27458715": "2026-11-30T16:30:36.798167+00:00",
     "1d7e7ac60a6defe465a5cbd9": "2026-12-01T06:30:36.011740+00:00",
+    "1deaf1cb039d14c8ac6dac44": "2026-12-01T14:30:36.086842+00:00",
     "1e2e3192f5b2bd5b7f3b003a": "2026-12-01T09:45:30.656364+00:00",
     "1eb67975f2b663422526064d": "2026-11-29T22:30:35.124693+00:00",
     "1f24b89b6210442822ed90f0": "2026-11-30T12:45:31.672051+00:00",
@@ -3005,6 +3019,7 @@
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
+    "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
     "504ebb5a5bfd4f192c636bfc": "2026-11-30T20:30:34.293920+00:00",
@@ -3064,6 +3079,7 @@
     "738e277170345d9da413cb44": "2026-11-28T12:30:12.941285+00:00",
     "74a0769fa13ddd10f02d0dcb": "2026-12-01T09:30:35.881252+00:00",
     "7521a6479dab89c86901eebd": "2026-12-01T09:30:35.881252+00:00",
+    "754d429d83cae1f1005e51ca": "2026-12-01T14:30:36.086842+00:00",
     "75f56dc66bff4625a7cd0dea": "2026-11-28T12:31:20.350160+00:00",
     "773d59f48df6cae3d0e72d0e": "2026-11-27T17:04:10.924535+00:00",
     "777aea1d815339a55356fa01": "2026-11-30T10:30:38.109947+00:00",
@@ -3080,6 +3096,7 @@
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
     "8172cf01cb166c5364bd2b7b": "2026-12-01T08:30:48.036722+00:00",
+    "82c3240340e3957bf5bb1b2f": "2026-12-01T14:30:36.086842+00:00",
     "8329582064e2151b84dd67bc": "2026-12-01T08:45:29.862645+00:00",
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
     "840dd4664dfe73fa3f15a8a4": "2026-11-28T12:31:20.350160+00:00",
@@ -3179,6 +3196,7 @@
     "c6b136900a32ff7458da9e0b": "2026-11-30T10:30:38.109947+00:00",
     "c700afccbe9d996e50d9794d": "2026-11-29T10:45:25.543881+00:00",
     "c9bc4ad436225b0ce4cb9c6d": "2026-11-30T10:30:38.109947+00:00",
+    "ca020ae838c59f1f39a06cc5": "2026-12-01T14:30:36.086842+00:00",
     "ca43f527b6d28f22bdf9fdeb": "2026-11-27T17:04:10.924535+00:00",
     "cad3031cbf19e44e7397943f": "2026-12-01T10:00:41.192693+00:00",
     "cce87ee40b83e5f361391def": "2026-11-30T23:00:41.695459+00:00",
@@ -3354,6 +3372,7 @@
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
     "3fef176813f1cbaf": "2026-11-29T09:45:26.189080+00:00",
     "4012416835acf4cf": "2026-12-01T11:15:28.908281+00:00",
+    "404b8298b76b5f3e": "2026-12-01T14:30:36.086842+00:00",
     "414f348ddb8dd81f": "2026-12-01T05:15:39.655811+00:00",
     "416c71e20e86d800": "2026-11-30T20:15:29.768099+00:00",
     "4187735e61c77f35": "2026-12-01T05:00:40.769622+00:00",
@@ -3382,6 +3401,7 @@
     "4ffbcf9b8790f1f8": "2026-11-30T06:00:39.322489+00:00",
     "5084c98d92d546a6": "2026-11-30T20:45:25.265225+00:00",
     "50da108c36d9d84f": "2026-11-27T17:04:10.924535+00:00",
+    "50f3db67245c1f05": "2026-12-01T14:30:36.086842+00:00",
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
@@ -3438,6 +3458,7 @@
     "794c7a0e7ad6c284": "2026-12-01T04:30:33.570066+00:00",
     "7959912b98182299": "2026-11-29T21:30:38.384514+00:00",
     "7a7108f68974c891": "2026-11-30T05:15:26.262185+00:00",
+    "7b06fc68a84869d9": "2026-12-01T14:30:36.086842+00:00",
     "7b3d4f241f91cadd": "2026-11-30T12:45:31.672051+00:00",
     "7c0d1161a9234162": "2026-11-27T17:04:10.924535+00:00",
     "7de494c274ceeac9": "2026-11-27T17:04:10.924535+00:00",
