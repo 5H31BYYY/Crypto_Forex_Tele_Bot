@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "1e2e3192f5b2bd5b7f3b003a",
+      "link": "https://www.investing.com/news/economic-indicators/italys-third-quarter-gdp-revised-up-to-01-qq-09-yy-5057794",
+      "previous": "",
+      "published_at": "2026-12-01T09:24:22+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Italy’s third quarter GDP revised up to +0.1% q/q, +0.9% y/y"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "3afffb76ca21f43391c89802",
       "link": "https://www.investing.com/news/economic-indicators/swiss-retail-sales-jump-38-in-october-beating-forecasts-93CH-5057782",
       "previous": "",
@@ -272,6 +285,19 @@
       "source": "CoinDesk",
       "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead gains among majors.",
       "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "59e266695297aafd75f18317",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFM0U29VZEpLSERsUmFOUTRqd0lnZlB0cHhUNFZjWm10R0tNN1l2VjRSLWhFcDduT1hEUmJCSDNiQ0lfbzN3ZVdnMWhCcVZXSUJpc1pjMms2TVh3bGl1NnJYR0VNcnhHTzZqUFR3SnJEalZJVThzQm5jUGxSaWF4aWpXVmpvQ3h1M0kyamJyVm5jM2tKakNNMmNnSEtHWHVibGNNMFgxMXFnNWNvY01OZE5vanVwQ0lWY01GX3lnVlpsc00?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T06:34:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth"
     },
     {
       "category": "crypto",
@@ -2235,32 +2261,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Gold poised for third monthly decline as focus shifts to US jobs data"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "711a9f204d27236ae8ee5482",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T03:39:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Gold's bullish outlook remains bright, but rebound likely to be slow"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ba62269b467c4b166fab1929",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMlpvM1Q0OEp5UDdxWV9vRlhKT3BKdlpMMnJ4UmpJWlRpRGlXRnBndUw4UnZOUmhVTGNzLVNZVThGNVJQaDAwLXlqMDJoaHJ2Y3QyVWNzM0Q5Wms3eFhLa2JYdml4R0xSNXJ6VGloU3o5a1FxUDhHZ29mTXluZWNLWVl1bm03cVpoNVE2cVBTaFNYMFBuWEpNUHRqbDlUV3JFWFBN0gGjAUFVX3lxTE0yWm8zVDQ4SnlQN3FZX29GWEpPcEp2WkwycnhSaklaVGlEaVdGcGd1TDhSdk5SaFVMY3MtU1lVOEY1UlBoMDAteWowMmhocnZjdDJVY3MzRDlaazd4WEtrYlh2aXhHTFI1cnpUaWhTejlrUXFQOEdnb2ZNeW5lY0tZWXVubTdxWmg1UTZxUFNoU1gwUG5YSk1QdGpsOVRXckVYUE0?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T03:31:32+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Iran’s currency collapses as US sanctions, inflation bite"
     }
   ],
   "ff_cache": {
@@ -2591,7 +2591,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T08:30:48.036722+00:00"
+    "fetched_at": "2026-12-01T09:45:30.656364+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2638,6 +2638,7 @@
     "1d2a7e6be73674864dd9c6fb": "2026-11-30T10:00:41.644786+00:00",
     "1d56e6932a87501e27458715": "2026-11-30T16:30:36.798167+00:00",
     "1d7e7ac60a6defe465a5cbd9": "2026-12-01T06:30:36.011740+00:00",
+    "1e2e3192f5b2bd5b7f3b003a": "2026-12-01T09:45:30.656364+00:00",
     "1eb67975f2b663422526064d": "2026-11-29T22:30:35.124693+00:00",
     "1f24b89b6210442822ed90f0": "2026-11-30T12:45:31.672051+00:00",
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
@@ -2709,6 +2710,7 @@
     "5782c73d86809602a11738bd": "2026-12-01T06:30:36.011740+00:00",
     "582a3cdc5b62e21d3ae54204": "2026-11-28T14:30:37.621047+00:00",
     "5982d38910e67fb93eaa53e1": "2026-11-28T12:31:20.350160+00:00",
+    "59e266695297aafd75f18317": "2026-12-01T09:45:30.656364+00:00",
     "5a5472fb4a0c51d01390787e": "2026-12-01T08:30:48.036722+00:00",
     "5abe68f893f1aa7ce396a445": "2026-11-27T17:04:10.924535+00:00",
     "5b344ddec33b1e8c8f73c414": "2026-11-27T17:04:10.924535+00:00",
@@ -3032,6 +3034,7 @@
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
+    "53989daabee20944": "2026-12-01T09:45:30.656364+00:00",
     "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "54ef7abd902941cf": "2026-12-01T09:15:27.649441+00:00",
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
@@ -3096,6 +3099,7 @@
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
+    "8cc55a23f7cc8473": "2026-12-01T09:45:30.656364+00:00",
     "8f4a3e6e83aed5f0": "2026-12-01T09:00:39.509518+00:00",
     "902b3bea1024b0f2": "2026-11-30T03:00:50.705907+00:00",
     "904131ddfa885a14": "2026-11-27T17:04:10.924535+00:00",
