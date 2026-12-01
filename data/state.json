@@ -18,6 +18,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "3d041b7d29b21d02ebf7b619",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHRnZXZERnpKNllTUXhOVWlXQnRnVGRlQjZZcl9YdlBYZDh4VmlPSGRUemFacWhETFJocFEzNWNlYVhSWUg0MnNadm1iNHJMYTN0cnN0OFRDU0NLNWNaLU5zaHYtU0JZY0MyZFNRS0NSSG5pZ21GQVJyZWx6cjVGUXFxNm1sV0Nndi03ZERMTlhfTjE0QTFtZmhfT2p0OGgtaDZPQVctRnpYQTdmWHFTV3dmcngtTWZSbjk5cA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T02:34:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "6112593d545c83184fb441e4",
       "link": "https://www.investing.com/news/economic-indicators/australia-q3-current-account-deficit-widens-more-than-expected-5057293",
       "previous": "",
@@ -1910,19 +1923,6 @@
       "source": "CoinDesk",
       "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
       "title": "Prediction market court moves will take some time: State of Crypto"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1eb67975f2b663422526064d",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T22:05:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says"
     }
   ],
   "ff_cache": {
@@ -2253,7 +2253,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T03:15:27.582508+00:00"
+    "fetched_at": "2026-12-01T04:15:37.474934+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2326,6 +2326,7 @@
     "3b1c98f857a5bb0d91fbd68a": "2026-11-28T08:16:46.503039+00:00",
     "3b67f463288d21fb03b876fb": "2026-11-29T21:30:38.384514+00:00",
     "3c903f2a7ab4f355c200ea3b": "2026-11-30T19:30:35.864299+00:00",
+    "3d041b7d29b21d02ebf7b619": "2026-12-01T04:15:37.474934+00:00",
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
@@ -2750,6 +2751,7 @@
     "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
     "ce2626058b3b86b7": "2026-11-30T13:45:27.161674+00:00",
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
+    "ce6e2ddfda125524": "2026-12-01T04:15:37.474934+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d05ef5d24c33d5a1": "2026-11-30T14:45:28.048939+00:00",
     "d1c627322d78d0a8": "2026-11-30T17:00:44.129248+00:00",
