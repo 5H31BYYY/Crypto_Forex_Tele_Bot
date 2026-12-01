@@ -44,6 +44,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "64f9c2b949e6db1bdbfbb4f3",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjJSS242VjVZUzJvMGtkX3RDVmxRTU0tVi1RSVRxR09BN0UzSDZrQ3Q1TVFYMUtFNi1TQzBBSzRRaHRLNkQycjZRX0pTdDVXU1RIYW1pOWdISXVLdVROX2F5R0JoUjN2N1FlUTMzZ1hqLUUzcExZcWx1d20zSXJLYVN1Sm1HNFRsTGlZZ21wZWFWRzJhck4wZlMxVHVhV2VEREFR0gGnAUFVX3lxTE1SZjJWNzd6a1d4Q0szd0dyeXFuMTd0UEVvV3VkWkpWTFZhR1FIMU5BaUNBT1hNSFdOS3NYVVBHeHJZb25HdGNvRXpfbldldGpvOGl5R0hxcmlUNldBM0NJRG91UWxIWTBXOG1zNC1WOXBraG8yYVU5QzVUV2xJOHJHR2IwTi0zNnZ0QVNZOVNUaUxDRnM5amtENFpFTDVlUUZ4alBMU1Aw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T18:45:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Dollar Short-term Outlook: USD Rally Tests Make-or-Break Resistance Ahead of NFP"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "aa3ceb434f2a4acaccd69a96",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDFDblJHamxWcjMtSkpJcmF1cnZ2YTBkN1RIR1NuQkhuTGNsUmNJVUluMG5qQWtueE4wUENtMFU2b19RaFVOdGNnY2ppZ0FUYVJZMFVYaWkxaVJxbVpoS29zYTl1M2p3YlhRUE9QWnd0RFd5UF9wTW9SR0JhS0FyVnNDVW5UZW1CTHYtS0Jn0gGTAUFVX3lxTFB4YU1sdVk4WmR3RnBvc3RHcGtVbFBQYzFxYVZkeFNNeG9sbno4MXpzQTJ5Mmc4UmdzTzEzQ2wzdnp5eEwyeVJRRnZEelU5b2FWSEJlOFVsV09wdkFlYVNRQzg3T3Vpa2ZEVW9Pcl8wejVqYjNvM1pVS1M3ekJ3SnY1N3lIQ1pnQ3ByME5POWVZSFl1OA?oc=5",
       "previous": "",
@@ -857,6 +870,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Italy’s third quarter GDP revised up to +0.1% q/q, +0.9% y/y"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e0793d6cdaa909182df7cc3a",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2d2SVdGM2oxYTZYRUR1ekpydXdCNWRUWjV6LWRjanBVYkVONFBSYjVQb1c0RGkwUjdxYUcyMzdYNTExOG5JQ3pIdzZDelJpWDByTnA0WW5vWWpRT1AzNmQwdGl0Y2Z5RnlObDNMTWdDSGc2ZkJkUFFyRUhSTDZYX2hVMDhfOUQxZTZNaUVrRmVLb0VwZzVZc3lvSDRrT3BKTUhaVm9vZ2M?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T09:21:43+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "INPEX agrees with ADNOC to expand crude oil offtake from 2027"
     },
     {
       "category": "forex",
@@ -2786,7 +2812,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T18:45:31.478153+00:00"
+    "fetched_at": "2026-12-01T20:00:40.120198+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2956,6 +2982,7 @@
     "63440636cc4885a0f882fc60": "2026-12-01T14:15:27.517627+00:00",
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "64eda86973a618efaa682d50": "2026-12-01T18:00:42.134692+00:00",
+    "64f9c2b949e6db1bdbfbb4f3": "2026-12-01T20:00:40.120198+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "669b9d5c664b08d5eb614cf2": "2026-12-01T13:15:35.949234+00:00",
     "6737996f8c630658649d0e18": "2026-12-01T13:30:37.168935+00:00",
@@ -3140,6 +3167,7 @@
     "ded17e0da4bf600291a71622": "2026-12-01T16:15:28.777623+00:00",
     "dee9cf2ca8c2eee1dc60ea79": "2026-11-30T15:00:53.296621+00:00",
     "dfcb12be2f74965a5b160734": "2026-11-30T07:45:32.824522+00:00",
+    "e0793d6cdaa909182df7cc3a": "2026-12-01T20:00:40.120198+00:00",
     "e095592c1d2a3a74afe6b996": "2026-11-28T08:16:46.503039+00:00",
     "e0e25e263000c0d2f88090ec": "2026-11-30T20:00:43.020795+00:00",
     "e0f9ebaa9f7384e4b94755c3": "2026-11-28T12:30:12.941285+00:00",
@@ -3355,6 +3383,7 @@
     "5d93789a258ee35a": "2026-12-01T08:45:29.862645+00:00",
     "5d9d637b0ae79147": "2026-12-01T05:00:40.769622+00:00",
     "5fde1ed80c3c61ba": "2026-11-27T17:04:10.924535+00:00",
+    "608412a13ced00ec": "2026-12-01T20:00:40.120198+00:00",
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "60d7810009e67473": "2026-12-01T09:15:27.649441+00:00",
     "611e5eda2db51854": "2026-12-01T17:00:44.794733+00:00",
@@ -3428,6 +3457,7 @@
     "905485958ae86b1b": "2026-12-01T08:00:41.803282+00:00",
     "91929a3f2329885e": "2026-11-30T03:00:50.705907+00:00",
     "919734e5bc9da1ef": "2026-12-01T01:30:37.851253+00:00",
+    "924f963e29df6769": "2026-12-01T20:00:40.120198+00:00",
     "9339cf510e10188f": "2026-11-28T12:31:20.350160+00:00",
     "9367972c0fcd4bc3": "2026-12-01T10:00:41.192693+00:00",
     "9378a87697fc0c6c": "2026-12-01T09:00:39.509518+00:00",
