@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "63440636cc4885a0f882fc60",
+      "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+      "previous": "",
+      "published_at": "2026-12-01T14:05:47+00:00",
+      "source": "CoinDesk",
+      "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "0e7222cb09f10643339aec31",
       "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
       "previous": "",
@@ -38,6 +51,19 @@
       "source": "The Block",
       "summary": "Symbiotic has launched Merkle Adapter, a system that allows asset managers to run multi-market investment strategies inside a single vault.",
       "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "53ac19f5c0b789790a16e274",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOV9mUnF5cm5PZHdRcWlzY3IwVFJodVVCaEgtcEZpd2oyOHhvNHk5RFQxS29iam9MUUZfSEdPdVlnNW1GU0NfeGRaNUdya3JmcVM2WDFqaTNwcmV2d3U5eE5MYlBHM2lCZEN1MWVyalppX1N0eHppUXAyd2VVdnJrZ01DVjB6U0xiaUhTVUp1cEVzQdIBkgFBVV95cUxNOV9mUnF5cm5PZHdRcWlzY3IwVFJodVVCaEgtcEZpd2oyOHhvNHk5RFQxS29iam9MUUZfSEdPdVlnNW1GU0NfeGRaNUdya3JmcVM2WDFqaTNwcmV2d3U5eE5MYlBHM2lCZEN1MWVyalppX1N0eHppUXAyd2VVdnJrZ01DVjB6U0xiaUhTVUp1cEVzQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T13:04:04+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "BoE’s Breeden: Case For Further Rate Hike Is In Play, But Not Assured; No Sign Yet Of Second-Round Effects, Says Indirect Effects Have Been Weaker"
     },
     {
       "category": "crypto",
@@ -2534,19 +2560,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Iraq in talks with OPEC to raise oil quota to 5.9 million bpd, deputy PM for energy says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "43f146c0f4f192289dc88436",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUFsSlhSMHN2YmxGX3IyQl9xR0hNaWJTdUpCQ0JGN1B2VGVaQ1E1NVFLYjlnSjVFNnBsdENPUW8xVXFSZmNWbmcxd1EwYzJKUW1VYks2MWh6aWFGbmxOR0ozTUViamFxdl9neF81U0NNeWczNTFlbXJ5WmlxQTRtOTVtT0ZfODlFS0lYVnlHNmlCZ2tGbHA5NS1EeVIwa2dI0gGmAUFVX3lxTE1fdjIyRi1kMktLM29DTGZXZXR1enBGbm1TVzBWZ3Y2bmRyUzlpM0xTVGoxV1VYd3ItRnVmUmZUMlFFdG90NjNETTVwdGhkUkJqSVN1NlZhRk9BZWNOeVpMOUl0UTZyUHVlTnc4cXRMNWxqVFdYSE1rMUJCU2xBUjJJZEhlQ2hMcG9hYnhFZW5XSE9tR3NRakJqV2dPQ2J4SGphZXpYVnc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T08:02:31+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Swiss KOF Economic Barometer declines, yet outlook remains steady"
     }
   ],
   "ff_cache": {
@@ -3001,6 +3014,7 @@
     "522f6868605ac4321749c037": "2026-12-01T04:30:33.570066+00:00",
     "52a2dbd3fb3936e5f1368360": "2026-11-27T17:04:10.924535+00:00",
     "535970c669df00bb477cf8b8": "2026-11-30T14:00:41.741494+00:00",
+    "53ac19f5c0b789790a16e274": "2026-12-01T14:15:27.517627+00:00",
     "54169385945d957f084c77cd": "2026-11-29T05:45:30.259046+00:00",
     "54663add3a0d846690a0a9e6": "2026-11-30T22:15:26.615699+00:00",
     "54d1afd9daca48d798822dad": "2026-12-01T13:00:54.364528+00:00",
@@ -3022,6 +3036,7 @@
     "5d4e090332c2b617e9bdd3d0": "2026-11-28T15:30:39.472443+00:00",
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "6112593d545c83184fb441e4": "2026-12-01T02:45:28.754829+00:00",
+    "63440636cc4885a0f882fc60": "2026-12-01T14:15:27.517627+00:00",
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "669b9d5c664b08d5eb614cf2": "2026-12-01T13:15:35.949234+00:00",
@@ -3325,6 +3340,7 @@
     "33001f6fbc1a5bf9": "2026-11-29T18:15:25.516929+00:00",
     "3527407905d42fcc": "2026-12-01T13:00:54.364528+00:00",
     "352a1850064f67db": "2026-11-30T15:00:53.296621+00:00",
+    "357a826083210cf0": "2026-12-01T14:15:27.517627+00:00",
     "3681621333d49f69": "2026-11-30T22:30:38.227622+00:00",
     "387c4d9a4befbf74": "2026-11-30T20:00:43.020795+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
@@ -3406,6 +3422,7 @@
     "6de05f89645964cc": "2026-12-01T02:06:40.194853+00:00",
     "6ed94bc2e9fae744": "2026-12-01T04:30:33.570066+00:00",
     "6f0cf1be96137daa": "2026-11-30T18:15:26.502579+00:00",
+    "6f8ddc01d6666418": "2026-12-01T14:15:27.517627+00:00",
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
     "717bbbaaaa4aede0": "2026-11-30T08:00:41.126944+00:00",
     "724937233e3cf899": "2026-11-30T11:30:38.118422+00:00",
