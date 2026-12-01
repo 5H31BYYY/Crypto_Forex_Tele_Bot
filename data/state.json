@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "b7d82a7ba9605b3e6cf3e1d3",
+      "link": "https://www.investing.com/news/economic-indicators/uk-retailers-raise-prices-more-as-food-costs-climb-5057150",
+      "previous": "",
+      "published_at": "2026-12-01T00:12:55+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "UK retailers raise prices more as food costs climb"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1754,32 +1767,6 @@
       "source": "The Block",
       "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
       "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e9367f684bab62637160f246",
-      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-      "previous": "",
-      "published_at": "2026-11-29T18:27:05+00:00",
-      "source": "CoinDesk",
-      "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c0ebd965c045b689d531ec8e",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYkdKd2tqeTJnZHA5amd3ZThuZnNkbTA3SlhJTnF6cVQ4TlFXMHRqYlIxQm13aUkwMG5JenFRTHk4R1Q4Tmc1dzhVZzNLZklVVGRpbWdEYmxVaEJzY1N6NVFTS3dWUEJYVTcwZ2hSQ0hEUkdlVXNQU2NCN1pmazRJaC1KeWJwaG4x0gGOAUFVX3lxTE1uRURuQUNady1veDlWUE8zemZkNGVsYl9pZ2NpZGVXSVU4Y0JYSmFUZFFCVC13OGhOM3RobWhib0xLX29EZTdyejRfYk9hOE8zSk9zRUlMcm52eUd2MVVTbHB1QzctSWxNcjBka3dsM2t0OUtxc1ZydWdpeTFNSFdyZDd3Q3FsX0twUEstTmc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T18:20:19+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Gold’s bad year is getting worse. Why its price keeps falling"
     }
   ],
   "ff_cache": {
@@ -2299,6 +2286,7 @@
     "b5f4e03e3de4e1f1f3477c04": "2026-11-27T17:04:10.924535+00:00",
     "b63718662df95fdbc15eb800": "2026-11-30T20:00:43.020795+00:00",
     "b76d16b230579b55d1f4496c": "2026-11-30T16:00:40.958022+00:00",
+    "b7d82a7ba9605b3e6cf3e1d3": "2026-12-01T00:30:37.349385+00:00",
     "b88cf41d002489028b3ae858": "2026-11-27T17:04:10.924535+00:00",
     "b909a722f8012e6b622d914a": "2026-11-28T13:15:27.546430+00:00",
     "ba62269b467c4b166fab1929": "2026-11-30T05:15:26.262185+00:00",
@@ -2606,6 +2594,7 @@
     "e8a1e887ab971001": "2026-11-30T17:15:28.467497+00:00",
     "e94096a933299775": "2026-11-30T09:00:44.759638+00:00",
     "e9dfc55235bcd166": "2026-11-29T22:30:35.124693+00:00",
+    "e9e7e6360214e0d9": "2026-12-01T00:30:37.349385+00:00",
     "ea840444853d922a": "2026-11-30T15:00:53.296621+00:00",
     "ebac52b7a9e02a07": "2026-11-28T12:30:12.941285+00:00",
     "ec29c8eb39606afa": "2026-11-30T20:00:43.020795+00:00",
