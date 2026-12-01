@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3dc3bf816258d4e7114b5cee",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T17:00:56+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism'"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -77,6 +90,19 @@
       "source": "The Block",
       "summary": "Democratic Reps. Steven Horsford and Josh Gottheimer voiced their optimism that lawmakers could revisit some version of the Clarity Act.",
       "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3413c109d99668ecc41b94d5",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUhNb2RiTDFEMWxobnRYYzZSenc5azlBbGdGWnBqdFFOTG1tMFNmaDZMQjJqVzQ4MWt1bjV4ZDNkaUo5a1hPMEdmcUpjd2RRbElES29rTVVXZjJWMFpOWTVIbDNybzZuZ2gyaG43WVBHbGdhZ2FrcnJDMTl0ekhSRzU3Q1F2Sjh5QmUzbnNtWkZsVWRQRnJ6R1d3ci1rYmZ4MmVtMkltbGYtYVlBbk9HS3FQVklIakpFUkhDWHUtWnRFWjhzQ25lQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T15:56:20+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: Brazil's next finance minister did not receive USP philosophy degree reported in bank filings"
     },
     {
       "category": "forex",
@@ -1039,6 +1065,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "UK annual house price growth stalls in November, Nationwide says"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "62316be2044e970dc95be57e",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T07:02:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank"
     },
     {
       "category": "forex",
@@ -2560,45 +2599,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Reuters: Three sources said Iraq is considering suspending its OPEC membership due to disagreements with Saudi Arabia over production capacity"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0972e0bc5f3aaaffddde1793",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTFtbWNIZEYxbktoUWZ0dVBpNlZ5Mk02NFFCYkVob1E1bnNnb041bThTNHRQR1lXSzJiTDVBaEVwMXgta1p1d0dCRTRuaGJvaVpOWGw1R2p1WklPemZFQmwzODI1N2RIXzBCRTZKWGtNRlBGcXNwamRWMlIwTmlSQnhHLTVsZ9IBhgFBVV95cUxPSTFtbWNIZEYxbktoUWZ0dVBpNlZ5Mk02NFFCYkVob1E1bnNnb041bThTNHRQR1lXSzJiTDVBaEVwMXgta1p1d0dCRTRuaGJvaVpOWGw1R2p1WklPemZFQmwzODI1N2RIXzBCRTZKWGtNRlBGcXNwamRWMlIwTmlSQnhHLTVsZw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T11:47:49+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "USD and Equities Bid at Month-End"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e2beec851e5c1816add8a744",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T11:43:44+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "India stocks roar back as foreign cash, earnings revive Nifty"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "125c078f8ee1828d7770e2e9",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T11:40:50+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "India's GDP growth beats forecasts as consumers keep spending"
     }
   ],
   "ff_cache": {
@@ -3017,6 +3017,7 @@
     "323ea469729094017da8843e": "2026-11-30T10:30:38.109947+00:00",
     "32f1b01db6a43e52cdb3a2d4": "2026-11-27T17:04:10.924535+00:00",
     "338698b277e2c92254f15b2c": "2026-12-01T09:15:27.649441+00:00",
+    "3413c109d99668ecc41b94d5": "2026-12-01T17:30:35.485332+00:00",
     "36b5c6a475505d2b2444c0ad": "2026-11-30T23:30:47.688764+00:00",
     "36c156e10e7fb3e1b8f2e799": "2026-11-30T19:30:35.864299+00:00",
     "3753ab5b9890d9ce8eb0d5e3": "2026-11-29T17:30:35.416717+00:00",
@@ -3030,6 +3031,7 @@
     "3d041b7d29b21d02ebf7b619": "2026-12-01T04:15:37.474934+00:00",
     "3d1a8d2d9968bce86992bd22": "2026-12-01T06:30:36.011740+00:00",
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
+    "3dc3bf816258d4e7114b5cee": "2026-12-01T17:30:35.485332+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
     "42a60df999cf88c52b9ac022": "2026-12-01T12:15:29.540372+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
@@ -3088,6 +3090,7 @@
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "5e027efc877afe70e755ec6f": "2026-12-01T16:15:28.777623+00:00",
     "6112593d545c83184fb441e4": "2026-12-01T02:45:28.754829+00:00",
+    "62316be2044e970dc95be57e": "2026-12-01T17:30:35.485332+00:00",
     "63440636cc4885a0f882fc60": "2026-12-01T14:15:27.517627+00:00",
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
@@ -3442,6 +3445,7 @@
     "4503ff6fb5c4ac47": "2026-11-30T02:00:39.137604+00:00",
     "454fd6420816ba31": "2026-12-01T08:00:41.803282+00:00",
     "47d8d89b9d44564f": "2026-12-01T03:45:26.840142+00:00",
+    "47e926b02e617241": "2026-12-01T17:30:35.485332+00:00",
     "47fe811bad822d96": "2026-11-27T17:04:10.924535+00:00",
     "487e21944c12449b": "2026-11-30T16:00:40.958022+00:00",
     "48d548d0b8d5b68e": "2026-11-30T21:30:46.429741+00:00",
@@ -3536,6 +3540,7 @@
     "84a76022769994c7": "2026-12-01T02:45:28.754829+00:00",
     "84c46486aff27d2b": "2026-11-30T09:45:29.178714+00:00",
     "856fad1d270cb84f": "2026-11-30T22:15:26.615699+00:00",
+    "85782d652964c3c1": "2026-12-01T17:30:35.485332+00:00",
     "857d5efa290ba4a4": "2026-11-30T15:00:53.296621+00:00",
     "858a27663e15d7b2": "2026-11-29T22:30:35.124693+00:00",
     "86c0a59a12f762ce": "2026-11-30T00:15:36.412687+00:00",
@@ -3652,6 +3657,7 @@
     "d1c627322d78d0a8": "2026-11-30T17:00:44.129248+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
+    "d5d6e18c71ddfbbf": "2026-12-01T17:30:35.485332+00:00",
     "d6120101fd0490e7": "2026-11-30T04:30:47.735144+00:00",
     "d6377249238b547f": "2026-11-29T17:30:35.416717+00:00",
     "d68d3a50f4709e0e": "2026-12-01T14:00:41.815989+00:00",
