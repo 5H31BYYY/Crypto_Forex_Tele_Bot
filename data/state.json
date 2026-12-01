@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "36d23b4bebb94106c95d8be7",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWZVRVlzMFhkX2Q0eFR6WUl6TFNtM3VTcG5XVFcxMl9rSVZNb3Y0bnhZZnVMMmtTSUtMTUtlcFdKYnJJYjBLSzFUZzMtd1ZLd2VzVDdiTmtkckN0M2JPTEtRWXlXZk1acmI4QkhlTDVZZ1Iza0RTazZLLU9jS3d5R3E1RTR3SmhSaExmaDJKM1rSAZYBQVVfeXFMTkRLZ1ppblZXZDdBWVZudjRKYVRRS0JNNGtmOXpGMEF5MmtOSUxrVjlZTGhJbE5rcEdDMVFFVURkanQ5SGQzV1hiMVNWWnhNYTFPSV9lWTAtUzJROHc5NEZhNS1FS1pwRG1sbEt1QnNUT2NITEhHM3ExQkNaNTZyYmVEQlFpckg3VW15TTFUSmZhbXJvQTJ3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T21:48:24+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "API: Crude -1.191M, Gasoline +2.9M, Distillates +1.6 M, Cushing -800K"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2326,45 +2339,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Lagarde pushes back on idea of helping France with bond scheme"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "cf9abddf3221f8c27367ccd9",
-      "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-      "previous": "",
-      "published_at": "2026-11-30T15:53:47+00:00",
-      "source": "CoinDesk",
-      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
-      "title": "DATs are attracting activist investors. Here’s what shareholders can expect"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b76d16b230579b55d1f4496c",
-      "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
-      "previous": "",
-      "published_at": "2026-11-30T15:50:02+00:00",
-      "source": "The Block",
-      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
-      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3c903f2a7ab4f355c200ea3b",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T15:49:32+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982"
     }
   ],
   "ff_cache": {
@@ -2790,6 +2764,7 @@
     "3413c109d99668ecc41b94d5": "2026-12-01T17:30:35.485332+00:00",
     "36b5c6a475505d2b2444c0ad": "2026-11-30T23:30:47.688764+00:00",
     "36c156e10e7fb3e1b8f2e799": "2026-11-30T19:30:35.864299+00:00",
+    "36d23b4bebb94106c95d8be7": "2026-12-01T22:00:39.233195+00:00",
     "3753ab5b9890d9ce8eb0d5e3": "2026-11-29T17:30:35.416717+00:00",
     "377f82f018108966398c8c84": "2026-11-30T19:00:40.658710+00:00",
     "380c461bbb8185daedc1b14e": "2026-11-28T12:31:20.350160+00:00",
@@ -3152,6 +3127,7 @@
     "15470f2f6968e2ae": "2026-11-28T13:15:27.546430+00:00",
     "162ab8cda6840519": "2026-11-27T17:04:10.924535+00:00",
     "16487608787d7128": "2026-11-27T17:04:10.924535+00:00",
+    "1652a553c1e8af41": "2026-12-01T22:00:39.233195+00:00",
     "1730225d0a54681e": "2026-11-27T17:04:10.924535+00:00",
     "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
     "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
