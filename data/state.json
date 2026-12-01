@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e71b5f5c98b878f2ae5667ad",
+      "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "previous": "",
+      "published_at": "2026-12-01T16:50:53+00:00",
+      "source": "CoinDesk",
+      "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "95d610c561e2053981418fce",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+      "previous": "",
+      "published_at": "2026-12-01T16:45:47+00:00",
+      "source": "The Block",
+      "summary": "World Liberty said it has no plans to use WLFI as collateral in the future and it intends to pay its remaining $7.43 million USD1 debt.",
+      "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2573,32 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "India's GDP growth beats forecasts as consumers keep spending"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "16b7027feac30b5f313eed23",
-      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-      "previous": "",
-      "published_at": "2026-11-30T11:30:00+00:00",
-      "source": "CoinDesk",
-      "summary": "Bitcoin (BTC) started the week lower, and is on course for its worst month since June 2022 with the price stuck in a range as stocks rebound.",
-      "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9473f733caeba4ca519da64a",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejZtRGtvYnVKYXNvMUF5dEtXV0U5S05hZ0hlbElneUR4MlV1MWNFUy0ta0RyZzhxOEVxOGV3MGxHQWszTVgyZzl5RHpmczlEcVBtclhTM3dVdjdVR0gySjh0X0tDcjFnV3J3WnlkUk9wUWdCWHdPdGdYeUIwaFJUT1UyNkhYT1NvcVFTdXh1UXg?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T11:17:14+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "VIEW India's GDP grows 7.9% in July-September"
     }
   ],
   "ff_cache": {
@@ -3170,6 +3170,7 @@
     "94fa641a738b37d81fc8d935": "2026-12-01T01:00:46.678306+00:00",
     "94ff5c2bcca1649585cf837e": "2026-12-01T05:30:49.018420+00:00",
     "9596cceac320956f09bc0b71": "2026-11-30T14:30:36.603290+00:00",
+    "95d610c561e2053981418fce": "2026-12-01T17:00:44.794733+00:00",
     "962457ceb26111c2666d09d1": "2026-12-01T05:45:29.896348+00:00",
     "96ecc9a63b029e204b9967b1": "2026-12-01T04:30:33.570066+00:00",
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
@@ -3286,6 +3287,7 @@
     "e4ea70bea1f9252296b85232": "2026-11-30T01:45:26.141928+00:00",
     "e4eae508eb2efe1b8f74e17f": "2026-11-27T17:04:10.924535+00:00",
     "e5edafbd088ddde3e2653596": "2026-11-30T22:30:38.227622+00:00",
+    "e71b5f5c98b878f2ae5667ad": "2026-12-01T17:00:44.794733+00:00",
     "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
     "e7657e9f87736125dff45199": "2026-11-30T03:00:50.705907+00:00",
     "e8516bbac116f1c55e2d138d": "2026-11-30T09:30:39.824061+00:00",
@@ -3482,6 +3484,7 @@
     "5fde1ed80c3c61ba": "2026-11-27T17:04:10.924535+00:00",
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "60d7810009e67473": "2026-12-01T09:15:27.649441+00:00",
+    "611e5eda2db51854": "2026-12-01T17:00:44.794733+00:00",
     "61ce95cb689b08dd": "2026-11-28T12:30:12.941285+00:00",
     "623de5c95958c8bb": "2026-11-30T18:15:26.502579+00:00",
     "62eece1512f7159d": "2026-11-27T17:04:10.924535+00:00",
@@ -3517,6 +3520,7 @@
     "794c7a0e7ad6c284": "2026-12-01T04:30:33.570066+00:00",
     "7959912b98182299": "2026-11-29T21:30:38.384514+00:00",
     "7a7108f68974c891": "2026-11-30T05:15:26.262185+00:00",
+    "7af53487396c8963": "2026-12-01T17:00:44.794733+00:00",
     "7b06fc68a84869d9": "2026-12-01T14:30:36.086842+00:00",
     "7b3d4f241f91cadd": "2026-11-30T12:45:31.672051+00:00",
     "7bd87bc6fffa267b": "2026-12-01T15:00:46.154528+00:00",
