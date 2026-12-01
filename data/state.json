@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "18cef2114bd3a8c1b37047d6",
+      "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+      "previous": "",
+      "published_at": "2026-12-01T18:50:01+00:00",
+      "source": "The Block",
+      "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2521,45 +2534,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Strategy sells common stock and buys bitcoin in weekly update"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "28766774cbdbfb1020124363",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ2Yxa3B5M29tMV9ZWFVDYUFPNktyVGVqNTcxdkpxSVF3dXlIM2xycDFmVlFFRENIa1lQUGNYQ2JWaWR5d2lHWVhyLS1FMFRxMWpPbXRxMTg4bE1ZQ0V0X3lvdFlUSmM0Y0N3S2lacG1pcDc2VEh0SUxJcmxSY2UwbTAwU21XNlRmSlpLTjVsZ3RoMldjVy1waGhqSdIBoAFBVV95cUxQU2J4aDJBUDNiZ0JxRnotTlBjdG1IUTdNY25MZTJMOUxEU1BEUjVpQmw0OTBGY2N0dWJCVlIxRlMzYWRZUFc5TGQzNkFPRU1TWENpOVJfdS16TVU1UjNHSE1iWUhXZVEtUDRrNlctVERLNGY4VG9sbzBMdVJraFBYYXkxQ0hxNGg3RXhxTUdyckpLdVhjUnNJRFh3aVJzNGU4?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T12:59:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "CMC Markets Scraps Fees on Tax-Wrapped Accounts Ahead of UK Savings Levy Hikes"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ec94634dcb4479df2e68073b",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmU5X19veWRjSFlUVGFkZ0R1TGozeV83Rk9hY0V4d1BpVGlLaWFISGxQanRWdVpmNVg1LWYyUkpYMGtNV1JNTDFwdnB0ZlFNOU56UUhtNVhKMFlfWHRCelFjZWt0QkZzVHFTNVBXZ21WaUE0UnpWWEZiVWVwUkJTUW11TnBPcndHb3RiYkwwVm0zTkxWMlhYbUE0aE8wazZpUkFHc3ozZjlBN0hfY1ZobGhLYXVkWVU?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T12:54:31+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "UK public's inflation expectations rise in November, Citi/YouGov survey shows"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "af4a32ce4dde67252c3462a8",
-      "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
-      "previous": "",
-      "published_at": "2026-11-30T12:48:17+00:00",
-      "source": "The Block",
-      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and...",
-      "title": "DeFi Basics"
     }
   ],
   "ff_cache": {
@@ -2937,6 +2911,7 @@
     "16b7027feac30b5f313eed23": "2026-11-30T11:30:38.118422+00:00",
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
+    "18cef2114bd3a8c1b37047d6": "2026-12-01T19:00:40.130951+00:00",
     "1b1884a4d1b9835f665e08da": "2026-11-28T08:16:46.503039+00:00",
     "1c0458c8edd0736a2c9c547a": "2026-11-28T12:18:37.946202+00:00",
     "1c596553018e0b477f68e082": "2026-11-28T12:31:20.350160+00:00",
@@ -3674,6 +3649,7 @@
     "f12529a36a768a8d": "2026-12-01T04:30:33.570066+00:00",
     "f14385fa33d12687": "2026-11-30T08:30:34.181514+00:00",
     "f16bb209c598bef5": "2026-11-30T05:15:26.262185+00:00",
+    "f180330c74526cf6": "2026-12-01T19:00:40.130951+00:00",
     "f1c3f818fd5d16fe": "2026-12-01T07:00:40.305769+00:00",
     "f21575b8538a0350": "2026-12-01T12:30:37.256135+00:00",
     "f3f1e9dec35102b9": "2026-12-01T10:00:41.192693+00:00",
