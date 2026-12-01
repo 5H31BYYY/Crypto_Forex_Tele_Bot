@@ -14,6 +14,19 @@
       "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "5b622353e1ff2286c3ea3744",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkdLbnUxMkNySGI3c20yY3F5ajIxdnRnTW5ZYWhkT1lwQ3BPQ2lwUERvd0xhRG5EdDJ0VjhkNnVlM1RSOW14M2tlX2JqN01RcUI4d20zbnl1WGIzVHJHUUlsTmcwNUJpdS1tVURMU09OR2ktUEd0a1g0UUU5Z1ZIRFhaczVGdmMyck9oNGNPdlg5Ykda0gGaAUFVX3lxTFBUWld6OGFMREhobHVtOXhvblNYZkFKLUZWRHhsSXdqb29BNk9IXzJLUUNqbjdhOUxXQzc3UW9zOWtXNmFYWnJGc0hKMDZtcng2UkpqWGUxTE1KM0EwcW15Z1NKdERCQU0ybWpEWUZZSEZrS1lEa2JjdV9wdlB0SjNtaXVsUkVqMi1RMV9VMzZjNzlKNlBlOGZrUlE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T20:15:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "CMC Markets Canada Removes a Recurring Cost from Leveraged Share Trading"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2352,45 +2365,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "11eb9a8d98bd7794d341f58e",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXFrSHMzNmlKWl9BNW1yTnBHSnpBdVZtODdQa2FYVjJHb2hEdWVVX2FtQldDX25pRWhwZjlQUHJpYldJQkNya1Z0a1VEbExpM1N3UTJtZFBib0xuMTgzX01za1NkSWY0V1M3N1RMQkJOcEdvMDczYk1EQWhOV2JFRUtPcGRkcU1WOFHSAYoBQVVfeXFMTUVxa0hzMzZpSlpfQTVtck5wR0p6QXVWbTg3UGthWFYyR29oRHVlVV9hbUJXQ19uaUVocGY5UFByaWJXSUJDcmtWdGtVRGxMaTNTd1EybWRQYm9MbjE4M19Nc2tTZElmNFdTNzdUTEJCTnBHbzA3M2JNREFoTldiRUVLT3BkZHFNVjhR?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T15:25:28+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Canada’s GDP grew by 2.2% in Q3 despite weaker September, says StatCan"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e283fe355372073a723bfa74",
-      "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "previous": "",
-      "published_at": "2026-11-30T15:25:16+00:00",
-      "source": "CoinDesk",
-      "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
-      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "504ebb5a5bfd4f192c636bfc",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1ZndmktcGRYMlRSdFByYXgwZHZ2QWJEdGRZWlRrMVczN2tPdkdGVk1LVXpyQTJ4M2x3Q01VWlhtR0JUcWg4cnhDTjY5ZlJTajZtcWh6ZVJqR2gxNjJBbk5jbFNNNHc1eU4talJtVkxkLTdZT3RLZlEzbFktXzNqWFlsbGxsZjlha3RtOUpSMGdTdDJMb29XOW1MaTMxSjBNU3JqQ2NnY2M0cjUwd1ZOXzBjSjNGUQ?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T15:23:54+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Euro zone growth likely above forecasts this year, Lagarde says"
     }
   ],
   "ff_cache": {
@@ -2879,6 +2853,7 @@
     "5a66837612657c61994c605e": "2026-12-01T15:45:28.388697+00:00",
     "5abe68f893f1aa7ce396a445": "2026-11-27T17:04:10.924535+00:00",
     "5b344ddec33b1e8c8f73c414": "2026-11-27T17:04:10.924535+00:00",
+    "5b622353e1ff2286c3ea3744": "2026-12-01T21:30:37.635129+00:00",
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
     "5c41855982b58cf62008cd24": "2026-11-27T17:04:10.924535+00:00",
     "5c9e173bf93b301924e39112": "2026-11-27T17:04:10.924535+00:00",
@@ -3400,6 +3375,7 @@
     "a1868925ae46b0ce": "2026-11-30T13:00:47.675671+00:00",
     "a1d3c713d1912837": "2026-11-28T12:30:12.941285+00:00",
     "a20ea94d87a486eb": "2026-11-30T16:45:27.618600+00:00",
+    "a431ab89be3ed930": "2026-12-01T21:30:37.635129+00:00",
     "a469347ca82b2557": "2026-12-01T06:30:36.011740+00:00",
     "a487ccb06b9575cd": "2026-12-01T03:00:39.444614+00:00",
     "a49051e69972b9a6": "2026-12-01T06:45:30.223476+00:00",
