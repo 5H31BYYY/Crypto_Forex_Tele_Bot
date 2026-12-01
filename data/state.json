@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "6fb122613c4ebbd93e94a863",
+      "link": "https://www.investing.com/news/economic-indicators/south-korea-trade-balance-grows-more-than-expected-in-nov-on-aifueled-exports-5057156",
+      "previous": "",
+      "published_at": "2026-12-01T00:15:10+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "South Korea trade balance grows more than expected in Nov on AI-fueled exports"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "b7d82a7ba9605b3e6cf3e1d3",
       "link": "https://www.investing.com/news/economic-indicators/uk-retailers-raise-prices-more-as-food-costs-climb-5057150",
       "previous": "",
@@ -506,6 +519,19 @@
       "source": "CoinDesk",
       "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
       "title": "Crypto powers daily payments across Latin America, frequently without users knowing"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "fcb055ebb56cf572ef903779",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc0FjemRKT2xOc3hlanhCWi1NbGJjekFmbWlDZEtmN09CRXVHaEJYUmRFYVlucWZ6NmYwNWhXbnZOQUc4SUhXZ3BtZ2VGSTlGWnNLZGNrX0tONG9fLWc1WUY0ODY2VDQ5dDNOQlhueFZTTVVHaS1tcVN1bmNqeV91Yk5xRUItXy1iZlE3TzJZOFZlM3NlMnV6bkVHRmJnd0E3UE8zUlBMd0kxU3pmNGRxdnhSOFNXeDFxSUl4QXFUaG9ESm5MXzl6cEtvbTY4VGgySkE?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T14:54:32+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "World Bank's IFC sets up $7 billion credit insurance facility with 22 global firms"
     },
     {
       "category": "forex",
@@ -2097,7 +2123,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-11-30T23:30:47.688764+00:00"
+    "fetched_at": "2026-12-01T00:45:27.666272+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2214,6 +2240,7 @@
     "6d537cb7d26502e8239ca942": "2026-11-30T02:15:27.963483+00:00",
     "6e4a2bf99d633f3f5e88c340": "2026-11-28T15:45:31.596423+00:00",
     "6f9479564a524c3eb327e6e3": "2026-11-30T10:30:38.109947+00:00",
+    "6fb122613c4ebbd93e94a863": "2026-12-01T00:45:27.666272+00:00",
     "711a9f204d27236ae8ee5482": "2026-11-30T04:00:46.015903+00:00",
     "721ff54bee908503b01b9488": "2026-11-28T12:30:12.941285+00:00",
     "7223c7ddf9fbb1ae902755bf": "2026-11-28T12:32:57.123908+00:00",
@@ -2361,6 +2388,7 @@
     "f907957be67e8eaef679c7a9": "2026-11-28T22:15:29.414309+00:00",
     "f97052666bc7df961cba5af7": "2026-11-27T17:04:10.924535+00:00",
     "fa1daa2b463c78aea3e3c96f": "2026-11-30T14:15:40.667179+00:00",
+    "fcb055ebb56cf572ef903779": "2026-12-01T00:45:27.666272+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
     "ff58916a993cb8d8143708a2": "2026-11-30T21:30:46.429741+00:00",
@@ -2371,6 +2399,7 @@
     "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
+    "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
     "0992f2558f028491": "2026-11-27T17:04:10.924535+00:00",
     "0bd8e5f144aadd44": "2026-11-30T15:30:37.673964+00:00",
     "0c7595aa1b19d40d": "2026-11-30T19:45:26.639643+00:00",
@@ -2531,6 +2560,7 @@
     "a611c3b97efc1fa9": "2026-11-30T23:00:41.695459+00:00",
     "a6412706ded5477c": "2026-11-30T16:00:40.958022+00:00",
     "aa57d505039302ca": "2026-11-28T12:30:12.941285+00:00",
+    "aa626c9ed8348e03": "2026-12-01T00:45:27.666272+00:00",
     "aaccf76601981f07": "2026-11-30T10:30:38.109947+00:00",
     "ab82e97bfbdb4b23": "2026-11-30T10:45:37.352047+00:00",
     "ac38e456337692e7": "2026-11-30T23:15:26.487449+00:00",
