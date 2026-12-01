@@ -18,6 +18,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "94ff5c2bcca1649585cf837e",
+      "link": "https://www.investing.com/news/economic-indicators/india-factory-growth-rose-to-nine-month-high-in-november-on-resilient-demand-pmi-shows-5057447",
+      "previous": "",
+      "published_at": "2026-12-01T05:06:21+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "India factory growth rose to nine month high in November on resilient demand, PMI shows"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "554e60e4f17a7f52d960ca6d",
       "link": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432",
       "previous": "",
@@ -2040,19 +2053,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f51ec32ccc125a6380dd0dbe",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T23:28:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist"
     }
   ],
   "ff_cache": {
@@ -2554,6 +2554,7 @@
     "9473f733caeba4ca519da64a": "2026-11-30T12:45:31.672051+00:00",
     "94c190702a341564bf930260": "2026-11-30T00:15:36.412687+00:00",
     "94fa641a738b37d81fc8d935": "2026-12-01T01:00:46.678306+00:00",
+    "94ff5c2bcca1649585cf837e": "2026-12-01T05:30:49.018420+00:00",
     "9596cceac320956f09bc0b71": "2026-11-30T14:30:36.603290+00:00",
     "96ecc9a63b029e204b9967b1": "2026-12-01T04:30:33.570066+00:00",
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
@@ -2718,6 +2719,7 @@
     "218fab3d65a50f7c": "2026-11-30T12:45:31.672051+00:00",
     "2337e47927e67511": "2026-11-30T22:15:26.615699+00:00",
     "23679453651d0ca6": "2026-11-28T12:30:12.941285+00:00",
+    "238a1d096d0c2733": "2026-12-01T05:30:49.018420+00:00",
     "23bbddcbe1b5590a": "2026-11-27T17:04:10.924535+00:00",
     "247636879125b944": "2026-11-28T17:00:42.562024+00:00",
     "27ab4864d1bcfff9": "2026-11-27T17:04:10.924535+00:00",
