@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "fc7d43c0646d009b576a0b94",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+      "previous": "",
+      "published_at": "2026-12-01T05:08:21+00:00",
+      "source": "The Block",
+      "summary": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons.",
+      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2040,19 +2053,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "97cc4a62bc17d81e434f1f0e",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTBEcTg0NEx3SWJrLTBQSGp1QmdMYkJwTDhxVGFmRVVfamZOLXQzc2tVdVZjYTZSRkwxMF8zSzU3N0p6QTJNbTMxcVp4Y1pXY0xSVl9uMEZpVGM0QW9SdllIRmVCSUtEMVFhRmF1SVZtak1UaF9ocnUzMDVjcXhBeDhhMHJqcWZodzRoaUJsa2tuSDBwTzJlOE5R0gGeAUFVX3lxTFBWb1NYc1hKT3JXdU5mZC00ekJ5VFZOVUVhT3Eyd0loT2otbTdSZC1SanZHaHlSM2p5R1h4SjhuQjBob192VnJoTmtLYWpNeVJtaFRVbDBjeUdJZ05zVzZ6R25kUkVHRTZoZG4zMXNUSXhGQmVpcHlZZzBVdmZEQkhDTTNfZWtqZHBEc3hYaXFDWk5FR3FZc05pUi02dG13?oc=5",
-      "previous": "",
-      "published_at": "2026-11-29T23:00:41+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Australian Dollar Outlook: Bullock, GDP and NFP Raise the Stakes for AUD/USD"
     }
   ],
   "ff_cache": {
@@ -2383,7 +2383,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T04:15:37.474934+00:00"
+    "fetched_at": "2026-12-01T05:15:39.655811+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2675,6 +2675,7 @@
     "f907957be67e8eaef679c7a9": "2026-11-28T22:15:29.414309+00:00",
     "f97052666bc7df961cba5af7": "2026-11-27T17:04:10.924535+00:00",
     "fa1daa2b463c78aea3e3c96f": "2026-11-30T14:15:40.667179+00:00",
+    "fc7d43c0646d009b576a0b94": "2026-12-01T05:15:39.655811+00:00",
     "fcb055ebb56cf572ef903779": "2026-12-01T00:45:27.666272+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
@@ -2749,6 +2750,7 @@
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
     "3fef176813f1cbaf": "2026-11-29T09:45:26.189080+00:00",
+    "414f348ddb8dd81f": "2026-12-01T05:15:39.655811+00:00",
     "416c71e20e86d800": "2026-11-30T20:15:29.768099+00:00",
     "4187735e61c77f35": "2026-12-01T05:00:40.769622+00:00",
     "41993b76fee97a5f": "2026-12-01T01:00:46.678306+00:00",
