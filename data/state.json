@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d1924729f2e27ffdc577d711",
+      "link": "https://www.investing.com/news/economic-indicators/uk-annual-house-price-growth-stalls-in-november-nationwide-says-5057562",
+      "previous": "",
+      "published_at": "2026-12-01T07:05:53+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "UK annual house price growth stalls in November, Nationwide says"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2131,19 +2144,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Oil heads for first monthly loss in five on Middle East exports"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e4ea70bea1f9252296b85232",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T01:26:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says"
     }
   ],
   "ff_cache": {
@@ -2474,7 +2474,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T06:30:36.011740+00:00"
+    "fetched_at": "2026-12-01T07:30:37.848845+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2720,6 +2720,7 @@
     "ce56642ba7e4247724a2360a": "2026-12-01T05:45:29.896348+00:00",
     "cf62f5b0e67f4bdec534b7ea": "2026-11-30T07:45:32.824522+00:00",
     "cf9abddf3221f8c27367ccd9": "2026-11-30T16:00:40.958022+00:00",
+    "d1924729f2e27ffdc577d711": "2026-12-01T07:30:37.848845+00:00",
     "d1bfbbe5bea8f0aadcd4060c": "2026-12-01T01:00:46.678306+00:00",
     "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
     "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
@@ -2978,6 +2979,7 @@
     "a4d780e2a98d8ea8": "2026-12-01T05:45:29.896348+00:00",
     "a4fa06c4d70c0238": "2026-11-30T01:45:26.141928+00:00",
     "a529202fc756a65a": "2026-11-27T17:04:10.924535+00:00",
+    "a53bb885248ecfa6": "2026-12-01T07:30:37.848845+00:00",
     "a5b8a1bc61274f76": "2026-11-27T17:04:10.924535+00:00",
     "a611c3b97efc1fa9": "2026-11-30T23:00:41.695459+00:00",
     "a6412706ded5477c": "2026-11-30T16:00:40.958022+00:00",
