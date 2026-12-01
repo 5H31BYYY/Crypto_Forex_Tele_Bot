@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8cdb192c7acbe21898725f51",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0xsd0pkYm9TZURjN0JPSG9IV01BaDRFRl9VY1AzX2ZVMEowLTJ4RXBKX3IxX2RQZEI0eFJrbE1Tb1FqdlJvdzBhbkU3c0I5VHQxckhHY0hBRDBocmhZS216RnhiRVNmdnlwNF93THdlLUdySmRPcE5INktXRXlMV1c3NjlKZ9IBiwFBVV95cUxPNVVKVTJQUFQ5UjA0bFZoNU1HWFJLNDZsdGZpOUp0dGFFVFZVWDFUNU5BNDk3bEphQ1BVSTR4M2lqZmFtSFFsXzhxUG5pdnIza0JhMl8waTJnanZvZ2pIeWVLMU5GS3hsaEtxOG5DaHFodFZfNXBuMklqTk5PbE5vLWM1NDZRRk5DMEJr?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T10:01:30+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Euro area annual inflation down to 3.7%"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -155,6 +168,19 @@
       "source": "The Block",
       "summary": "Brent Kovar, who sold investors on an AI supercomputer that never mined profit, will serve 12 years for a $24 million fraud.",
       "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "f350982f7274b2813d695b34",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxKek5MMjlTd0Zwb0l2eEE5a0d3bGdPUWRmWkRhQTdZdUtRdHlpXy1zNDgwU0FwcU01SVJXOF9xMmZYd3RJcFhqbXd1akRWR3BSRU9SSTE3RnJTUnlTMkc5NXlJNjhWWWxHRThvV2sxTFppeDYxMDFTTFplY243Y1JNS3BGbWd5OTQtaklEUUgxRnlvUGVISi1ZYUdLaGhVZGtqZnpTNEM5LS1yZkNVdlpPNjBpeUQ0clpYX09JamFqUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T09:01:59+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "ECB's Lagarde set to lead WEF after rule change at Friday meeting, Bloomberg News reports"
     },
     {
       "category": "forex",
@@ -909,6 +935,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "UK subsidiary of Iran's Bank Sepah to enter administration"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "076d1c629a87e19e00294d00",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOblBONGhvcHpMZUdLbjlSakFHUDJfSHlIT3NRNnpneDZSS2hzSVNzQnVqUFJlNEpMa2hyaU9YdEtNZzliVXlXSE1FZ0lVb2EtT0NHVmVTZFBIR1dlZ0k3WDVoamNDWlEzTWd6UmIwMndmR2pSdmRXLTFyeW4wcjBGaTNYZ0pYWFMzbEtSNXdndzE5aEE5aWNKOU44VXlBYnM?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T22:49:54+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "ECB warns Italy about risks of higher bank taxes"
     },
     {
       "category": "forex",
@@ -2300,19 +2339,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Asia FX muted, dollar drifts higher as Dec rate hike bets persist"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "7aca7fe3932286533c196d58",
-      "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-      "previous": "",
-      "published_at": "2026-11-30T04:15:23+00:00",
-      "source": "CoinDesk",
-      "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
-      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks"
     }
   ],
   "ff_cache": {
@@ -2659,6 +2685,7 @@
     "06b1bb740fb14c0d0cdf594e": "2026-12-01T06:45:30.223476+00:00",
     "06b3c27f62ee386e7889ca9e": "2026-12-01T06:30:36.011740+00:00",
     "06d3783eaa541c0b2de27f0c": "2026-11-30T13:15:25.771455+00:00",
+    "076d1c629a87e19e00294d00": "2026-12-01T10:15:28.825794+00:00",
     "0972e0bc5f3aaaffddde1793": "2026-11-30T13:15:25.771455+00:00",
     "099555db6b6ebfc2e5fbb7d4": "2026-11-28T08:16:46.503039+00:00",
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
@@ -2823,6 +2850,7 @@
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
     "88abd221439f959089ac52f2": "2026-11-30T01:00:40.644486+00:00",
+    "8cdb192c7acbe21898725f51": "2026-12-01T10:15:28.825794+00:00",
     "8d009843a0fe89d0b31201e9": "2026-12-01T08:00:41.803282+00:00",
     "8dc156cd6ce8d8fb212dbc28": "2026-12-01T07:45:32.594371+00:00",
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
@@ -2964,6 +2992,7 @@
     "f0a0ad9338bbf9777911aca6": "2026-12-01T05:00:40.769622+00:00",
     "f17fdd1f9530fd960e26a0aa": "2026-11-30T10:00:41.644786+00:00",
     "f2a09457b2674fca7000af79": "2026-11-28T12:30:12.941285+00:00",
+    "f350982f7274b2813d695b34": "2026-12-01T10:15:28.825794+00:00",
     "f4a073e08d69580005d3fa23": "2026-11-29T20:00:41.421622+00:00",
     "f51ec32ccc125a6380dd0dbe": "2026-11-29T23:45:25.220784+00:00",
     "f54b446d49b589add69239cd": "2026-11-30T12:00:45.330887+00:00",
@@ -2990,6 +3019,7 @@
     "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
     "002bd178fd18bcc9": "2026-12-01T09:15:27.649441+00:00",
     "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
+    "00c4d8eb247b7378": "2026-12-01T10:15:28.825794+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
@@ -3095,6 +3125,7 @@
     "53989daabee20944": "2026-12-01T09:45:30.656364+00:00",
     "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "54ef7abd902941cf": "2026-12-01T09:15:27.649441+00:00",
+    "56b9f27354af5bc3": "2026-12-01T10:15:28.825794+00:00",
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
@@ -3243,6 +3274,7 @@
     "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
     "ce2626058b3b86b7": "2026-11-30T13:45:27.161674+00:00",
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
+    "ce6dc3b61710567b": "2026-12-01T10:15:28.825794+00:00",
     "ce6e2ddfda125524": "2026-12-01T04:15:37.474934+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "d05ef5d24c33d5a1": "2026-11-30T14:45:28.048939+00:00",
