@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "63ccb0d6b8979ca09d1b7822",
+      "link": "https://www.investing.com/news/economic-indicators/turkeys-q3-gdp-grows-3-beating-forecasts-93CH-5057607",
+      "previous": "",
+      "published_at": "2026-12-01T07:41:25+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Turkey’s Q3 GDP grows 3%, beating forecasts"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "d1924729f2e27ffdc577d711",
       "link": "https://www.investing.com/news/economic-indicators/uk-annual-house-price-growth-stalls-in-november-nationwide-says-5057562",
       "previous": "",
@@ -168,6 +181,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "India factory growth rose to nine month high in November on resilient demand, PMI shows"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8d009843a0fe89d0b31201e9",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T04:51:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Gold steadies as markets await US jobs data"
     },
     {
       "category": "forex",
@@ -2092,19 +2118,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Indian shares may open higher as markets head for best month in six years"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1537246f8055ff24877cc04a",
-      "link": "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809",
-      "previous": "",
-      "published_at": "2026-11-30T01:52:10+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "China factory activity contracts for second month as composite gauge returns to 50"
     }
   ],
   "ff_cache": {
@@ -2560,6 +2573,7 @@
     "5d4e090332c2b617e9bdd3d0": "2026-11-28T15:30:39.472443+00:00",
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "6112593d545c83184fb441e4": "2026-12-01T02:45:28.754829+00:00",
+    "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
     "69a6c460818b0afd48d31ea7": "2026-11-30T16:45:27.618600+00:00",
@@ -2597,6 +2611,7 @@
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
     "88abd221439f959089ac52f2": "2026-11-30T01:00:40.644486+00:00",
+    "8d009843a0fe89d0b31201e9": "2026-12-01T08:00:41.803282+00:00",
     "8dc156cd6ce8d8fb212dbc28": "2026-12-01T07:45:32.594371+00:00",
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
     "8e0b0a2a85be665c6c9af9af": "2026-11-27T17:04:10.924535+00:00",
@@ -2827,6 +2842,7 @@
     "41a90aa4116c7cf7": "2026-11-30T15:00:53.296621+00:00",
     "44104a07addcc0be": "2026-11-27T17:04:10.924535+00:00",
     "4503ff6fb5c4ac47": "2026-11-30T02:00:39.137604+00:00",
+    "454fd6420816ba31": "2026-12-01T08:00:41.803282+00:00",
     "47d8d89b9d44564f": "2026-12-01T03:45:26.840142+00:00",
     "47fe811bad822d96": "2026-11-27T17:04:10.924535+00:00",
     "487e21944c12449b": "2026-11-30T16:00:40.958022+00:00",
@@ -2910,6 +2926,7 @@
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "902b3bea1024b0f2": "2026-11-30T03:00:50.705907+00:00",
     "904131ddfa885a14": "2026-11-27T17:04:10.924535+00:00",
+    "905485958ae86b1b": "2026-12-01T08:00:41.803282+00:00",
     "91929a3f2329885e": "2026-11-30T03:00:50.705907+00:00",
     "919734e5bc9da1ef": "2026-12-01T01:30:37.851253+00:00",
     "9339cf510e10188f": "2026-11-28T12:31:20.350160+00:00",
