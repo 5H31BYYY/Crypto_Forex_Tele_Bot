@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7d796c776b37754d310847ba",
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "previous": "",
+      "published_at": "2026-12-01T22:21:42+00:00",
+      "source": "CoinDesk",
+      "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -38,6 +51,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "API: Crude -1.191M, Gasoline +2.9M, Distillates +1.6 M, Cushing -800K"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "f6aaaadf048d78d7b2bb4c13",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrd9IBngFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrdw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T21:15:36+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Trump: We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop smuggling of Iraqi oil, end corruption"
     },
     {
       "category": "crypto",
@@ -2326,19 +2352,6 @@
       "source": "CoinDesk",
       "summary": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
       "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bb024a7edbb73d68d05b0ec0",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3o4YnNZa0gxVHAxTGRsQm96dVlMMUxmdkQzeUVQakJiZHJ6TzA3OHlETTRmTHJIdVp0MHFSenIybE5sU3BpWUkyNWdSeXVIbVJ1LUw0enJISTN1eHlleW9XZWhPVEZnMHB5WVJILVpTYm83LWtsX2UycUl5N1dvbmxGdTc3b2NqSi1qTUMxMnVpUdIBlwFBVV95cUxNb0ZtWDEzdWpRakp5eUg5dzZlQlBPUFNmREdzaDVZVmdkcDJrVWZGeGhkMXJiYVYycW42ZFVvOHBOazFVNkk4VDducW9YWEdlc0FGQ0hpYmRsUDdrMk12N2RqUGFORDZ1YlpjNzl3d3Y5X3BreGdfalNtcHlMcFJsT3VJQng4dU1aUDZnd0NRWDBhSDgyX1lZ?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T16:43:42+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Saudi Energy Minister Insists That OPEC Is Not Breaking Up - CNBC"
     }
   ],
   "ff_cache": {
@@ -2889,6 +2902,7 @@
     "7c080596f8ffed23d89cb905": "2026-12-01T10:00:41.192693+00:00",
     "7c6bb1bbbf196eb25b9d664e": "2026-12-01T12:30:37.256135+00:00",
     "7cbf0913f17c8771725f295e": "2026-11-30T18:45:28.632432+00:00",
+    "7d796c776b37754d310847ba": "2026-12-01T22:45:29.664523+00:00",
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
     "8172cf01cb166c5364bd2b7b": "2026-12-01T08:30:48.036722+00:00",
@@ -3079,6 +3093,7 @@
     "f5f9ec4c189fe8a76af1886e": "2026-11-27T17:04:10.924535+00:00",
     "f642140e677b75b3aa13bd0b": "2026-11-30T15:30:37.673964+00:00",
     "f654941b6a593cfd1f0d6bb4": "2026-12-01T08:45:29.862645+00:00",
+    "f6aaaadf048d78d7b2bb4c13": "2026-12-01T22:45:29.664523+00:00",
     "f72c0e5bf32631d19f39b7a2": "2026-12-01T05:00:40.769622+00:00",
     "f7d7f5d0d2c736eb481b2a63": "2026-11-30T10:45:37.352047+00:00",
     "f80f9bab2ec4eddaf7a837a9": "2026-11-28T21:15:29.452695+00:00",
@@ -3107,6 +3122,7 @@
     "027cd3693b4916b4": "2026-12-01T15:15:30.274730+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
+    "04c43cb0479b9fb7": "2026-12-01T22:45:29.664523+00:00",
     "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
     "0670e7c69d75d0ee": "2026-12-01T15:15:30.274730+00:00",
     "0717a8a49212eb22": "2026-12-01T04:30:33.570066+00:00",
@@ -3488,6 +3504,7 @@
     "f1c3f818fd5d16fe": "2026-12-01T07:00:40.305769+00:00",
     "f21575b8538a0350": "2026-12-01T12:30:37.256135+00:00",
     "f3f1e9dec35102b9": "2026-12-01T10:00:41.192693+00:00",
+    "f5050353eb2e7d3e": "2026-12-01T22:45:29.664523+00:00",
     "f56deb47dcb163d7": "2026-11-30T03:00:50.705907+00:00",
     "f5943f6f37a14a62": "2026-11-27T17:04:10.924535+00:00",
     "f59835c5d48979af": "2026-12-01T02:45:28.754829+00:00",
