@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "42a60df999cf88c52b9ac022",
+      "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+      "previous": "",
+      "published_at": "2026-12-01T12:11:49+00:00",
+      "source": "CoinDesk",
+      "summary": "The ChatGPT maker is seeking up to $20 billion at a $1.25 trillion valuation and has pushed its planned IPO to the first half of 2027.",
+      "title": "OpenAI struggles to close $20 billion round after cutting valuation"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a1f6ddf1871063992e69eda3",
       "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
       "previous": "",
@@ -25,6 +38,19 @@
       "source": "CoinDesk",
       "summary": "The restrictions take effect Dec. 1, just as Moscow allows regulated cryptocurrency trading, with exceptions for foreigners working in Russia.",
       "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "cf3415a7867efcd84acba2bb",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXU0OHh5M0xFSGZLVDNJREx2VXdFaVFudjA1NnlDNGdxTnB2V0hNWkRUR0dtd0tpNkpHc2lHVUt6OHdtS0lNdUpGREQ5OHloWFhfOGtyZmtfYlYyN0NVVUZ1Um1JeFowM28yYmY3SWx4OTNnWHZLTFFnc3lnUk85c0MtT0g3SUZuZHpYR0stMDFiRHV6YWN30gGcAUFVX3lxTE9Rd0ZubXFJMDVDTHMyNFRtYkVwWVI5QW9iejdpQWNDemFKRW40MzlvemdJa0RDdW85OVhMdFhhQUlMN0czTEtHdjVFckFBUkREMFh1cHo1S3FTUWlwOXFVbUp6N2FHQkJ5MjRHSThleHg1TUdLYmVIem0xbHJfcUV6c0ctalRLVUYyUUVCU19tSWpEUDNranJtRHo0ZA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T10:46:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Dollar Consolidates, Mostly in Yesterday's Ranges"
     },
     {
       "category": "forex",
@@ -922,6 +948,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "UK retailers raise prices more as food costs climb"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "277f8585986e11ca3e1d408c",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE5MNHJZR2s4S2t1MldKend5TnBzYnpGMTNnMTQ2WXA3T3NzU0Z0SGNXSEpfakZMblBGcFY2SnBDa3MzTGcyMEJ4bDMzMXBOMjJWZmtlbDdJOXJWRkpCV2RhbklCWDJ6al9fMHhLTGZoUzhQVW4zYkVXaDkwYjdWR2E3TjBFZnM0bHBRRS01Z1ZVOVlmZE9vQ09CZ2YxcmZZaFptZU9SOVdzanpWRHc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T00:04:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Gold Reserve asks US court to reopen Citgo auction to new bids"
     },
     {
       "category": "forex",
@@ -2352,19 +2391,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin steadies above $60k but set for deep November losses"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ae142b91d196cf95760c7d42",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T06:02:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Giant AI stock listings undercut key source of support for US stocks"
     }
   ],
   "ff_cache": {
@@ -2695,7 +2721,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T11:00:43.251119+00:00"
+    "fetched_at": "2026-12-01T12:15:29.540372+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2756,6 +2782,7 @@
     "2561f9d302fc696f4fab5581": "2026-11-29T20:15:27.000238+00:00",
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
     "2729fae7cc06663cf883ade3": "2026-12-01T04:00:41.423309+00:00",
+    "277f8585986e11ca3e1d408c": "2026-12-01T12:15:29.540372+00:00",
     "27c529c7b53e99ec379993b6": "2026-11-30T09:45:29.178714+00:00",
     "28766774cbdbfb1020124363": "2026-11-30T12:45:31.672051+00:00",
     "295a381e1c79c7eb1623dd6c": "2026-12-01T01:15:27.254641+00:00",
@@ -2785,6 +2812,7 @@
     "3d1a8d2d9968bce86992bd22": "2026-12-01T06:30:36.011740+00:00",
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
+    "42a60df999cf88c52b9ac022": "2026-12-01T12:15:29.540372+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
     "439b2ca2e2f9d9eff701807b": "2026-12-01T02:45:28.754829+00:00",
     "43f146c0f4f192289dc88436": "2026-11-30T08:30:34.181514+00:00",
@@ -2971,6 +2999,7 @@
     "cd6c30c6801ac6118ae54c2b": "2026-12-01T08:45:29.862645+00:00",
     "cdb53a77db8aab7871ff3cb8": "2026-11-29T22:30:35.124693+00:00",
     "ce56642ba7e4247724a2360a": "2026-12-01T05:45:29.896348+00:00",
+    "cf3415a7867efcd84acba2bb": "2026-12-01T12:15:29.540372+00:00",
     "cf62f5b0e67f4bdec534b7ea": "2026-11-30T07:45:32.824522+00:00",
     "cf9abddf3221f8c27367ccd9": "2026-11-30T16:00:40.958022+00:00",
     "d1924729f2e27ffdc577d711": "2026-12-01T07:30:37.848845+00:00",
@@ -3053,6 +3082,7 @@
     "002bd178fd18bcc9": "2026-12-01T09:15:27.649441+00:00",
     "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
     "00c4d8eb247b7378": "2026-12-01T10:15:28.825794+00:00",
+    "0203924538bbc8d0": "2026-12-01T12:15:29.540372+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
@@ -3087,6 +3117,7 @@
     "1d7efa057c0b0cf7": "2026-11-27T17:04:10.924535+00:00",
     "1ddcd31707b1ff42": "2026-11-30T02:15:27.963483+00:00",
     "218fab3d65a50f7c": "2026-11-30T12:45:31.672051+00:00",
+    "224ce228d3ac185f": "2026-12-01T12:15:29.540372+00:00",
     "2337e47927e67511": "2026-11-30T22:15:26.615699+00:00",
     "23679453651d0ca6": "2026-11-28T12:30:12.941285+00:00",
     "238a1d096d0c2733": "2026-12-01T05:30:49.018420+00:00",
@@ -3185,6 +3216,7 @@
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
     "65bd6bd3336deea7": "2026-11-30T18:00:49.125837+00:00",
     "666b103b262e46b3": "2026-11-30T05:15:26.262185+00:00",
+    "67040cad0d25500c": "2026-12-01T12:15:29.540372+00:00",
     "6a810128688ed4a0": "2026-11-30T10:00:41.644786+00:00",
     "6b5f975a5ca445ab": "2026-12-01T05:45:29.896348+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
