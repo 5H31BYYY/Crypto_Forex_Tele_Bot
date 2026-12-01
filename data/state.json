@@ -378,6 +378,19 @@
       "title": "Canadian factory PMI shows sector moving out of contraction in November"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ea40d0a1113977a5c8171c4e",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXJQdC1WRDVfVkRnV0RWOEJlSm1tV0RlSTB6UVZKNVNzU1FsVlFVbmRCbHlXMGVyeEpiRUd0RVpOMDJKZWFsV2p2eWNqZENLeU56bk82NVJhYzhqTzJBZG1RbHIwQzhwSnRWLTVUeWlYT1cyWGVKaXBPdl9VazU0UzBwQnp5QUEwRktfMU1aMmlhQml0TkE3R2VYOUNyLURwRENFUDBvLTBrb3JiTms5anlISGg0SlVLMlczWEJod0NEUWc3UDNKWU9ObVE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T14:33:02+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2469,19 +2482,6 @@
       "source": "The Block",
       "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
       "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f642140e677b75b3aa13bd0b",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMGFLUVZtWHhlQzRMZzBCT3lVdWZhTFZjbTNMaXhleGpxZzZiaW9JQW9PTXdQZV9pUGwtb0o1eU9NZHVYZEdvd0hWVnNBVE83UFhfd2t4QXF1bmVaYnNCRkcyRG16ZjI0U2JDclRVRFZ2RzU2OWRCbVViZldGb0hqWmJ30gGCAUFVX3lxTE8wYUtRVm1YeGVDNExnMEJPeVV1ZmFMVmNtM0xpeGV4anFnNmJpb0lBb09Nd1BlX2lQbC1vSjV5T01kdVhkR293SFZWc0FUTzdQWF93a3hBcXVuZVpic0JGRzJEbXpmMjRTYkNyVFVEVnZHNTY5ZEJtVWJmV0ZvSGpaYnc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T14:02:03+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Will the Fed Cause a Recession?"
     }
   ],
   "ff_cache": {
@@ -3191,6 +3191,7 @@
     "e9119d651d16187112b180ee": "2026-12-01T12:45:29.496293+00:00",
     "e91e2099aa4a57b1b596a573": "2026-12-01T02:30:36.332929+00:00",
     "e9367f684bab62637160f246": "2026-11-29T18:30:35.286729+00:00",
+    "ea40d0a1113977a5c8171c4e": "2026-12-01T20:15:39.186971+00:00",
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
@@ -3432,6 +3433,7 @@
     "7de494c274ceeac9": "2026-11-27T17:04:10.924535+00:00",
     "7f032b17b5a5e1b1": "2026-11-28T12:18:37.946202+00:00",
     "8074438cb795689f": "2026-11-30T07:45:32.824522+00:00",
+    "8189dc1638a0a1fc": "2026-12-01T20:15:39.186971+00:00",
     "81a801a22862b00f": "2026-12-01T16:30:35.201975+00:00",
     "82457b68eead6b4e": "2026-12-01T06:00:52.666847+00:00",
     "828b273c49a3b723": "2026-11-28T15:45:31.596423+00:00",
