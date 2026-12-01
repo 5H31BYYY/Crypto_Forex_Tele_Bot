@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "5a5472fb4a0c51d01390787e",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFBwQmNkbDcza1RnSVg4NkRvZnAza3Q5Qm1aQkpoY2hEV0pzcGFhS01JWG96SnVwRlFkSjlYSHI1Y0dpM1VVN0l0WV9OVU90NjBiWG9ONmluby1GWVdzeU5NWVpxUjZMRG5iSERUVHRqTzhKTVNJMGxRckRYUDNqUXRSZjRXNEd3U01fRWJiTi3SAZABQVVfeXFMTlRQcEJjZGw3M2tUZ0lYODZEb2ZwM2t0OUJtWkJKaGNoRFdKc3BhYUtNSVhvekp1cEZRZEo5WEhyNWNHaTNVVTdJdFlfTlVPdDYwYlhvTjZpbm8tRllXc3lOTVlacVI2TERuYkhEVFR0ak84Sk1TSTBsUXJEWFAzalF0UmY0VzRHd1NNX0ViYk4t?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T07:46:47+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "BOJ officials are said to see high chance of December rate hike"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "63ccb0d6b8979ca09d1b7822",
       "link": "https://www.investing.com/news/economic-indicators/turkeys-q3-gdp-grows-3-beating-forecasts-93CH-5057607",
       "previous": "",
@@ -12,6 +25,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Turkey’s Q3 GDP grows 3%, beating forecasts"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8172cf01cb166c5364bd2b7b",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T07:37:06+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO"
     },
     {
       "category": "forex",
@@ -2092,32 +2118,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "South Korea to expand stock stabilisation fund after market slump"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "92a45ed070602f65a39e70a4",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HcGJpTFcyckFoRzJvUTVEMEFybUIwZUtLclhDamdmZUYyRVpLREUxVy13dUJlRFloYWxkOTJ2ZHY2UVdtVHhMOFdmY205RWpiODBJakZzLVZ3X1piU3FhVXBIYS00ZTNFcWViQWFNTkRwRlkwQ0Q4MUM5Vlo?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T02:27:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Market stabilisation measures will eventually end, Taiwan regulator says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0bc672b89c0f41c0695f74ec",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T02:25:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Indian shares may open higher as markets head for best month in six years"
     }
   ],
   "ff_cache": {
@@ -2448,7 +2448,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T07:30:37.848845+00:00"
+    "fetched_at": "2026-12-01T08:30:48.036722+00:00"
   },
   "last_digest_date": "2026-11-30",
   "seen_ids": {
@@ -2562,6 +2562,7 @@
     "5782c73d86809602a11738bd": "2026-12-01T06:30:36.011740+00:00",
     "582a3cdc5b62e21d3ae54204": "2026-11-28T14:30:37.621047+00:00",
     "5982d38910e67fb93eaa53e1": "2026-11-28T12:31:20.350160+00:00",
+    "5a5472fb4a0c51d01390787e": "2026-12-01T08:30:48.036722+00:00",
     "5abe68f893f1aa7ce396a445": "2026-11-27T17:04:10.924535+00:00",
     "5b344ddec33b1e8c8f73c414": "2026-11-27T17:04:10.924535+00:00",
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
@@ -2601,6 +2602,7 @@
     "7cbf0913f17c8771725f295e": "2026-11-30T18:45:28.632432+00:00",
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
+    "8172cf01cb166c5364bd2b7b": "2026-12-01T08:30:48.036722+00:00",
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
     "840dd4664dfe73fa3f15a8a4": "2026-11-28T12:31:20.350160+00:00",
     "8467e968c47d600db98d26eb": "2026-11-30T08:00:41.126944+00:00",
@@ -2872,6 +2874,7 @@
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
     "5b0d96663d342cb1": "2026-11-30T15:15:34.198580+00:00",
+    "5b3df43743e7c137": "2026-12-01T08:30:48.036722+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
     "5c41d9037b699ac3": "2026-11-27T17:04:10.924535+00:00",
     "5d181c080693e631": "2026-11-30T14:00:41.741494+00:00",
@@ -2982,6 +2985,7 @@
     "b9fd1c444dae9167": "2026-11-28T12:31:20.350160+00:00",
     "ba94bebad56c1785": "2026-11-29T20:15:27.000238+00:00",
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
+    "bccdc671ac6f8a8b": "2026-12-01T08:30:48.036722+00:00",
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
     "c00b73578c06bcbf": "2026-11-27T17:04:10.924535+00:00",
     "c0ce42048744dd84": "2026-11-28T12:31:20.350160+00:00",
