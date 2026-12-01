@@ -2326,19 +2326,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold heads for third monthly decline as interest rate outlook weighs"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a89d422917d2f42a25df2882",
-      "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-      "previous": "",
-      "published_at": "2026-11-30T17:02:15+00:00",
-      "source": "CoinDesk",
-      "summary": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
-      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost"
     }
   ],
   "ff_cache": {
@@ -2669,7 +2656,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T22:15:29.665204+00:00"
+    "fetched_at": "2026-12-01T23:15:38.833085+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
