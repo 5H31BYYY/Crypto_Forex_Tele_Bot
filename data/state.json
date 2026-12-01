@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8e7a982c1caa31b2eb140b16",
+      "link": "https://www.investing.com/news/economic-indicators/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-5059215",
+      "previous": "",
+      "published_at": "2026-12-01T16:30:53+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "About 220 million shopped during Cyber Week this year, trade body NRF says"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "VIEW India's GDP grows 7.9% in July-September"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "aa143e8116790bb00e744c04",
-      "link": "https://www.investing.com/news/economic-indicators/indias-gdp-grows-79-in-q2-led-by-industry-93CH-5055343",
-      "previous": "",
-      "published_at": "2026-11-30T11:03:40+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "India’s GDP grows 7.9% in Q2, led by industry"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T15:30:39.515987+00:00"
+    "fetched_at": "2026-12-01T16:45:28.212371+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -3151,6 +3151,7 @@
     "8dc156cd6ce8d8fb212dbc28": "2026-12-01T07:45:32.594371+00:00",
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
     "8e0b0a2a85be665c6c9af9af": "2026-11-27T17:04:10.924535+00:00",
+    "8e7a982c1caa31b2eb140b16": "2026-12-01T16:45:28.212371+00:00",
     "8f304e93b54e696a1a8b6806": "2026-11-27T17:04:10.924535+00:00",
     "8fbbf56451e6f22465b05eb9": "2026-11-30T12:11:15.484249+00:00",
     "8fd40e0dd5a4edb9ceebbd07": "2026-11-29T21:15:25.809021+00:00",
@@ -3537,6 +3538,7 @@
     "87affbcae62e9451": "2026-11-30T23:30:47.688764+00:00",
     "880d61d3704bfea9": "2026-11-30T23:45:26.572343+00:00",
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
+    "8940498a5d4770cc": "2026-12-01T16:45:28.212371+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "8b868b4127593535": "2026-12-01T16:15:28.777623+00:00",
