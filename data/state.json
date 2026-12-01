@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "6e183cc66b5852446cf2694b",
+      "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+      "previous": "",
+      "published_at": "2026-12-01T12:51:11+00:00",
+      "source": "CoinDesk",
+      "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
+      "title": "Live updates: Bitcoin bounces after disastrous November"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "e394b502e6435ff1e467aba4",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
       "previous": "",
@@ -64,6 +77,19 @@
       "source": "CoinDesk",
       "summary": "The ChatGPT maker is seeking up to $20 billion at a $1.25 trillion valuation and has pushed its planned IPO to the first half of 2027.",
       "title": "OpenAI struggles to close $20 billion round after cutting valuation"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4d8df4b2126583a954374a2c",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3EwcllLcVdmcG9lcVVkVXVHQ0ZaZm1KR1VoMERjV0FELW5IVW5EMUZvZGZ5ZTV5V2pyMmVhakJTRGlJVFUzeFZhTkRmZmZ5UEJYRHRsWVVUODNudEhNZ0dzZGduZUlxNzF3dXhTRUZHaVJSWXFRR01QLWFYTUN1bkl6bXJMcG93UXJhU3dJVUFZcXU5ZFhBNnFBVUtwSVJ2Rl9fSVpHY0dZMGZyVEh0Wmdud3lSdUdUcjNjag?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T12:10:03+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: EU proactively addressing UK Scotch tariff dispute in its India trade talks"
     },
     {
       "category": "crypto",
@@ -1158,6 +1184,19 @@
       "title": "EM currency weakness puts foreign currency debt back in focus"
     },
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2abf0cd818bfda83a921cc58",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
+      "previous": "",
+      "published_at": "2026-11-30T22:32:59+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitcoin stays below $60k, set for deep November losses"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1195,6 +1234,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Where’s the “Dollar Debasement Trade” Now? Hype Works until it Doesn’t. But Long-Term, there Are Real Issues"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7ba800f42ee974c805662475",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889",
+      "previous": "",
+      "published_at": "2026-11-30T22:01:07+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom"
     },
     {
       "category": "forex",
@@ -1871,6 +1923,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Strategy sells common stock and buys bitcoin in weekly update"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "28766774cbdbfb1020124363",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ2Yxa3B5M29tMV9ZWFVDYUFPNktyVGVqNTcxdkpxSVF3dXlIM2xycDFmVlFFRENIa1lQUGNYQ2JWaWR5d2lHWVhyLS1FMFRxMWpPbXRxMTg4bE1ZQ0V0X3lvdFlUSmM0Y0N3S2lacG1pcDc2VEh0SUxJcmxSY2UwbTAwU21XNlRmSlpLTjVsZ3RoMldjVy1waGhqSdIBoAFBVV95cUxQU2J4aDJBUDNiZ0JxRnotTlBjdG1IUTdNY25MZTJMOUxEU1BEUjVpQmw0OTBGY2N0dWJCVlIxRlMzYWRZUFc5TGQzNkFPRU1TWENpOVJfdS16TVU1UjNHSE1iWUhXZVEtUDRrNlctVERLNGY4VG9sbzBMdVJraFBYYXkxQ0hxNGg3RXhxTUdyckpLdVhjUnNJRFh3aVJzNGU4?oc=5",
+      "previous": "",
+      "published_at": "2026-11-30T12:59:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "CMC Markets Scraps Fees on Tax-Wrapped Accounts Ahead of UK Savings Levy Hikes"
     },
     {
       "category": "forex",
@@ -2762,7 +2827,7 @@
     ],
     "fetched_at": "2026-12-01T12:15:29.540372+00:00"
   },
-  "last_digest_date": "2026-11-30",
+  "last_digest_date": "2026-12-01",
   "seen_ids": {
     "00dcd63ec71c983ecb6faaee": "2026-11-28T08:16:46.503039+00:00",
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
