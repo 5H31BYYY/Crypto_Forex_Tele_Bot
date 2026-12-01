@@ -590,6 +590,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "6737996f8c630658649d0e18",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T07:29:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "68d7833a9c95a9bbbc4cf6a4",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3A1UVlCSWtBVTNFN1l0dE9uRWJwM3VWNG1rVmRGOEVkVmMtMHRhTV9WNExBajBpcl9JQjhNcmNtX3cyT1VtYm1GWnh3Yy1sTW9ZUXNqeWg0RkFYYTlzdElXcFY2X0JxUWJRb3F5V0dadkpoV1kwQVZRWWprUEJKRXM5SWRtYTFFeW40dmhEZWJOWnNKWGxRSjY3M195RzE0LVHSAaIBQVVfeXFMT1dwNVFZQklrQVUzRTdZdHRPbkVicDN1VjRta1ZkRjhFZFZjLTB0YU1fVjRMQWowaXJfSUI4TXJjbV93Mk9VbWJtRlp4d2MtbE1vWVFzanloNEZBWGE5c3RJV3BWNl9CcVFiUW9xeVdHWnZKaFdZMEFWUVlqa1BCSkVzOUlkbWExRXluNHZoRGViTlpzSlhsUUo2NzNfeUcxNC1R?oc=5",
       "previous": "",
@@ -597,6 +610,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Iranian authorities announce that two oil tankers have been struck by mines off Oman's Khasab and Musandam coasts"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "17371b0b45350ca7b6b8a406",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkZjb0JLUFFvTlRhU003bFF3NVNILWFVRGVINVBNb29qNTJyU2pCakRtV2V6RDJEb1VaNFBnUXRSVnR4eEJYZnBNX0d2MGstOUNEbkdoZm5DcWdKT3M2YzJXb0thdFNtSEdobFdsamViTjRYenlQTmdkUVEwVnQtSGVSLWo5c09ETlo0QkN2ZVZsd3pFME1iMFdWZ2M?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T07:08:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US exchange copper stocks top 1 million tons"
     },
     {
       "category": "forex",
@@ -2521,32 +2547,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Sweden retail sales rise 0.4% in October, up 5.8% year-on-year"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fe4f627ca9eca765a1ba259c",
-      "link": "https://www.investing.com/news/economic-indicators/denmarks-unemployment-rate-holds-at-31-as-jobless-total-rises-in-october-93CH-5055061",
-      "previous": "",
-      "published_at": "2026-11-30T07:27:15+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Denmark’s unemployment rate holds at 3.1% as jobless total rises in October"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "cf62f5b0e67f4bdec534b7ea",
-      "link": "https://www.investing.com/news/economic-indicators/german-retail-sales-rise-05-in-october-after-september-drop-93CH-5055048",
-      "previous": "",
-      "published_at": "2026-11-30T07:21:38+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "German retail sales rise 0.5% in October after September drop"
     }
   ],
   "ff_cache": {
@@ -2918,6 +2918,7 @@
     "1578caba2b19907fae7d0239": "2026-11-29T06:45:27.654750+00:00",
     "15be83113e8d2c3c068717ad": "2026-12-01T11:00:43.251119+00:00",
     "16b7027feac30b5f313eed23": "2026-11-30T11:30:38.118422+00:00",
+    "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
     "1b1884a4d1b9835f665e08da": "2026-11-28T08:16:46.503039+00:00",
     "1c0458c8edd0736a2c9c547a": "2026-11-28T12:18:37.946202+00:00",
@@ -3023,6 +3024,7 @@
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "669b9d5c664b08d5eb614cf2": "2026-12-01T13:15:35.949234+00:00",
+    "6737996f8c630658649d0e18": "2026-12-01T13:30:37.168935+00:00",
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
     "678035592532ec34b4a19a54": "2026-12-01T09:15:27.649441+00:00",
     "68d7833a9c95a9bbbc4cf6a4": "2026-12-01T09:00:39.509518+00:00",
@@ -3248,6 +3250,7 @@
   "seen_titles": {
     "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
     "002bd178fd18bcc9": "2026-12-01T09:15:27.649441+00:00",
+    "0049eab075989ccc": "2026-12-01T13:30:37.168935+00:00",
     "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
     "00c4d8eb247b7378": "2026-12-01T10:15:28.825794+00:00",
     "0203924538bbc8d0": "2026-12-01T12:15:29.540372+00:00",
@@ -3393,6 +3396,7 @@
     "67040cad0d25500c": "2026-12-01T12:15:29.540372+00:00",
     "6a810128688ed4a0": "2026-11-30T10:00:41.644786+00:00",
     "6b5f975a5ca445ab": "2026-12-01T05:45:29.896348+00:00",
+    "6c51b187b8dc1586": "2026-12-01T13:30:37.168935+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
     "6db9dfc5e666f6a0": "2026-11-30T10:15:26.302110+00:00",
     "6de05f89645964cc": "2026-12-01T02:06:40.194853+00:00",
