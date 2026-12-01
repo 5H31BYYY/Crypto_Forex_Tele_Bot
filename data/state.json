@@ -40,6 +40,19 @@
       "title": "Euro area annual inflation down to 3.7%"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4b58ef266083b03128b5c7bb",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWl90M0hZZEJpT1FzdlBrZWtZZDZPS3hHOHVTN1hac2hRUXdIN1BfNjlGYkEtVXFJQlI5YU5YUW9jeTExUVlBRTFCLTV4SlI3SDlMaGRQamZuTGNxQktkaEVVZlFOOWVlV043OUF6bWVkUzk4M1BEZ2JoNDc2Q0VWOWVXSHJYWG9NYlhUVGFaZ0kwaUxJemfSAZsBQVVfeXFMT25LdFAwaHc0S0U0UE1QSTVGVHpfY3ZRV25nU2N2SjR1cmpxaWdnakFhbFlUVHl2WnA2UlVvSU1Lelhja2lJSGhYOXZhTDgxckVuNTRXZmEtU2ZzZGlpYm1tb01CZWtBb0hRMmN4YzF4UmpsQm9LZmUtakRRZnFIOTFQckg2N25wdGlPWDFvVEUyUUQtaHhDbkFJTlk?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T09:59:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "GBP/USD: US Dollar Momentum Continues Ahead of Jobs Data"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2326,19 +2339,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Australian dollar set for worst month since 2013 on trade-weighted basis"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "51f4c2fee1593ae2c4b59557",
-      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-      "previous": "",
-      "published_at": "2026-11-30T05:13:26+00:00",
-      "source": "CoinDesk",
-      "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger"
     }
   ],
   "ff_cache": {
@@ -2775,6 +2775,7 @@
     "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
+    "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -3095,6 +3096,7 @@
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
     "3fef176813f1cbaf": "2026-11-29T09:45:26.189080+00:00",
+    "4012416835acf4cf": "2026-12-01T11:15:28.908281+00:00",
     "414f348ddb8dd81f": "2026-12-01T05:15:39.655811+00:00",
     "416c71e20e86d800": "2026-11-30T20:15:29.768099+00:00",
     "4187735e61c77f35": "2026-12-01T05:00:40.769622+00:00",
