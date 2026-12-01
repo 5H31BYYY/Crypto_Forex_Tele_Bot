@@ -5,6 +5,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "167604810c01bd5275b112f2",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzlXNGlhazNpVllIVzdsT3dtZzdraENMdVBHckpsMkNQY3BWV1JLM0xQLUZJcUVhWEloZkUzV285TFBha2tUZzlpZ0JSbkpDUlFsZWwweXJUY2RncDR3RHpPc0RPYTdQaG5KalZIb1REdnBaS2VKTTdkVUlSOTNNMW5RM21yOXZYWFk1NkpSONIBlAFBVV95cUxOek84Q1NWclhPb3UzM0dBVXd5LWJTNjVIV19CblkzZzF5RnYwVUxTc0tMZHJFZnJULVAyaWFVRzBkc2x2U3ljWFVxUi1SVGNtLVQ0NXRZRDk1ZjYySkt3RUlWc3hUNVVaZmdlWlJaa3Rnd3hubnZCejN1UW5pMERZMlA2aGdfR1dlT3hQYjl1UHpZcXFV?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T22:00:32+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Fed set to finalize 'Basel' bank capital rules by end of year"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "751e9b5d00db740d11a97cec",
+      "link": "https://www.investing.com/news/economic-indicators/crude-inventories-match-forecast-signaling-steady-oil-demand-93CH-5059783",
+      "previous": "",
+      "published_at": "2026-12-01T21:50:07+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Crude Inventories Match Forecast, Signaling Steady Oil Demand"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "36d23b4bebb94106c95d8be7",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWZVRVlzMFhkX2Q0eFR6WUl6TFNtM3VTcG5XVFcxMl9rSVZNb3Y0bnhZZnVMMmtTSUtMTUtlcFdKYnJJYjBLSzFUZzMtd1ZLd2VzVDdiTmtkckN0M2JPTEtRWXlXZk1acmI4QkhlTDVZZ1Iza0RTazZLLU9jS3d5R3E1RTR3SmhSaExmaDJKM1rSAZYBQVVfeXFMTkRLZ1ppblZXZDdBWVZudjRKYVRRS0JNNGtmOXpGMEF5MmtOSUxrVjlZTGhJbE5rcEdDMVFFVURkanQ5SGQzV1hiMVNWWnhNYTFPSV9lWTAtUzJROHc5NEZhNS1FS1pwRG1sbEt1QnNUT2NITEhHM3ExQkNaNTZyYmVEQlFpckg3VW15TTFUSmZhbXJvQTJ3?oc=5",
       "previous": "",
@@ -298,6 +324,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "U.S. manufacturing activity eases in November, but hovers near four-year high"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "67397670656daf4a5e731dfe",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3FlbGdyVF9QTUhaWHc0NkRYb2VHZGJuRWUzVGtOVlJvb05HaHlFU1l1WG0wQzdCTnUxbUxscUQ2bmRkRU5LZnNVQU5NY0p0YzRFT0t5d2RzaUVNbHJBX0tKUjlrN3BpX0FvTzhWOE9KaW9ZclU5WjJfYlF5VlZIbnJON2wzd2hjMTRQYzMwc29FLVdYQmZYQ1U0RkNOWlo3Q1FpcHl5LXRsQkV2NWZUVTJibkVwRld5T2pZ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T15:24:35+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll"
     },
     {
       "category": "forex",
@@ -2619,7 +2658,7 @@
       {
         "category": "calendar",
         "currency": "USD",
-        "forecast": "94K",
+        "forecast": "92K",
         "impact": "High",
         "item_id": "ab9e3d411f51a89f2e7a7b01",
         "link": "https://www.forexfactory.com/calendar",
@@ -2669,7 +2708,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-01T21:00:43.887939+00:00"
+    "fetched_at": "2026-12-01T22:15:29.665204+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2715,6 +2754,7 @@
     "1578caba2b19907fae7d0239": "2026-11-29T06:45:27.654750+00:00",
     "158c08415e283e42d6883588": "2026-12-01T15:00:46.154528+00:00",
     "15be83113e8d2c3c068717ad": "2026-12-01T11:00:43.251119+00:00",
+    "167604810c01bd5275b112f2": "2026-12-01T22:15:29.665204+00:00",
     "16b7027feac30b5f313eed23": "2026-11-30T11:30:38.118422+00:00",
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
@@ -2847,6 +2887,7 @@
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "669b9d5c664b08d5eb614cf2": "2026-12-01T13:15:35.949234+00:00",
     "6737996f8c630658649d0e18": "2026-12-01T13:30:37.168935+00:00",
+    "67397670656daf4a5e731dfe": "2026-12-01T22:15:29.665204+00:00",
     "673a946b8b6c2d18cf365894": "2026-11-27T17:04:10.924535+00:00",
     "678035592532ec34b4a19a54": "2026-12-01T09:15:27.649441+00:00",
     "68d7833a9c95a9bbbc4cf6a4": "2026-12-01T09:00:39.509518+00:00",
@@ -2870,6 +2911,7 @@
     "73784414c754e7e6f80a2a53": "2026-11-27T17:04:10.924535+00:00",
     "738e277170345d9da413cb44": "2026-11-28T12:30:12.941285+00:00",
     "74a0769fa13ddd10f02d0dcb": "2026-12-01T09:30:35.881252+00:00",
+    "751e9b5d00db740d11a97cec": "2026-12-01T22:15:29.665204+00:00",
     "7521a6479dab89c86901eebd": "2026-12-01T09:30:35.881252+00:00",
     "754d429d83cae1f1005e51ca": "2026-12-01T14:30:36.086842+00:00",
     "75f56dc66bff4625a7cd0dea": "2026-11-28T12:31:20.350160+00:00",
@@ -3188,6 +3230,7 @@
     "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
     "3c5d176666f1625a": "2026-12-01T16:00:43.769612+00:00",
     "3c5e893b9a690f17": "2026-11-30T13:30:35.232568+00:00",
+    "3d200744123d1bd4": "2026-12-01T22:15:29.665204+00:00",
     "3d5ae8977f397bae": "2026-11-30T11:00:46.457257+00:00",
     "3e0dcb50abc48a8e": "2026-12-01T01:15:27.254641+00:00",
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
@@ -3342,6 +3385,7 @@
     "9ab93aa0387b6849": "2026-11-28T12:31:20.350160+00:00",
     "9c13abc739ba9d00": "2026-11-30T08:00:41.126944+00:00",
     "9d11b6adba2f223e": "2026-11-29T17:30:35.416717+00:00",
+    "9d2ee0348c61f6cc": "2026-12-01T22:15:29.665204+00:00",
     "9d70530b3bd9906d": "2026-11-30T13:15:25.771455+00:00",
     "9e46395c5b909f4a": "2026-11-27T17:04:10.924535+00:00",
     "9e8d4f753102ef78": "2026-11-29T22:45:26.145544+00:00",
@@ -3440,6 +3484,7 @@
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
+    "ddc16b5eb0af30dc": "2026-12-01T22:15:29.665204+00:00",
     "de08caaab6fd1270": "2026-11-28T08:16:46.503039+00:00",
     "de1d298c3612bd85": "2026-12-01T06:00:52.666847+00:00",
     "de38cd6fc6aaf141": "2026-11-28T12:30:12.941285+00:00",
