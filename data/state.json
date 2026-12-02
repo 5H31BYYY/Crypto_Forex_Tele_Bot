@@ -40,6 +40,19 @@
       "title": "AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving’s 2026 shopping boom"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "354bdb911277026279aa9c82",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MeHJRY2NyZHVxamNWVHA2Ry1LdW9jdFdkRk5DRURXdkZaYlp6OHROdlBNeVV4ZmM1Q2VzdTRuU2RDTThORC1DZGVjMzlOS0ZEN2gzNUpQWjVzRHBMUnBHNkhMQnVFeE9kY01vRVN3MzVNc0FGNHY4Y2RhdzVlUdIBgwFBVV95cUxOamZiX3NISnFsR3hkX25xcHBWMnNQLVhJdUJDZFBwTTJKaWNmTTdtbU55RElkbTJfc25ydE9uZEMyUS1RZ3hnX1ZPN1EwWTc4a0FDS2djUmJwbVhhQzlEWmMxSElvaU5SR1FBUjV4ZUdEaFNTUEZGUS1HNzJDT3dwNGFLMA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T17:22:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Thoughts on the Fed and the USD"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2170,45 +2183,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Vantage reportedly doubles leverage on 24/7 gold CFD"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "7c6bb1bbbf196eb25b9d664e",
-      "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "previous": "",
-      "published_at": "2026-12-01T12:29:12+00:00",
-      "source": "CoinDesk",
-      "summary": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2eb0afbaec9181e88f33a775",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "previous": "",
-      "published_at": "2026-12-01T12:22:36+00:00",
-      "source": "CoinDesk",
-      "summary": "Your day-ahead look for Dec. 1, 2026",
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "62b5a80e08a357e66b30b02f",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T12:22:11+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists"
     }
   ],
   "ff_cache": {
@@ -2539,7 +2513,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T17:30:34.920830+00:00"
+    "fetched_at": "2026-12-02T18:30:46.931288+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2663,6 +2637,7 @@
     "338698b277e2c92254f15b2c": "2026-12-01T09:15:27.649441+00:00",
     "3413c109d99668ecc41b94d5": "2026-12-01T17:30:35.485332+00:00",
     "350520bf29cf917888421a74": "2026-12-02T07:15:27.407760+00:00",
+    "354bdb911277026279aa9c82": "2026-12-02T18:30:46.931288+00:00",
     "36b5c6a475505d2b2444c0ad": "2026-11-30T23:30:47.688764+00:00",
     "36c156e10e7fb3e1b8f2e799": "2026-11-30T19:30:35.864299+00:00",
     "36d23b4bebb94106c95d8be7": "2026-12-01T22:00:39.233195+00:00",
@@ -3199,6 +3174,7 @@
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
     "3a5cb4f779c24401": "2026-12-01T04:00:41.423309+00:00",
     "3ac3dc31763e85bd": "2026-12-02T07:45:31.429668+00:00",
+    "3b56f48e24814789": "2026-12-02T18:30:46.931288+00:00",
     "3c21c055829e3f45": "2026-12-01T11:00:43.251119+00:00",
     "3c278cd1ccf1c0ee": "2026-12-01T18:00:42.134692+00:00",
     "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
