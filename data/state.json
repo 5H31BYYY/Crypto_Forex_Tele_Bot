@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7cc3c7fdbb19997838c59f68",
+      "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "previous": "",
+      "published_at": "2026-12-02T04:39:13+00:00",
+      "source": "CoinDesk",
+      "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -18,6 +31,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "ffb58e02cf0b75ab40b23c3a",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T03:14:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Gold drops as dollar firms; US jobs data in focus"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "cc0cebe4ad726caf33eb16d4",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
       "previous": "",
@@ -25,6 +51,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "20354f3b4a1c08c734177cc9",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdW0zNGM1MGdNT3Q1UjdydkxhYU5xc1VJUk9LbU0xRWozeE9kYlVqUXBGekp6NTZNenFuRzRsY0x6YzhpSV9NSHd6MzFxeFI5YmN3bXRYQWF0YzZWUHFuel9LYWxSUUlReDcwZS13YzI5VVJQYVg4ajlVWEtKaVMyU004cFFkcmVOT2JQODR1aktIbkQ3bGg0a3ZnS0FHdjgxeHpjanN0cEdFTmhqbVZDRXRoN0RiajA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T02:46:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Firmer dollar, RBI's partial easing of FX measures may temper rupee rally"
     },
     {
       "category": "forex",
@@ -2170,45 +2209,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "ECB warns Italy about risks of higher bank taxes"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "015fc66e9d54ba0e8388d6e1",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaC1mU2dFaWJrNm11LVVubWl2WnZHWXBqRUhCa1FNWkpqcFV2WGdxME1hNElqWUU0b3d4YVVDY2lIenZNa0hucGhWTEQzNGZ4OTJlRmZzaWc3UTNWV0VCc3hLWHhKZDhUSEZ1Y0tReXFaRWNEbWltRUEyVnNIT29jOXlLbEYzQ2E5Q2dtLVFWeWFxZ3pxNjdIRjFR0gGfAUFVX3lxTFB2MHFTV1VldlNWNDd0YlpzRmJtbGdwTTlsM1BHT1hSdFBCMzVHT05DdERyR0dOQ1Z1TEZTdHhXUDZvVUpIcnlfZXZDMXdLMmcxYmxfbzY0SjI5OEs5ckRkNWxlRWx2cVZpNEpydW1ERWp6c2JZNzloRk04VmZITkpQUWNkUU5rNEFPZklfUUpfZm11a09wUlFzaDdYM2JQYw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T22:35:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "EM currency weakness puts foreign currency debt back in focus"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2abf0cd818bfda83a921cc58",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
-      "previous": "",
-      "published_at": "2026-11-30T22:32:59+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin stays below $60k, set for deep November losses"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "439b2ca2e2f9d9eff701807b",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN05NQ01zN0xMSDBhTGhranlGM1NTOXAxQk5hYWhIVUdxM3diTDRKbkY0NENaRmFSV3pQR1dkcGRxR2FKc0lrRnc3eHdwc00tYlEzVWtxUlZLMlNPbWtIRHN5MllMNWJSUmdDcEtTaGkxQnR4UGRvMkF0Rmt3TkJDWU9ZYUdRTkRmVGIzbHdPc2JSaFVpX0xscC1LbUx2R21NeElpSjZhRkVUc3RXaEFSOGY2V2N0R1dDV2ZET2d4TWJxZXJxMFlDS0Rzbw?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T22:31:31+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Fed-hired consultant provides deeper look into Silicon Valley Bank's failure"
     }
   ],
   "ff_cache": {
@@ -2604,6 +2604,7 @@
     "1eb67975f2b663422526064d": "2026-11-29T22:30:35.124693+00:00",
     "1f24b89b6210442822ed90f0": "2026-11-30T12:45:31.672051+00:00",
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
+    "20354f3b4a1c08c734177cc9": "2026-12-02T04:45:30.235124+00:00",
     "21fc7359553161c8d54d4b9a": "2026-12-01T15:15:30.274730+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
@@ -2762,6 +2763,7 @@
     "7c080596f8ffed23d89cb905": "2026-12-01T10:00:41.192693+00:00",
     "7c6bb1bbbf196eb25b9d664e": "2026-12-01T12:30:37.256135+00:00",
     "7cbf0913f17c8771725f295e": "2026-11-30T18:45:28.632432+00:00",
+    "7cc3c7fdbb19997838c59f68": "2026-12-02T04:45:30.235124+00:00",
     "7d796c776b37754d310847ba": "2026-12-01T22:45:29.664523+00:00",
     "7f5e1acccbf313567dafef92": "2026-12-02T03:00:49.679005+00:00",
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
@@ -2981,7 +2983,8 @@
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
     "ff58916a993cb8d8143708a2": "2026-11-30T21:30:46.429741+00:00",
-    "ffa782e756c4200dab129ca2": "2026-11-30T23:30:47.688764+00:00"
+    "ffa782e756c4200dab129ca2": "2026-11-30T23:30:47.688764+00:00",
+    "ffb58e02cf0b75ab40b23c3a": "2026-12-02T04:45:30.235124+00:00"
   },
   "seen_titles": {
     "000ae708ed56515c": "2026-11-30T14:00:41.741494+00:00",
@@ -3076,6 +3079,7 @@
     "357a826083210cf0": "2026-12-01T14:15:27.517627+00:00",
     "3681621333d49f69": "2026-11-30T22:30:38.227622+00:00",
     "387c4d9a4befbf74": "2026-11-30T20:00:43.020795+00:00",
+    "38a364a4d445319f": "2026-12-02T04:45:30.235124+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
     "3a5cb4f779c24401": "2026-12-01T04:00:41.423309+00:00",
     "3c21c055829e3f45": "2026-12-01T11:00:43.251119+00:00",
@@ -3149,6 +3153,7 @@
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "60d7810009e67473": "2026-12-01T09:15:27.649441+00:00",
     "611e5eda2db51854": "2026-12-01T17:00:44.794733+00:00",
+    "61c9c35bd39b52fa": "2026-12-02T04:45:30.235124+00:00",
     "61ce95cb689b08dd": "2026-11-28T12:30:12.941285+00:00",
     "623de5c95958c8bb": "2026-11-30T18:15:26.502579+00:00",
     "62eece1512f7159d": "2026-11-27T17:04:10.924535+00:00",
@@ -3355,6 +3360,7 @@
     "e01e6d2d9deee13d": "2026-11-30T07:45:32.824522+00:00",
     "e0e23ddde809ee48": "2026-11-30T07:00:41.994938+00:00",
     "e23c05e460bc40b4": "2026-11-30T14:30:36.603290+00:00",
+    "e26de057482ee565": "2026-12-02T04:45:30.235124+00:00",
     "e2cad52c96d0223f": "2026-11-27T17:04:10.924535+00:00",
     "e50dc06be006ca02": "2026-11-27T17:04:10.924535+00:00",
     "e532f9ec945d07f1": "2026-11-30T16:45:27.618600+00:00",
