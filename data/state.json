@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "043118898d778a2247916153",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWpVNFBqNzZSeGVKV0ZGcG1JOV9DMUJ1TXViVXY5Y3RBVThYWmt2UW8wcFZlRmFSdEFFWkt6SUxiZDFQQ3pXcU1sbkV3bFBQdHREX2hqM3RTWkR4c0UxeVpBcTd4Unc0a1I2VVRoLUR1cFhPTFBYcEcxTWpUUEVpbDV5Ujc5cUlNZEs4d1FDSXQzTHJD0gGaAUFVX3lxTE5mUUZrYUkxUVBkM2hPVmVibHV4bkxSWTljVGVTOEtGQWU1Ynh2SjVUbE9mOWFGQ0tmSThPaG1EQ1pNaExOa2dRa05VXzluSUFsLWZNYkxkbzZaOG5rWnNuTDNyMzkzdHpadHFWSS1tX204UF9ScVZic0FBOXZGTUZWUEF2TnpVMWZ5SGJNOEdwdm9UQmhkTWllWGc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T04:55:52+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Japan top economic panel member Nagahama: risk of Japan returning to deflation is quite low"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "65079596918304635cdb91af",
+      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "previous": "",
+      "published_at": "2026-12-02T04:49:30+00:00",
+      "source": "CoinDesk",
+      "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -90,6 +116,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "ECB's Stournaras: December Rate Hike Highly Likely, Uncertainty About What Follows"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "898abb97bb33612283f76cc0",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T02:21:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz"
     },
     {
       "category": "crypto",
@@ -2170,45 +2209,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f72c0e5bf32631d19f39b7a2",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T22:53:32+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ce56642ba7e4247724a2360a",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXJ2cTF5QThhQmh5VkRfanZ6S3pxdFZSM3UwT2YyVlNiVHlMSDFETnNPZTJTLTNGQnBSb3dyZkxHOW40bHBUa2ZHem5wTks3dzlxckJqeXNHWGFBbjhjZk9DZ3k4bC1DXzV6RU5laU8wTUY0bExBNjVrWmtweElpWWFOME1wVmFRQjliRjJGOGo3ekpXMTJCb1lJQW0?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T22:50:58+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "UK subsidiary of Iran's Bank Sepah to enter administration"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "076d1c629a87e19e00294d00",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOblBONGhvcHpMZUdLbjlSakFHUDJfSHlIT3NRNnpneDZSS2hzSVNzQnVqUFJlNEpMa2hyaU9YdEtNZzliVXlXSE1FZ0lVb2EtT0NHVmVTZFBIR1dlZ0k3WDVoamNDWlEzTWd6UmIwMndmR2pSdmRXLTFyeW4wcjBGaTNYZ0pYWFMzbEtSNXdndzE5aEE5aWNKOU44VXlBYnM?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T22:49:54+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "ECB warns Italy about risks of higher bank taxes"
     }
   ],
   "ff_cache": {
@@ -2539,7 +2539,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T04:00:39.185394+00:00"
+    "fetched_at": "2026-12-02T05:00:39.271702+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2549,6 +2549,7 @@
     "0309a4af2a07865ed9e37746": "2026-12-01T02:06:40.194853+00:00",
     "03693d669779d7dc11704919": "2026-12-01T15:45:28.388697+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
+    "043118898d778a2247916153": "2026-12-02T05:00:39.271702+00:00",
     "044a09b116be97c64e9d89ad": "2026-12-01T20:45:28.027522+00:00",
     "046c126c75bb2b25c3dd1eea": "2026-11-28T00:22:43.217217+00:00",
     "0489c5747f6939de9fa7187e": "2026-11-30T15:15:34.198580+00:00",
@@ -2720,6 +2721,7 @@
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
     "64eda86973a618efaa682d50": "2026-12-01T18:00:42.134692+00:00",
     "64f9c2b949e6db1bdbfbb4f3": "2026-12-01T20:00:40.120198+00:00",
+    "65079596918304635cdb91af": "2026-12-02T05:00:39.271702+00:00",
     "6522ab351eef77c394473db5": "2026-11-30T07:45:32.824522+00:00",
     "669b9d5c664b08d5eb614cf2": "2026-12-01T13:15:35.949234+00:00",
     "6737996f8c630658649d0e18": "2026-12-01T13:30:37.168935+00:00",
@@ -2781,6 +2783,7 @@
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
     "88abd221439f959089ac52f2": "2026-11-30T01:00:40.644486+00:00",
+    "898abb97bb33612283f76cc0": "2026-12-02T05:00:39.271702+00:00",
     "8cc8c1df5247fa8ccdaab507": "2026-12-02T04:15:38.643201+00:00",
     "8cdb192c7acbe21898725f51": "2026-12-01T10:15:28.825794+00:00",
     "8d009843a0fe89d0b31201e9": "2026-12-01T08:00:41.803282+00:00",
@@ -3091,8 +3094,10 @@
     "3d5ae8977f397bae": "2026-11-30T11:00:46.457257+00:00",
     "3e0dcb50abc48a8e": "2026-12-01T01:15:27.254641+00:00",
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
+    "3f2be1c9265d152c": "2026-12-02T05:00:39.271702+00:00",
     "3fb178d5f56b432a": "2026-11-27T17:04:10.924535+00:00",
     "3fef176813f1cbaf": "2026-11-29T09:45:26.189080+00:00",
+    "3fffae144039d581": "2026-12-02T05:00:39.271702+00:00",
     "4012416835acf4cf": "2026-12-01T11:15:28.908281+00:00",
     "404b8298b76b5f3e": "2026-12-01T14:30:36.086842+00:00",
     "414f348ddb8dd81f": "2026-12-01T05:15:39.655811+00:00",
@@ -3336,6 +3341,7 @@
     "d05ef5d24c33d5a1": "2026-11-30T14:45:28.048939+00:00",
     "d1c627322d78d0a8": "2026-11-30T17:00:44.129248+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
+    "d501e78cddc668d2": "2026-12-02T05:00:39.271702+00:00",
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
     "d5d6e18c71ddfbbf": "2026-12-01T17:30:35.485332+00:00",
     "d6120101fd0490e7": "2026-11-30T04:30:47.735144+00:00",
