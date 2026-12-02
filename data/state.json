@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2158ae946bc5dd754617b42f",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+      "previous": "",
+      "published_at": "2026-12-02T10:21:18+00:00",
+      "source": "The Block",
+      "summary": "The partial restraining order applies only prospectively and leaves the broader dispute over state regulation of the platform unresolved.",
+      "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2157,32 +2170,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Asia muted, dollar steady near 20-mth peak after strong Nov gains"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f0a0ad9338bbf9777911aca6",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
-      "previous": "",
-      "published_at": "2026-12-01T04:30:00+00:00",
-      "source": "The Block",
-      "summary": "In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe World Liberty Financial; and more.",
-      "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d3c50412ed53d4cf1933acc4",
-      "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "previous": "",
-      "published_at": "2026-12-01T04:24:06+00:00",
-      "source": "CoinDesk",
-      "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations.",
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC"
     }
   ],
   "ff_cache": {
@@ -2590,6 +2577,7 @@
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
     "20354f3b4a1c08c734177cc9": "2026-12-02T04:45:30.235124+00:00",
     "2078ac69da07641dc7477270": "2026-12-02T07:00:40.620868+00:00",
+    "2158ae946bc5dd754617b42f": "2026-12-02T10:30:33.724370+00:00",
     "21fc7359553161c8d54d4b9a": "2026-12-01T15:15:30.274730+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
@@ -3379,6 +3367,7 @@
     "db353c6bfc5e55a1": "2026-11-30T09:00:44.759638+00:00",
     "db9420c61e7ddf89": "2026-11-27T17:04:10.924535+00:00",
     "dc0bfc1eb741c4f7": "2026-11-28T12:30:12.941285+00:00",
+    "dca5bc6f4104c604": "2026-12-02T10:30:33.724370+00:00",
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
