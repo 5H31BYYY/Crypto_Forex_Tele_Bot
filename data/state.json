@@ -27,6 +27,19 @@
       "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "05450ede029f977cde8fc969",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T16:53:23+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "November inflation drop not a game changer for ECB, Kocher says"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2209,19 +2222,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Sterling rises as dollar retreats from 20-month high"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a1f6ddf1871063992e69eda3",
-      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-      "previous": "",
-      "published_at": "2026-12-01T11:43:15+00:00",
-      "source": "CoinDesk",
-      "summary": "Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move.",
-      "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day"
     }
   ],
   "ff_cache": {
@@ -2571,6 +2571,7 @@
     "0489c5747f6939de9fa7187e": "2026-11-30T15:15:34.198580+00:00",
     "04e2d2ef15e8fe7ab8c51450": "2026-11-30T03:00:50.705907+00:00",
     "04f1d7d6b32e3cb76b3831bf": "2026-11-28T18:30:36.819948+00:00",
+    "05450ede029f977cde8fc969": "2026-12-02T17:45:36.698544+00:00",
     "066e262dbc16671a8c23b398": "2026-12-02T16:00:44.927743+00:00",
     "06b1bb740fb14c0d0cdf594e": "2026-12-01T06:45:30.223476+00:00",
     "06b3c27f62ee386e7889ca9e": "2026-12-01T06:30:36.011740+00:00",
@@ -3269,6 +3270,7 @@
     "5418d2753075ebfe": "2026-12-02T16:00:44.927743+00:00",
     "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "54ef7abd902941cf": "2026-12-01T09:15:27.649441+00:00",
+    "567be960b24cf485": "2026-12-02T17:45:36.698544+00:00",
     "56b9f27354af5bc3": "2026-12-01T10:15:28.825794+00:00",
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
