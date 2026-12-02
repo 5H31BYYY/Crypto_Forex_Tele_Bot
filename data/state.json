@@ -14,6 +14,19 @@
       "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "13debab610296ce3dd4f96ca",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFVPT3R5R0JWenBEeWRHOHRNSV9zMkpXZENxY2RuUjl2TVdfbTdFMm9qUkxhbHZ2VFAteDVudldqMlYwNFprUVFYZGphbjVTcDNJVHVYTnRZMXROUnVVZnN1RjA3dE9VcHVsYU5DQjdzMWpORUVRZ1FReFNYZ0IyTVpBQ1dvcHV5RGlZ0gGQAUFVX3lxTE9NQWpQbUNVck5UWlFWSlpzdDJlRzA1ZER1emxlc2JqWENPVFBQTnJwblBQRmVaNVpUMTBubUxaeHBNWUpKSVJFVzVNMWs5MnNmN2VES0x5b0hrMnAwekFXR09VcmFZQjJYQWYxU2xXMmZzWFRHdDN6SVVLZzE1OC0xOUJEOFVGN0FoR1E4c2xQYQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T20:15:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "USD/JPY Takes the Path of Least Resistance – Through Resistance"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -454,6 +467,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "EIA: US crude inventories up 3.3 million barrels"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4b6d553e9bbb928a270b1ef3",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPalQxMktvYnRJdU4wME5hT0tKU1dyajU2MnFOdWZqTTdMblBYODV5dUtSamRleG9lclFtdG5xLUVfQ0h4MEdXZXZCTU5mYllZelVYb1NaYW1HSFl1WTFYM0pTU0IwMTRWTUJKR2lWc1FpOVlsV0V3UUhfeVlFWnZPemIwRGRSVmZSa0HSAY8BQVVfeXFMTm1ORWNEcEZxc1JVSE5SR3JucWtBcElJYjhidUZYdkliWU5ZWVVqVFZNZ05mU21VZHptUUoySEprUU1lUGd0YWkxaFhOZ1pDMTROYzEtVVM2UFBrbmh2RDBtQ1hjU0JlQ2JjVUppOVpZenRZLTRGODVYYVZoeGs3emxGMXZHbEpkYUR2M1F6SVk?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T14:25:22+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Trade Rep Greer: Right now, the average tariff on China is about 25%"
     },
     {
       "category": "crypto",
@@ -2001,32 +2027,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "U.S. manufacturing activity eases in November, but hovers near four-year high"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "67397670656daf4a5e731dfe",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3FlbGdyVF9QTUhaWHc0NkRYb2VHZGJuRWUzVGtOVlJvb05HaHlFU1l1WG0wQzdCTnUxbUxscUQ2bmRkRU5LZnNVQU5NY0p0YzRFT0t5d2RzaUVNbHJBX0tKUjlrN3BpX0FvTzhWOE9KaW9ZclU5WjJfYlF5VlZIbnJON2wzd2hjMTRQYzMwc29FLVdYQmZYQ1U0RkNOWlo3Q1FpcHl5LXRsQkV2NWZUVTJibkVwRld5T2pZ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T15:24:35+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5a66837612657c61994c605e",
-      "link": "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081",
-      "previous": "",
-      "published_at": "2026-12-01T15:17:23+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "US dollar rally momentum fades ahead of payrolls and Fed decision"
     }
   ],
   "ff_cache": {
@@ -2408,6 +2408,7 @@
     "1351908be892a14fe01a6266": "2026-11-30T15:00:53.296621+00:00",
     "136705e463d0c34daad18f33": "2026-11-28T20:45:25.210007+00:00",
     "1386d27d48e566c1052e5418": "2026-12-01T19:45:27.913256+00:00",
+    "13debab610296ce3dd4f96ca": "2026-12-02T21:30:35.646530+00:00",
     "1408b91e3e6b9a1848c94de6": "2026-12-01T15:00:46.154528+00:00",
     "14116ba24d3fd5ba11234442": "2026-11-27T17:04:10.924535+00:00",
     "148aa8e8e209ab2ca8044979": "2026-11-30T10:45:37.352047+00:00",
@@ -2534,6 +2535,7 @@
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
+    "4b6d553e9bbb928a270b1ef3": "2026-12-02T21:30:35.646530+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
@@ -3422,6 +3424,7 @@
     "f12529a36a768a8d": "2026-12-01T04:30:33.570066+00:00",
     "f14385fa33d12687": "2026-11-30T08:30:34.181514+00:00",
     "f16bb209c598bef5": "2026-11-30T05:15:26.262185+00:00",
+    "f179c2309755d92a": "2026-12-02T21:30:35.646530+00:00",
     "f180330c74526cf6": "2026-12-01T19:00:40.130951+00:00",
     "f1c3f818fd5d16fe": "2026-12-01T07:00:40.305769+00:00",
     "f21575b8538a0350": "2026-12-01T12:30:37.256135+00:00",
@@ -3439,6 +3442,7 @@
     "f988d13fcfd46f13": "2026-11-29T15:15:27.456498+00:00",
     "f9b7d48ab8279919": "2026-12-02T18:15:31.157289+00:00",
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
+    "fa9f6581d8cb2cd9": "2026-12-02T21:30:35.646530+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
     "fbd82ce5a72eec4f": "2026-11-27T17:04:10.924535+00:00",
     "fc6abf1cd6f45025": "2026-11-30T19:30:35.864299+00:00",
