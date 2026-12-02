@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1e3ac7180d119a71fcae245e",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "previous": "",
+      "published_at": "2026-12-02T05:11:00+00:00",
+      "source": "The Block",
+      "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
+      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -12,6 +25,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Japan top economic panel member Nagahama: risk of Japan returning to deflation is quite low"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3e57dbb05a1824b483ebdb99",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
+      "previous": "",
+      "published_at": "2026-12-02T04:51:19+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist"
     },
     {
       "category": "crypto",
@@ -207,6 +233,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Intervention risks gather for USD/JPY as dollar bulls tempt fate again"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d9d3e6096eb9e5ad40b8ae38",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2YzLXRyRVc2QWE3VlEyZU1lanI3dTNySk90MnJUUHZaRGo3QkdTZ1Bna002YnZnVzdmUVdUbWVfbURIWU82STN6Ymx4Q29QcVlSRU8wMW5OcUotSnRRUjdaOXFKNnpsNTU3bURHN19PRkVrWVlKa3oyb2RRNXpkMVhRSzZMUUNsTS0xYlZiMzNUcy1mcUVTRHRPTVNDNHR3czNsQUJn?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T22:57:17+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "COMMENTARY: Trading Day: A story of AI and economic resilience"
     },
     {
       "category": "crypto",
@@ -2183,32 +2222,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Rates Spark: Can core CPI stabilise?"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "8122414acabe9fdb5b909c9f",
-      "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-      "previous": "",
-      "published_at": "2026-11-30T23:14:31+00:00",
-      "source": "CoinDesk",
-      "summary": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
-      "title": "U.S. Senate committee advances CFTC nominees to final vote"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1c9979ee2e2594902d2aa6fb",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T23:01:46+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
     }
   ],
   "ff_cache": {
@@ -2602,6 +2615,7 @@
     "1d7e7ac60a6defe465a5cbd9": "2026-12-01T06:30:36.011740+00:00",
     "1deaf1cb039d14c8ac6dac44": "2026-12-01T14:30:36.086842+00:00",
     "1e2e3192f5b2bd5b7f3b003a": "2026-12-01T09:45:30.656364+00:00",
+    "1e3ac7180d119a71fcae245e": "2026-12-02T05:15:30.614372+00:00",
     "1eb67975f2b663422526064d": "2026-11-29T22:30:35.124693+00:00",
     "1f24b89b6210442822ed90f0": "2026-11-30T12:45:31.672051+00:00",
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
@@ -2655,6 +2669,7 @@
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
     "3dc3bf816258d4e7114b5cee": "2026-12-01T17:30:35.485332+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
+    "3e57dbb05a1824b483ebdb99": "2026-12-02T05:15:30.614372+00:00",
     "4149cff038710da0c5e5cf16": "2026-12-01T19:15:30.871091+00:00",
     "42a60df999cf88c52b9ac022": "2026-12-01T12:15:29.540372+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
@@ -2914,6 +2929,7 @@
     "d9524d36011be613cbcd5119": "2026-12-01T15:00:46.154528+00:00",
     "d95a47ad26ea5be75c18a400": "2026-12-01T15:15:30.274730+00:00",
     "d9b1d326b2d6442e08d30cae": "2026-11-27T17:04:10.924535+00:00",
+    "d9d3e6096eb9e5ad40b8ae38": "2026-12-02T05:15:30.614372+00:00",
     "da68e1d2496381bf793f7dca": "2026-12-01T08:45:29.862645+00:00",
     "db401e669dce75a0e8a2e1d1": "2026-11-28T12:18:37.946202+00:00",
     "dbde53e4318988e6bd4e41df": "2026-11-28T19:15:34.271835+00:00",
@@ -3303,6 +3319,7 @@
     "b6136862464df304": "2026-11-30T16:30:36.798167+00:00",
     "b631dc2e553c12d7": "2026-12-01T12:00:41.389962+00:00",
     "b68e19414c2d4e58": "2026-12-01T01:00:46.678306+00:00",
+    "b6a1826ce7e9488b": "2026-12-02T05:15:30.614372+00:00",
     "b8b627837b4a3cae": "2026-11-28T12:18:37.946202+00:00",
     "b9c9002f5480f6ab": "2026-12-02T00:45:26.875555+00:00",
     "b9fd1c444dae9167": "2026-11-28T12:31:20.350160+00:00",
@@ -3345,6 +3362,7 @@
     "d56fa045ce6c3d3e": "2026-11-27T17:04:10.924535+00:00",
     "d5d6e18c71ddfbbf": "2026-12-01T17:30:35.485332+00:00",
     "d6120101fd0490e7": "2026-11-30T04:30:47.735144+00:00",
+    "d61e3a765b254d6a": "2026-12-02T05:15:30.614372+00:00",
     "d6377249238b547f": "2026-11-29T17:30:35.416717+00:00",
     "d68d3a50f4709e0e": "2026-12-01T14:00:41.815989+00:00",
     "d7a7a869a27547b0": "2026-11-30T12:45:31.672051+00:00",
@@ -3387,6 +3405,7 @@
     "ec29c8eb39606afa": "2026-11-30T20:00:43.020795+00:00",
     "ecb23eb487937f95": "2026-11-30T10:00:41.644786+00:00",
     "eda211e2ca8df827": "2026-12-02T02:45:29.535241+00:00",
+    "eddaa33f1e487013": "2026-12-02T05:15:30.614372+00:00",
     "edf244b56fffee26": "2026-11-27T17:04:10.924535+00:00",
     "ef03248add85687e": "2026-11-30T10:30:38.109947+00:00",
     "ef1ea69afd0c32a6": "2026-12-01T06:30:36.011740+00:00",
