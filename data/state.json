@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "f74d4e61b7b0390e76f1ab83",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
+      "previous": "",
+      "published_at": "2026-12-02T09:54:09+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c8459e684d0e0073a6719a4d",
       "link": "https://www.investing.com/news/economic-indicators/italy-october-jobless-rises-for-third-month-to-65-but-14000-jobs-created-5060720",
       "previous": "",
@@ -40,6 +53,19 @@
       "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "10bd5910c9c23f8cbb64d86b",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFktVU50NmxNcWJvejVmcEh4TXpGMGFRYnlhR3QzYVl1TFg0SWxNOXItTFgtRlpneF9yUXk0cVdVTW03VjZDdlhxNk9vRDJsb0k1bGx2cDFzcG5OOWkxd1NJZVl5SE1FVkdiTnR3TVZwN2x5dzFycnhKQXdqc3Y5c0t0NFNlVGpqbVJHeERQU1VTazTSAZgBQVVfeXFMTU14SEZRX2lzZGx3UTd3aXJiS2RZNGZXTV9VWEsxT2Q4MEMtamxjVU9QSDN2R3RMSGFfc3hCUEZZNjlnbnBpbHRiRjBXVVFlOHNOUlZjZHk3dzhSVmtXd1N2UWV0R2NmVVdKT0Z1TlQ5OUxoMlZsdUNhUFlMd1gzNG1kUlRMZWZKWjlfSnZBTFJxT3JNU2VLbTU?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T08:29:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Australian GDP Slows Despite AI Boom, GBP/AUD and EUR/AUD Eye Upside"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -51,6 +77,19 @@
       "source": "CoinDesk",
       "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
       "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "00a6a4812c9a0a0e44ee66ae",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM3paMW5qek9xVzlQZVA0V0RiNllfemxNSndIVjJ5OExjR1VqZGZsenk5WmZBdzVJVXkyR3M0VmNhSWZhdmZNY2tJVzBTaW5ycm1pMGEtR2FNSU1xSE1Ob3pqUURmR1E0WmV5SGJ4bFNOOUtMNjhWbXI3ZFdscDBKa3hxdEJCQ0F1M0RicTdpM1VldDlSb1h5cDhOM3hXaHJLNGfSAacBQVVfeXFMT1dENzN0OVR5cjM1eTNTMjZFTHFqWUJxdVJxNUtFRTFOMzZ3M0c2OElfSlU0M3FOYnRjMUpVU0tfbnRGNUFZaW9FQ0xJM0RXR295YUdWOXVOSjdkc21ITzQxc3MyWFE3Yi02NVR0T29wVjFoaWx0Nm5qc1RPYXVveE5hTy1IOUpmOTRYRERfeXdETEVOQ3FCVUZwV2JXeDdZMDVCcmRfT0U?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T08:03:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Italy employment and unemployment (provisional data) - October 2026"
     },
     {
       "category": "forex",
@@ -2474,11 +2513,12 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T09:15:30.386502+00:00"
+    "fetched_at": "2026-12-02T10:15:32.516292+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
     "005e153cd17b194f56f88f7f": "2026-12-02T07:15:27.407760+00:00",
+    "00a6a4812c9a0a0e44ee66ae": "2026-12-02T10:15:32.516292+00:00",
     "00dcd63ec71c983ecb6faaee": "2026-11-28T08:16:46.503039+00:00",
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
     "015fc66e9d54ba0e8388d6e1": "2026-11-30T23:45:26.572343+00:00",
@@ -2509,6 +2549,7 @@
     "0e7222cb09f10643339aec31": "2026-12-01T14:00:41.815989+00:00",
     "0ed20b89c67977fe3ea2f9e3": "2026-12-02T09:00:42.778498+00:00",
     "0f128621ed8dc1d8e5baac6d": "2026-12-01T10:00:41.192693+00:00",
+    "10bd5910c9c23f8cbb64d86b": "2026-12-02T10:15:32.516292+00:00",
     "1174f34332a660fe6ff2c4b4": "2026-11-30T12:30:39.209505+00:00",
     "1195b6dca8545347e883084f": "2026-11-27T17:04:10.924535+00:00",
     "11eb9a8d98bd7794d341f58e": "2026-11-30T16:45:27.618600+00:00",
@@ -2931,6 +2972,7 @@
     "f6aaaadf048d78d7b2bb4c13": "2026-12-01T22:45:29.664523+00:00",
     "f721177d9fc2107616fb8039": "2026-12-02T07:00:40.620868+00:00",
     "f72c0e5bf32631d19f39b7a2": "2026-12-01T05:00:40.769622+00:00",
+    "f74d4e61b7b0390e76f1ab83": "2026-12-02T10:15:32.516292+00:00",
     "f7d7f5d0d2c736eb481b2a63": "2026-11-30T10:45:37.352047+00:00",
     "f80f9bab2ec4eddaf7a837a9": "2026-11-28T21:15:29.452695+00:00",
     "f84bc141e5bcc31fef5ed78e": "2026-11-28T12:30:12.941285+00:00",
@@ -3191,6 +3233,7 @@
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
     "8940498a5d4770cc": "2026-12-01T16:45:28.212371+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
+    "8a1bc6fdb9fc4f6f": "2026-12-02T10:15:32.516292+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "8b868b4127593535": "2026-12-01T16:15:28.777623+00:00",
     "8cc55a23f7cc8473": "2026-12-01T09:45:30.656364+00:00",
@@ -3233,6 +3276,7 @@
     "a1868925ae46b0ce": "2026-11-30T13:00:47.675671+00:00",
     "a1d3c713d1912837": "2026-11-28T12:30:12.941285+00:00",
     "a20ea94d87a486eb": "2026-11-30T16:45:27.618600+00:00",
+    "a3d1bf078b0214de": "2026-12-02T10:15:32.516292+00:00",
     "a431ab89be3ed930": "2026-12-01T21:30:37.635129+00:00",
     "a469347ca82b2557": "2026-12-01T06:30:36.011740+00:00",
     "a487ccb06b9575cd": "2026-12-01T03:00:39.444614+00:00",
@@ -3268,6 +3312,7 @@
     "b0782e3b405b8b0d": "2026-11-30T12:45:31.672051+00:00",
     "b087c1d5fc822e65": "2026-12-01T09:15:27.649441+00:00",
     "b08fd569e4f0ec75": "2026-12-01T14:00:41.815989+00:00",
+    "b0d4d8015f94aa70": "2026-12-02T10:15:32.516292+00:00",
     "b0ef18ff6be3cd69": "2026-12-02T07:15:27.407760+00:00",
     "b1fe54b86ac23102": "2026-11-28T12:18:37.946202+00:00",
     "b24b3a7e21931baf": "2026-12-01T04:30:33.570066+00:00",
