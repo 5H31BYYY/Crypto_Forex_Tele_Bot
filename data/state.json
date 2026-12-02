@@ -105,6 +105,19 @@
       "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d77840f831f7850cf2592d7a",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzFSaVRUWVFsTUlhX3pqV0JwTVV0S2k4WjdMSWQ4Tk1EcVIyY1JweWIxd3d2dkZqd1o1OFN6VDBZVjNGbG9KS20yeThOdUhUUkQ5ZVZnX2NrcnhUODhYYWdGbGtSQ0xmYk9zd09yVFVSU2M4ZjBrVFE5blRvcWJ5NV8yaDQ1c1pkaTg2eFY0XzFZZ9IBlwFBVV95cUxPQ3c5RnlwejJtVF9iUFdqU2g4UC1jeENybWE1YVd4dm1tSEhQSUh0anNUQTNjd081a08xV0MxQnNtTmxDNEFGRFZRMjBteVYxOGRIMzJ1NVNVRjRVZzB5a0xYQUEzeExNaWR6STRTVllON1AzODladldqRWJKbllxNzV4MHZ6RXRyQVE2SFJRMW5oR3d5UE1V?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T16:35:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Gold Analysis: Is XAU/USD Losing Direction Again?"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -714,6 +727,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "ECB omits 2029 launch date for digital euro as talks hit snag"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c95a5116680c7174877468e4",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOC0tRUJwd0Frenh0VkxTQWRJa29tSm1EZzZ6TllqU0VJeHU4OHM1aUo2X3BVNnNCbFJ4NGVIZ2dRWDMyMXdmcHhsOXNxRWdmTi1KYWN0c2NET3pIVDg5cTdHUUZJSGlZOFVUcmRYSHlKQkZ1TDBFTlN0X2F0TjkzTEhodURfekZH?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T11:03:18+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Mapping the Market: Gasoline could be headed lower still"
     },
     {
       "category": "crypto",
@@ -2131,58 +2157,6 @@
       "source": "CoinDesk",
       "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
       "title": "Live updates: Bitcoin bounces after disastrous November"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6c5f4d64498775a3d2b33f75",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGI2RjFOUkZFTzFGTlhUeUNxZmZNb01TanpzZGVvdHMtV2VNc0VxMm4xM1BzTjg5SDAzX1ZmM2Qtd0pqT0tmSkN5emQ3WEoxdkJNNXE1Qm1MUzVBTGpHNmxjOGdzeFpCSXhFSFI5V1FFVTIzZlROcHZiOEI3RHg2NVpuUDBTUDg3aXNsQU5rWlNtQdIBlwFBVV95cUxOTFhrRC0yTXdaYVhpNjFJNnlRUUhWVzVyTlFRUlE0Z1JhTWxLSmdUenpQNGNGWGUybEpZbDVvc1NEbzB2TXE3c3g5RzhaUDJjd3d4bFFxWTVrV0tnalpBMXhwTHNGUEd6blYzWnJGbE50TWpiUWwyZjg3WGU0dzZIek9hc2FDN1JjN1I2cldMRlJGUHk5LWVF?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T12:45:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e394b502e6435ff1e467aba4",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
-      "previous": "",
-      "published_at": "2026-12-01T12:34:03+00:00",
-      "source": "The Block",
-      "summary": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
-      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e9119d651d16187112b180ee",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
-      "previous": "",
-      "published_at": "2026-12-01T12:33:31+00:00",
-      "source": "The Block",
-      "summary": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows.",
-      "title": "Bitcoin flirts with $60,000 after worst month since June 2022"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a4804ec4fda92de6734aafb3",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUFdFOXo4ZEloZWlma2IyMGhfanFhaWM1Mm9nVFI5TW5HNWl1UWpSei0zeEs2aUlUQ19tZzhIS3ZPZmNNM0FQbHZiNkE1UU5NV3RYVHl4QWdSdTRFQTh2ZjYxa2hlMVpDY09sV1AwWGxGd3BrQ0s5VVJXZkVRa1FHM0VCaXpOd3BMTno5YURsbWtpdTFHMlIxNjhWN01XUdIBngFBVV95cUxNUFdFOXo4ZEloZWlma2IyMGhfanFhaWM1Mm9nVFI5TW5HNWl1UWpSei0zeEs2aUlUQ19tZzhIS3ZPZmNNM0FQbHZiNkE1UU5NV3RYVHl4QWdSdTRFQTh2ZjYxa2hlMVpDY09sV1AwWGxGd3BrQ0s5VVJXZkVRa1FHM0VCaXpOd3BMTno5YURsbWtpdTFHMlIxNjhWN01XUQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T12:32:49+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Vantage reportedly doubles leverage on 24/7 gold CFD"
     }
   ],
   "ff_cache": {
@@ -2932,6 +2906,7 @@
     "c700afccbe9d996e50d9794d": "2026-11-29T10:45:25.543881+00:00",
     "c8459e684d0e0073a6719a4d": "2026-12-02T09:30:35.327972+00:00",
     "c8615f5d23a020bcf08bdd55": "2026-12-01T18:00:42.134692+00:00",
+    "c95a5116680c7174877468e4": "2026-12-02T18:45:30.241441+00:00",
     "c9862f7d11f73807af4b2b4e": "2026-12-01T16:00:43.769612+00:00",
     "c9bc4ad436225b0ce4cb9c6d": "2026-11-30T10:30:38.109947+00:00",
     "c9ff71f5d2fc4e45948becd1": "2026-12-02T13:00:50.209323+00:00",
@@ -2965,6 +2940,7 @@
     "d59b5edd1f65c85aba7f219d": "2026-11-30T17:00:44.129248+00:00",
     "d6c30dbef6f8b56d8623f002": "2026-12-01T10:45:28.315540+00:00",
     "d6c4184f2bb64ee86d8c3380": "2026-11-27T17:04:10.924535+00:00",
+    "d77840f831f7850cf2592d7a": "2026-12-02T18:45:30.241441+00:00",
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
     "d7fc27d282901ec05a472c5d": "2026-12-02T11:45:44.064058+00:00",
     "d9024f69aa2c9143a0413cb7": "2026-12-01T09:15:27.649441+00:00",
@@ -3425,6 +3401,7 @@
     "b08fd569e4f0ec75": "2026-12-01T14:00:41.815989+00:00",
     "b0d4d8015f94aa70": "2026-12-02T10:15:32.516292+00:00",
     "b0ef18ff6be3cd69": "2026-12-02T07:15:27.407760+00:00",
+    "b160a8a8b389e613": "2026-12-02T18:45:30.241441+00:00",
     "b1fe54b86ac23102": "2026-11-28T12:18:37.946202+00:00",
     "b24b3a7e21931baf": "2026-12-01T04:30:33.570066+00:00",
     "b29ccabda36d83a7": "2026-12-01T14:00:41.815989+00:00",
@@ -3461,6 +3438,7 @@
     "c57442dedc38d80d": "2026-11-27T17:04:10.924535+00:00",
     "c5fafc7eaeb192a0": "2026-12-02T05:30:38.627162+00:00",
     "c614a9b8a6de4cd1": "2026-11-30T11:30:38.118422+00:00",
+    "c6900e1038090f4c": "2026-12-02T18:45:30.241441+00:00",
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
     "c822eebe3974bd29": "2026-12-02T13:30:46.413441+00:00",
     "c845fb8f16225b8e": "2026-12-02T10:45:28.956015+00:00",
