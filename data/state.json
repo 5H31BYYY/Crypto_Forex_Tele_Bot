@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "287c320a80edca12a00d040a",
+      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "previous": "",
+      "published_at": "2026-12-02T12:09:21+00:00",
+      "source": "CoinDesk",
+      "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on day one"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c2c2e4610bb146328beba56c",
       "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
       "previous": "",
@@ -2092,32 +2105,6 @@
       "source": "The Block",
       "summary": "It would also require officials to disclose all prediction market trades and certify that they did not engage in prohibited trades.",
       "title": "House Democrats seek broader prediction market ban for top officials"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1d7e7ac60a6defe465a5cbd9",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
-      "previous": "",
-      "published_at": "2026-12-01T06:01:03+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "85b8bbbb33bdbd4bbee0a45a",
-      "link": "https://www.investing.com/news/economic-indicators/dutch-retail-turnover-rises-32-in-october-led-by-nonfood-93CH-5057484",
-      "previous": "",
-      "published_at": "2026-12-01T06:00:52+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Dutch retail turnover rises 3.2% in October, led by non-food"
     }
   ],
   "ff_cache": {
@@ -2537,6 +2524,7 @@
     "277f8585986e11ca3e1d408c": "2026-12-01T12:15:29.540372+00:00",
     "27c529c7b53e99ec379993b6": "2026-11-30T09:45:29.178714+00:00",
     "28766774cbdbfb1020124363": "2026-11-30T12:45:31.672051+00:00",
+    "287c320a80edca12a00d040a": "2026-12-02T12:15:31.200876+00:00",
     "295a381e1c79c7eb1623dd6c": "2026-12-01T01:15:27.254641+00:00",
     "2989f825c5dfe2ca9e428342": "2026-12-01T13:15:35.949234+00:00",
     "2a610364bd8f604ff512f357": "2026-11-30T10:15:26.302110+00:00",
@@ -3329,6 +3317,7 @@
     "dc0bfc1eb741c4f7": "2026-11-28T12:30:12.941285+00:00",
     "dca5bc6f4104c604": "2026-12-02T10:30:33.724370+00:00",
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
+    "dce4a8ff40d93329": "2026-12-02T12:15:31.200876+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
     "ddc16b5eb0af30dc": "2026-12-01T22:15:29.665204+00:00",
