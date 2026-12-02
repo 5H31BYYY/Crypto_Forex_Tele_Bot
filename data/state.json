@@ -356,6 +356,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d7fc27d282901ec05a472c5d",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2JHZzZSb2h0ZWRiQW1rQnhHR1l0ZFFOS0RGX3VPRFJGSXRDSnZPbElyNllfOXV2NkdDU2htVjBGdlNQQUsyNFY5SUFGT0Q0Z3pzTFpld2QwNjNfRGJxczZqOXEzYnVIcGpxV2FaNDhkZmxsekNzMVR1S21qSE8wSnNFVW9OOE1t0gGOAUFVX3lxTE9VVFhpQ29yVGtRNHJYakhscmx4UDYzU3FITmRERzdkMTloX3RDaE1obXVkTUdZN2tHN1VGWTVaNF9USzhWQ0dWQjloSU0yck91TmZYei1TR2otLXBGWE9EMlpLSjIwaTJ3RG5POVZabllBTEppRzM4VGExMXpCZVVQaHczZU5HYXIxb3d4dnc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T04:28:58+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's Kocher Says Rate Hike Needed If No Outlook Change"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "b93ceab433d2829842b903d6",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUks0MmtiQmd0a0FZUDRMcHd2WDZSSTZrSFQyUW9xbTVhZWpSTDJocjB5YkRqaGRWRGNGa3RfbkpqWjhEMWd0aGtqeXQxbExOTTFmdk1wUmhaNmNLQzg4cHczR25weGhqSzBvanRZT0lUSzNFcXYxQ1JlSUprOGJNanA4VXVZdndzSThXNVFMdUlpazhHWFHSAZsBQVVfeXFMTXloOUVxVTRKVGZ5ZU95WllfQmVNWDZPY29MTUVMTjlGdVd0MDhYYXN5Tk5wYmR0R0JrbDROVWRUTXRaZmRkbXk3SENfMWEyeEVtVEVCRHh0MnVuYWxwVWhJMzd5SjJlM3JqWlpYZlpSZHp4QnpWdDh4b212aDN6S3RXTXBhOHlGWXUybk5KSnlQTE5GcHUyZHBQTk0?oc=5",
       "previous": "",
@@ -2131,19 +2144,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "UK shop price inflation rises to 2.2% in November, BRC says"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "962457ceb26111c2666d09d1",
-      "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-      "previous": "",
-      "published_at": "2026-12-01T05:41:39+00:00",
-      "source": "CoinDesk",
-      "summary": "Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks.",
-      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first"
     }
   ],
   "ff_cache": {
@@ -2871,6 +2871,7 @@
     "d6c30dbef6f8b56d8623f002": "2026-12-01T10:45:28.315540+00:00",
     "d6c4184f2bb64ee86d8c3380": "2026-11-27T17:04:10.924535+00:00",
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
+    "d7fc27d282901ec05a472c5d": "2026-12-02T11:45:44.064058+00:00",
     "d9024f69aa2c9143a0413cb7": "2026-12-01T09:15:27.649441+00:00",
     "d924825d7d60c582357a00ed": "2026-12-01T04:30:33.570066+00:00",
     "d9524d36011be613cbcd5119": "2026-12-01T15:00:46.154528+00:00",
@@ -3293,6 +3294,7 @@
     "b6a1826ce7e9488b": "2026-12-02T05:15:30.614372+00:00",
     "b8b627837b4a3cae": "2026-11-28T12:18:37.946202+00:00",
     "b9c9002f5480f6ab": "2026-12-02T00:45:26.875555+00:00",
+    "b9fa660208a6e06e": "2026-12-02T11:45:44.064058+00:00",
     "b9fd1c444dae9167": "2026-11-28T12:31:20.350160+00:00",
     "ba94bebad56c1785": "2026-11-29T20:15:27.000238+00:00",
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
