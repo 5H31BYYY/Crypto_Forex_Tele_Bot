@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "20e3fbb01468451f889609e6",
+      "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
+      "previous": "",
+      "published_at": "2026-12-02T12:37:45+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c9ff71f5d2fc4e45948becd1",
+      "link": "https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349",
+      "previous": "",
+      "published_at": "2026-12-02T12:36:40+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Tesla’s November China-made EV sales fall 1.1% year on year"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -324,6 +350,19 @@
       "source": "CoinDesk",
       "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
       "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4398337964dc2119b7180e6d",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2Nnb3RnM1Jwd3h5LXhWTnpxcm9KR0d6Z1JIZlhQSzIzdkN6bW8yVDlRVkhTUUNJUjdXTUNuMWt6WlJlRzFGRnB4VzNoZlFtTkk4OERXc0pXSGo4MkxsZjUxOFk4VVl6TEFFVXpHVEVaYTYzOXdYQ1ZFZU84YnVFekZFLXhaQm5reE5SR18wVGZZbTlscW80Ml9yQkJpcXdXanNr?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T06:31:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Gold Fields CEO confident revised bid will win Northern Star shareholder backing"
     },
     {
       "category": "crypto",
@@ -2105,32 +2144,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c9862f7d11f73807af4b2b4e",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1ZHRUxSZ3RGdm1VblFDUDBoR2xuZGlPWmlzRjM2Tm1aNEp3V3VRb2ZzWHdxU0VYem85QWtuV0NuMUJUWGdlMnNnUWxLQ2FuUml3Vk9yQi1pUXFGdzR6c3BTMk44V04yM1MwTjBTWFRXdmUzUkpDQjVLM095ak13RnBhM3RQbE9YRU1fdHV3cWJ6UlVFNEpqWUJ0bnJScmJtclo2R1VqcGJqQm5OS3NqdGNoNkJjOWNjaXc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T07:00:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: Oil shock didn't stall 2026 growth, leaving the Fed at sea"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "47147cac1cf3819084a949ba",
-      "link": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-      "previous": "",
-      "published_at": "2026-12-01T06:53:44+00:00",
-      "source": "The Block",
-      "summary": "The two plan to explore the use of stablecoins for in-game payments and develop infrastructure linking digital wallets to bank accounts.",
-      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games"
     }
   ],
   "ff_cache": {
@@ -2538,6 +2551,7 @@
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
     "20354f3b4a1c08c734177cc9": "2026-12-02T04:45:30.235124+00:00",
     "2078ac69da07641dc7477270": "2026-12-02T07:00:40.620868+00:00",
+    "20e3fbb01468451f889609e6": "2026-12-02T13:00:50.209323+00:00",
     "2158ae946bc5dd754617b42f": "2026-12-02T10:30:33.724370+00:00",
     "21fc7359553161c8d54d4b9a": "2026-12-01T15:15:30.274730+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
@@ -2596,6 +2610,7 @@
     "4149cff038710da0c5e5cf16": "2026-12-01T19:15:30.871091+00:00",
     "42a60df999cf88c52b9ac022": "2026-12-01T12:15:29.540372+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
+    "4398337964dc2119b7180e6d": "2026-12-02T13:00:50.209323+00:00",
     "439b2ca2e2f9d9eff701807b": "2026-12-01T02:45:28.754829+00:00",
     "43f146c0f4f192289dc88436": "2026-11-30T08:30:34.181514+00:00",
     "443bd68f85c9973607841c2c": "2026-12-01T16:30:35.201975+00:00",
@@ -2841,6 +2856,7 @@
     "c8615f5d23a020bcf08bdd55": "2026-12-01T18:00:42.134692+00:00",
     "c9862f7d11f73807af4b2b4e": "2026-12-01T16:00:43.769612+00:00",
     "c9bc4ad436225b0ce4cb9c6d": "2026-11-30T10:30:38.109947+00:00",
+    "c9ff71f5d2fc4e45948becd1": "2026-12-02T13:00:50.209323+00:00",
     "ca020ae838c59f1f39a06cc5": "2026-12-01T14:30:36.086842+00:00",
     "ca43f527b6d28f22bdf9fdeb": "2026-11-27T17:04:10.924535+00:00",
     "cad3031cbf19e44e7397943f": "2026-12-01T10:00:41.192693+00:00",
@@ -2989,6 +3005,7 @@
     "16487608787d7128": "2026-11-27T17:04:10.924535+00:00",
     "1652a553c1e8af41": "2026-12-01T22:00:39.233195+00:00",
     "1730225d0a54681e": "2026-11-27T17:04:10.924535+00:00",
+    "1761eb16041a42b7": "2026-12-02T13:00:50.209323+00:00",
     "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
     "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
     "17bb93fb58a466de": "2026-11-30T17:30:44.105213+00:00",
@@ -3155,6 +3172,7 @@
     "6e6132ddc2490684": "2026-12-02T06:30:40.426598+00:00",
     "6ed94bc2e9fae744": "2026-12-01T04:30:33.570066+00:00",
     "6f0cf1be96137daa": "2026-11-30T18:15:26.502579+00:00",
+    "6f3587f06ca1425d": "2026-12-02T13:00:50.209323+00:00",
     "6f8ddc01d6666418": "2026-12-01T14:15:27.517627+00:00",
     "6fe0438ca28b6421": "2026-12-01T16:00:43.769612+00:00",
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
@@ -3324,6 +3342,7 @@
     "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
     "cb64c447821e9bad": "2026-11-30T19:30:35.864299+00:00",
     "cb97040ba8008302": "2026-12-01T13:00:54.364528+00:00",
+    "cc03e19b7871c7b9": "2026-12-02T13:00:50.209323+00:00",
     "cc9a7e4467dd132b": "2026-11-30T13:45:27.161674+00:00",
     "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
     "ce2626058b3b86b7": "2026-11-30T13:45:27.161674+00:00",
