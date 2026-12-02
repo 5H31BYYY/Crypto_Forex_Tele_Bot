@@ -863,6 +863,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "bd03f703b33715e07eefe794",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTdhcjVwS2E2SVR4UEN5ckpjaWl2SnRjTU41MHZFMmo3bFQtNUFTVHJ1Qkhpd3RKVDJZRzg5cE0wbG80ZGJ2bFdHM01QUGJZc182akotLTQzQ0RJd1Z3WUhyRXY1SUtZU3pucjJrbk5PVXlyYVllYTltRGJkblpNWUF0QkpfMHUtUWpuby02SVc2Z0hMMF9XVXF2aFNxZFFtRDU5emhYbXdqZkZGd3pRLV93TTRzTTBSUkljdWFqQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-01T12:08:57+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "6a49b532ace88f2018bcc204",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWluUzU0TUlRcEtXNXZvNGFsbEw4MDhrNkk2QjQyUjR2UFgyTzU4aW0zZy1CM3kxSDdEaHJqZ3R3U3RXODdSdFU0NjBjblV4WE1tcmd4VDRUUm1hX3lsX2dmbU1iSS1XLWh2anFtQ2s0YjZxQUlLTVlUbnltczhGUURfX21lc0UtS0ZSWkhKUzl1NXk3S1lYdVBhYw?oc=5",
       "previous": "",
@@ -2144,32 +2157,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "EUR/USD Breakdown May Be a Trap for Bears"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2453b5ac6be7a753f0f0ad0e",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-      "previous": "",
-      "published_at": "2026-11-30T20:38:01+00:00",
-      "source": "CoinDesk",
-      "summary": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "47b2ec7ac54b5007a457a1ea",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3djd2x0ZlNlWng4c2xMSmFpaHplcEFBTWZtR0hwRHVLZmdaMDZzc2QxSndZcXF0Q0JIR3BPemlJbmdSa3lmcXo2QXUwSzZORVdRUFRiRkxrTWJubjR5eWkzaEFwQVpYR3dwWnljOVVzUDB0RTcxYVRfWnNoZlFHT2RSNU9qdGJTU2JuQmFTMUVVU250WTZoQWFnSdIBoAFBVV95cUxPUWg5MVhYZkN1UWlnMW94S2pQU1RZbW5NbEt4dE1Wc0Q5eUNtcm5wYlR2RlFJallscDAtd2VQNTZENW5GWTMzS1lvTkJyMWgyTmIzU0JHYjhFeU11NjJNOEpsSEpIdlV5Vk5fY3k5T3JGUnM5SnRzb0NsQW5wc1dSYkZqTGRKSl9aR2h2S3hyRDktTExEc1B4VUpvOVlQMzJQ?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T20:34:15+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Bessent: 3 million rials to the dollar. Congratulations to the IRGC and the politicians whose decisions pushed the rial to an all-time-low"
     }
   ],
   "ff_cache": {
@@ -2500,7 +2487,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T01:30:35.937608+00:00"
+    "fetched_at": "2026-12-02T02:45:29.535241+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2816,6 +2803,7 @@
     "bb024a7edbb73d68d05b0ec0": "2026-11-30T17:00:44.129248+00:00",
     "bbc234a1afc04d839371d82f": "2026-11-30T15:00:53.296621+00:00",
     "bbc8f18df219c695063c875f": "2026-11-30T22:30:38.227622+00:00",
+    "bd03f703b33715e07eefe794": "2026-12-02T02:45:29.535241+00:00",
     "bd4bc14da6a4711aa1ff689c": "2026-12-01T13:15:35.949234+00:00",
     "bd5262bda240336e755b3570": "2026-12-01T05:00:40.769622+00:00",
     "be5475258395fbc5c70a6bc3": "2026-12-01T03:45:26.840142+00:00",
@@ -3319,6 +3307,7 @@
     "ebac52b7a9e02a07": "2026-11-28T12:30:12.941285+00:00",
     "ec29c8eb39606afa": "2026-11-30T20:00:43.020795+00:00",
     "ecb23eb487937f95": "2026-11-30T10:00:41.644786+00:00",
+    "eda211e2ca8df827": "2026-12-02T02:45:29.535241+00:00",
     "edf244b56fffee26": "2026-11-27T17:04:10.924535+00:00",
     "ef03248add85687e": "2026-11-30T10:30:38.109947+00:00",
     "ef1ea69afd0c32a6": "2026-12-01T06:30:36.011740+00:00",
