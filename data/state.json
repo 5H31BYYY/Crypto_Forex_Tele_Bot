@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "3d96fba84bd0e1839719cb5e",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "previous": "",
+      "published_at": "2026-12-02T14:55:14+00:00",
+      "source": "The Block",
+      "summary": "The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals.",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "d9c49f0a8aef7f6c0993ef91",
       "link": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
       "previous": "",
@@ -285,6 +298,19 @@
       "source": "CoinDesk",
       "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
       "title": "Russia's top stock exchange logs only 50 crypto trades on day one"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d1b9c206a8b19c9184c6ac07",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T12:08:02+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Commodity stocks push FTSE 100 to two-week high, Berkeley slumps"
     },
     {
       "category": "crypto",
@@ -2183,58 +2209,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Austria’s inflation rate drops to 3.2% in November"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1c9448804415607bcc907729",
-      "link": "https://www.investing.com/news/economic-indicators/french-manufacturing-contracts-in-november-at-fastest-rate-since-february-2025--pmi-5057733",
-      "previous": "",
-      "published_at": "2026-12-01T09:00:44+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "French manufacturing contracts in November at fastest rate since February 2025 — PMI"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e29b4348e28d83a048ba0cd2",
-      "link": "https://www.investing.com/news/economic-indicators/german-manufacturing-steams-ahead-as-hiring-resumes-after-threeyear-slump--pmi-5057732",
-      "previous": "",
-      "published_at": "2026-12-01T09:00:26+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "German manufacturing steams ahead as hiring resumes after three-year slump - PMI"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c45714d62640b428c9407483",
-      "link": "https://www.investing.com/news/economic-indicators/italian-manufacturing-grows-in-november-but-cost-pressures-surge-pmi-shows-5057725",
-      "previous": "",
-      "published_at": "2026-12-01T08:54:48+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Italian manufacturing grows in November but cost pressures surge, PMI shows"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c054b4663bfb14e5f2259fb4",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T08:49:37+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Tesla registration data shows mixed November sales in some European markets"
     }
   ],
   "ff_cache": {
@@ -2565,7 +2539,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T13:45:29.108001+00:00"
+    "fetched_at": "2026-12-02T15:00:46.211113+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2702,6 +2676,7 @@
     "3d041b7d29b21d02ebf7b619": "2026-12-01T04:15:37.474934+00:00",
     "3d1a8d2d9968bce86992bd22": "2026-12-01T06:30:36.011740+00:00",
     "3d4512ca1de1047469016ed5": "2026-11-29T22:45:26.145544+00:00",
+    "3d96fba84bd0e1839719cb5e": "2026-12-02T15:00:46.211113+00:00",
     "3dc3bf816258d4e7114b5cee": "2026-12-01T17:30:35.485332+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
     "3e57dbb05a1824b483ebdb99": "2026-12-02T05:15:30.614372+00:00",
@@ -2978,6 +2953,7 @@
     "cf62f5b0e67f4bdec534b7ea": "2026-11-30T07:45:32.824522+00:00",
     "cf9abddf3221f8c27367ccd9": "2026-11-30T16:00:40.958022+00:00",
     "d1924729f2e27ffdc577d711": "2026-12-01T07:30:37.848845+00:00",
+    "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
     "d1bfbbe5bea8f0aadcd4060c": "2026-12-01T01:00:46.678306+00:00",
     "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
     "d21bd315d0b11286527320f2": "2026-12-02T12:45:26.246521+00:00",
@@ -3384,6 +3360,7 @@
     "a1f04fab67923daf": "2026-12-02T13:45:29.108001+00:00",
     "a20ea94d87a486eb": "2026-11-30T16:45:27.618600+00:00",
     "a3d1bf078b0214de": "2026-12-02T10:15:32.516292+00:00",
+    "a40f0e6f2c0d0a2f": "2026-12-02T15:00:46.211113+00:00",
     "a431ab89be3ed930": "2026-12-01T21:30:37.635129+00:00",
     "a469347ca82b2557": "2026-12-01T06:30:36.011740+00:00",
     "a487ccb06b9575cd": "2026-12-01T03:00:39.444614+00:00",
@@ -3569,6 +3546,7 @@
     "fda19b5f6d55bc13": "2026-11-30T09:30:39.824061+00:00",
     "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
     "ff08b667a4ff627a": "2026-11-28T22:15:29.414309+00:00",
+    "ff1ebb3db5fa6370": "2026-12-02T15:00:46.211113+00:00",
     "ff70c7a5e7188595": "2026-11-30T17:00:44.129248+00:00"
   }
 }
