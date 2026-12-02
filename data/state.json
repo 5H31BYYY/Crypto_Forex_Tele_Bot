@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "37ec1eca5018bd31885ff94f",
+      "link": "https://www.investing.com/news/economic-indicators/adp-nonfarm-employment-change-misses-forecast-exceeds-previous-figure-93CH-5061570",
+      "previous": "",
+      "published_at": "2026-12-02T13:16:10+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "ADP Nonfarm Employment Change Misses Forecast, Exceeds Previous Figure"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2118,19 +2131,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Nigeria's Dangote oil refinery to list shares after Africa's largest-ever IPO"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6737996f8c630658649d0e18",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T07:29:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market"
     }
   ],
   "ff_cache": {
@@ -2580,6 +2580,7 @@
     "36d23b4bebb94106c95d8be7": "2026-12-01T22:00:39.233195+00:00",
     "3753ab5b9890d9ce8eb0d5e3": "2026-11-29T17:30:35.416717+00:00",
     "377f82f018108966398c8c84": "2026-11-30T19:00:40.658710+00:00",
+    "37ec1eca5018bd31885ff94f": "2026-12-02T13:30:46.413441+00:00",
     "380c461bbb8185daedc1b14e": "2026-11-28T12:31:20.350160+00:00",
     "3890d4d9e5d46481fc248807": "2026-12-02T07:15:27.407760+00:00",
     "39178c6f1e05d6470e961220": "2026-12-01T20:45:28.027522+00:00",
@@ -3326,6 +3327,7 @@
     "c5fafc7eaeb192a0": "2026-12-02T05:30:38.627162+00:00",
     "c614a9b8a6de4cd1": "2026-11-30T11:30:38.118422+00:00",
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
+    "c822eebe3974bd29": "2026-12-02T13:30:46.413441+00:00",
     "c845fb8f16225b8e": "2026-12-02T10:45:28.956015+00:00",
     "c86d0502e5e551d8": "2026-12-01T06:00:52.666847+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
