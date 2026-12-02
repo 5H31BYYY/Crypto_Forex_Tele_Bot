@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a3e089db3feefbf951472b20",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "previous": "",
+      "published_at": "2026-12-02T10:37:26+00:00",
+      "source": "The Block",
+      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "2158ae946bc5dd754617b42f",
       "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
       "previous": "",
@@ -2157,19 +2170,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Gold steadies as markets await US jobs data"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "554e60e4f17a7f52d960ca6d",
-      "link": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432",
-      "previous": "",
-      "published_at": "2026-12-01T04:44:41+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Asia muted, dollar steady near 20-mth peak after strong Nov gains"
     }
   ],
   "ff_cache": {
@@ -2806,6 +2806,7 @@
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
     "a1f6ddf1871063992e69eda3": "2026-12-01T11:45:25.961786+00:00",
+    "a3e089db3feefbf951472b20": "2026-12-02T10:45:28.956015+00:00",
     "a4804ec4fda92de6734aafb3": "2026-12-01T14:00:41.815989+00:00",
     "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a67ff548ef28eb1148b93bf1": "2026-12-01T16:00:43.769612+00:00",
@@ -3334,6 +3335,7 @@
     "c5fafc7eaeb192a0": "2026-12-02T05:30:38.627162+00:00",
     "c614a9b8a6de4cd1": "2026-11-30T11:30:38.118422+00:00",
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
+    "c845fb8f16225b8e": "2026-12-02T10:45:28.956015+00:00",
     "c86d0502e5e551d8": "2026-12-01T06:00:52.666847+00:00",
     "c9003034589a347e": "2026-11-28T08:16:46.503039+00:00",
     "c909c26dcf7536aa": "2026-12-01T05:00:40.769622+00:00",
