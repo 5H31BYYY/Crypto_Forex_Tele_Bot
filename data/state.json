@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "c4b0b568556c9e1c81856a74",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+      "previous": "",
+      "published_at": "2026-12-02T18:00:00+00:00",
+      "source": "The Block",
+      "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "8faa4c3292bdbd3799ac851a",
       "link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
       "previous": "",
@@ -2209,19 +2222,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6a49b532ace88f2018bcc204",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWluUzU0TUlRcEtXNXZvNGFsbEw4MDhrNkk2QjQyUjR2UFgyTzU4aW0zZy1CM3kxSDdEaHJqZ3R3U3RXODdSdFU0NjBjblV4WE1tcmd4VDRUUm1hX3lsX2dmbU1iSS1XLWh2anFtQ2s0YjZxQUlLTVlUbnltczhGUURfX21lc0UtS0ZSWkhKUzl1NXk3S1lYdVBhYw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T11:46:35+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Sterling rises as dollar retreats from 20-month high"
     }
   ],
   "ff_cache": {
@@ -2960,6 +2960,7 @@
     "c2c2e4610bb146328beba56c": "2026-12-02T12:00:42.623863+00:00",
     "c45714d62640b428c9407483": "2026-12-01T09:00:39.509518+00:00",
     "c4722fbc797064430d1fc568": "2026-12-01T04:00:41.423309+00:00",
+    "c4b0b568556c9e1c81856a74": "2026-12-02T18:00:47.613716+00:00",
     "c4ee80fedd510a7e3fb6834e": "2026-11-30T19:30:35.864299+00:00",
     "c58cf485fd7f96ac49467001": "2026-11-30T10:30:38.109947+00:00",
     "c5d716b3fe5260c9917583b0": "2026-12-02T01:00:42.838560+00:00",
@@ -3479,6 +3480,7 @@
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
     "bd9ee4d563bc848f": "2026-12-01T12:00:41.389962+00:00",
     "bede98a0b9e25a68": "2026-12-02T16:45:29.769167+00:00",
+    "bff5de466b02dfe3": "2026-12-02T18:00:47.613716+00:00",
     "c00b73578c06bcbf": "2026-11-27T17:04:10.924535+00:00",
     "c0ce42048744dd84": "2026-11-28T12:31:20.350160+00:00",
     "c1002d14b0dfbf8e": "2026-12-01T20:45:28.027522+00:00",
