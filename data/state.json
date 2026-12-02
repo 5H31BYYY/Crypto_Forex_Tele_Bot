@@ -14,6 +14,19 @@
       "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4d8520cb3d9569f1ca8bd558",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JZNGo0VWUzYmV6U2laZEhUbFlIWXIzWnAyVDBiZXFXb1ZWaXktMjZzaEEtdEwzbGtIZzdleUF0eTkzVUFBWWhWVy1kYmo3QWJ3SGlBVzB0a01kQjdKaHE5cWpFUUhwTkk2anE2bW80VkkxdDZIS0JHeGREdVpEN1J3Qm90bmk0T25mejNqTS13T2xDa3RERGpzY1hjU2RXQXh2RnM5YVFoX0FGLTc5OTJ5eDZwQlBGeHE4OHlseWNKVE1LZXJvUw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T21:09:20+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -506,6 +519,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "US Trade Rep Greer: Right now, the average tariff on China is about 25%"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a76f4b42446428cb32e7e86a",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXM5SXA4WWZXOVpuajRENkVJVmhkNUhXV1VCdS1RUjlNNzczTXZ2Snp2TzNOVkFYR20tSjludGdPMXhYRXdGN1dSUzFFcWsyZXB4djd3WHRGNnJGN2ZUZjhTSXkyWXZUa2hjS3czWkNhQXBXWE95eFJXZDNJVDNDZnZqUmllX3U0bnh2YtIBkgFBVV95cUxObUVXTG9vODVER0FxVWpuSHhjQWpKeURoaE8zRnc0cktnbXQwZ1cwWHpzMHpDQkUtZ1BqZ1R4Rk00THc4bTd0dVIzM1V6YUx5eWNlTWJvR3BFV1lmTTVvS1BxZjYxdnlzWFQtcjNFQVp6bnZIZnNISnVUdk1Zc2hUeTl0Rmstd1VxRHlSVXRfMzdmQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T14:23:45+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's Lane: The euro yield curve: 2026 versus 2019"
     },
     {
       "category": "crypto",
@@ -1936,32 +1962,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "About 220 million shopped during Cyber Week this year, trade body NRF says"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2fe5eb47ffc5abeb9ceb4227",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-      "previous": "",
-      "published_at": "2026-12-01T16:29:19+00:00",
-      "source": "The Block",
-      "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
-      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fb6bf58fb4234ef6ff2b3891",
-      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "previous": "",
-      "published_at": "2026-12-01T16:17:59+00:00",
-      "source": "CoinDesk",
-      "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report"
     }
   ],
   "ff_cache": {
@@ -2473,6 +2473,7 @@
     "4b6d553e9bbb928a270b1ef3": "2026-12-02T21:30:35.646530+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
+    "4d8520cb3d9569f1ca8bd558": "2026-12-02T22:30:45.389787+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -2650,6 +2651,7 @@
     "a4804ec4fda92de6734aafb3": "2026-12-01T14:00:41.815989+00:00",
     "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a67ff548ef28eb1148b93bf1": "2026-12-01T16:00:43.769612+00:00",
+    "a76f4b42446428cb32e7e86a": "2026-12-02T22:30:45.389787+00:00",
     "a89d422917d2f42a25df2882": "2026-11-30T17:15:28.467497+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
     "a9b2b574e11ded8176b31145": "2026-11-29T09:45:26.189080+00:00",
@@ -3072,6 +3074,7 @@
     "67040cad0d25500c": "2026-12-01T12:15:29.540372+00:00",
     "6a3c1006747597e4": "2026-12-02T16:00:44.927743+00:00",
     "6a810128688ed4a0": "2026-11-30T10:00:41.644786+00:00",
+    "6afab707e8abed12": "2026-12-02T22:30:45.389787+00:00",
     "6b5f975a5ca445ab": "2026-12-01T05:45:29.896348+00:00",
     "6c51b187b8dc1586": "2026-12-01T13:30:37.168935+00:00",
     "6c8e6694cb046480": "2026-11-28T12:18:37.946202+00:00",
@@ -3211,6 +3214,7 @@
     "ab2c045c289d793e": "2026-12-01T15:45:28.388697+00:00",
     "ab82e97bfbdb4b23": "2026-11-30T10:45:37.352047+00:00",
     "abc2425081aef73e": "2026-12-02T08:00:40.752423+00:00",
+    "ac175a5f163c4a4b": "2026-12-02T22:30:45.389787+00:00",
     "ac38e456337692e7": "2026-11-30T23:15:26.487449+00:00",
     "accc9abd07195680": "2026-12-01T22:30:36.537856+00:00",
     "ad101f5d0ce53a6c": "2026-11-28T17:30:32.728752+00:00",
