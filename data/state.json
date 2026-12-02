@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "edc11e3ce3e0596054c5029f",
+      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "previous": "",
+      "published_at": "2026-12-02T08:14:35+00:00",
+      "source": "CoinDesk",
+      "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2144,45 +2157,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Australia Q3 current account deficit widens more than expected"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bd5262bda240336e755b3570",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T02:14:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Japan, Kuwait to expand joint crude oil stockpiling"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e91e2099aa4a57b1b596a573",
-      "link": "https://www.investing.com/news/economic-indicators/china-private-factory-growth-slows-to-3month-low-beats-forecasts-in-november-5057281",
-      "previous": "",
-      "published_at": "2026-12-01T02:09:24+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "China private factory growth slows to 3-month low, beats forecasts in November"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "be5475258395fbc5c70a6bc3",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T02:03:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus"
     }
   ],
   "ff_cache": {
@@ -2513,7 +2487,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T07:15:27.407760+00:00"
+    "fetched_at": "2026-12-02T08:15:29.351578+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2880,6 +2854,7 @@
     "cc0cebe4ad726caf33eb16d4": "2026-12-02T04:30:41.804387+00:00",
     "cc51083baf705a527d3e015d": "2026-12-01T15:15:30.274730+00:00",
     "cce87ee40b83e5f361391def": "2026-11-30T23:00:41.695459+00:00",
+    "cd406e0cbbdc3719e3fa8183": "2026-12-02T08:15:29.351578+00:00",
     "cd6c30c6801ac6118ae54c2b": "2026-12-01T08:45:29.862645+00:00",
     "cdb53a77db8aab7871ff3cb8": "2026-11-29T22:30:35.124693+00:00",
     "ce56642ba7e4247724a2360a": "2026-12-01T05:45:29.896348+00:00",
@@ -2942,6 +2917,7 @@
     "ecd9f346f8bc6e2434799ab2": "2026-11-27T17:04:10.924535+00:00",
     "ed4403ac6e0fd29bea861d98": "2026-12-01T00:00:49.323613+00:00",
     "ed7de8a929b92a34e8fe2373": "2026-11-27T17:04:10.924535+00:00",
+    "edc11e3ce3e0596054c5029f": "2026-12-02T08:15:29.351578+00:00",
     "edf36c9af3f037e8566362bd": "2026-11-27T17:04:10.924535+00:00",
     "ef406142412177b1fbf7871d": "2026-11-28T12:31:20.350160+00:00",
     "f005e75ab1bf979ab0cafb83": "2026-11-27T17:04:10.924535+00:00",
@@ -3270,6 +3246,7 @@
     "a626bebc945344c9": "2026-12-01T19:45:27.913256+00:00",
     "a6412706ded5477c": "2026-11-30T16:00:40.958022+00:00",
     "a6677d904761eec6": "2026-12-01T10:00:41.192693+00:00",
+    "a9039654043f14ce": "2026-12-02T08:15:29.351578+00:00",
     "a941e6bcaa7cdfb8": "2026-12-01T04:30:33.570066+00:00",
     "a9c80947c7d7c68a": "2026-12-02T00:30:37.781689+00:00",
     "aa46b1fb60b41da6": "2026-12-01T15:00:46.154528+00:00",
