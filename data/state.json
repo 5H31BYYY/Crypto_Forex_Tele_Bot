@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "cfbed7426510f438cc6f1048",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUdUTjBMVE5mTmcxTVh1UzM3bVdTSUFadWVmVGlJb19hUlBOVHNlUmctZ0xza1JINWRlTmJuS0EtakVSbG13MlNqZ3Y2NWRBU3IxX0V5dFVTaVRTM3BPVzJXbXI0TjlCWVE1LW9DN0t3Rk03NE5OamRxUFhfZWVKOUVIMUJJTHZUV3VRRE9nd3pZY3RHMkVNSEl2cVfSAaIBQVVfeXFMTjBwRHd1bk1TNk5RcVBuUVlTZmlxc1laSks5OEZHMjBGbW1CeVRkbDlOYVdMUk1uMWplV2dvMDFUemthZ2gzQWZNUTVaWUs2LUY1RWtfUTdPN0U1d2pXY1l0TkxNYjluN3RUM08ybkxQVUhMOWlTZmJxazdVLWYwX1AyU2g3NWxHOTU2YndfUHdpXy1xZ2F6VEFKcFhoN1lEbUtB?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T18:03:38+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's De Cos: Backs A Meeting-By-Meeting Approach, Citing A Broad And Effective Monetary Policy Toolkit"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -12,6 +25,19 @@
       "source": "The Block",
       "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions.",
       "title": "B2C2 wins BitLicense for New York OTC crypto trading"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4d7287fa784782eb3a5a5a3f",
+      "link": "https://www.investing.com/news/economic-indicators/ai-chatbots-bnpl-and-a-gadget-frenzy-inside-thanksgivings-2026-shopping-boom-5062221",
+      "previous": "",
+      "published_at": "2026-12-02T17:55:03+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving’s 2026 shopping boom"
     },
     {
       "category": "crypto",
@@ -2183,45 +2209,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "42a60df999cf88c52b9ac022",
-      "link": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "previous": "",
-      "published_at": "2026-12-01T12:11:49+00:00",
-      "source": "CoinDesk",
-      "summary": "The ChatGPT maker is seeking up to $20 billion at a $1.25 trillion valuation and has pushed its planned IPO to the first half of 2027.",
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4d8df4b2126583a954374a2c",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3EwcllLcVdmcG9lcVVkVXVHQ0ZaZm1KR1VoMERjV0FELW5IVW5EMUZvZGZ5ZTV5V2pyMmVhakJTRGlJVFUzeFZhTkRmZmZ5UEJYRHRsWVVUODNudEhNZ0dzZGduZUlxNzF3dXhTRUZHaVJSWXFRR01QLWFYTUN1bkl6bXJMcG93UXJhU3dJVUFZcXU5ZFhBNnFBVUtwSVJ2Rl9fSVpHY0dZMGZyVEh0Wmdud3lSdUdUcjNjag?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T12:10:03+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "EXCLUSIVE: EU proactively addressing UK Scotch tariff dispute in its India trade talks"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bd03f703b33715e07eefe794",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTdhcjVwS2E2SVR4UEN5ckpjaWl2SnRjTU41MHZFMmo3bFQtNUFTVHJ1Qkhpd3RKVDJZRzg5cE0wbG80ZGJ2bFdHM01QUGJZc182akotLTQzQ0RJd1Z3WUhyRXY1SUtZU3pucjJrbk5PVXlyYVllYTltRGJkblpNWUF0QkpfMHUtUWpuby02SVc2Z0hMMF9XVXF2aFNxZFFtRDU5emhYbXdqZkZGd3pRLV93TTRzTTBSUkljdWFqQQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T12:08:57+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says"
     }
   ],
   "ff_cache": {
@@ -2724,6 +2711,7 @@
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
+    "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -2989,6 +2977,7 @@
     "cf3415a7867efcd84acba2bb": "2026-12-01T12:15:29.540372+00:00",
     "cf62f5b0e67f4bdec534b7ea": "2026-11-30T07:45:32.824522+00:00",
     "cf9abddf3221f8c27367ccd9": "2026-11-30T16:00:40.958022+00:00",
+    "cfbed7426510f438cc6f1048": "2026-12-02T18:15:31.157289+00:00",
     "d143e2cd54a891ed165d7b7e": "2026-12-02T15:44:12.056719+00:00",
     "d1924729f2e27ffdc577d711": "2026-12-01T07:30:37.848845+00:00",
     "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
@@ -3278,6 +3267,7 @@
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
+    "5a974bffd0283e35": "2026-12-02T18:15:31.157289+00:00",
     "5b0d96663d342cb1": "2026-11-30T15:15:34.198580+00:00",
     "5b3df43743e7c137": "2026-12-01T08:30:48.036722+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
@@ -3605,6 +3595,7 @@
     "f94f326f2e6b1e6e": "2026-11-28T12:18:37.946202+00:00",
     "f9799566b43fb45b": "2026-11-30T15:00:53.296621+00:00",
     "f988d13fcfd46f13": "2026-11-29T15:15:27.456498+00:00",
+    "f9b7d48ab8279919": "2026-12-02T18:15:31.157289+00:00",
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
     "fbd82ce5a72eec4f": "2026-11-27T17:04:10.924535+00:00",
