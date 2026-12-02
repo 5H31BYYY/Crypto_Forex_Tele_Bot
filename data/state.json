@@ -53,6 +53,19 @@
       "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "0798a0b5718f21cc7d3c1ffa",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T05:45:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2157,32 +2170,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9208d6060bc3faf43b9a012d",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T01:45:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Oil edges higher as Mideast disruptions counter supply glut concern"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2729fae7cc06663cf883ade3",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T01:41:35+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight"
     }
   ],
   "ff_cache": {
@@ -2535,6 +2522,7 @@
     "06b3c27f62ee386e7889ca9e": "2026-12-01T06:30:36.011740+00:00",
     "06d3783eaa541c0b2de27f0c": "2026-11-30T13:15:25.771455+00:00",
     "076d1c629a87e19e00294d00": "2026-12-01T10:15:28.825794+00:00",
+    "0798a0b5718f21cc7d3c1ffa": "2026-12-02T07:45:31.429668+00:00",
     "09242485d7de4b6a0a0b7ffb": "2026-12-01T13:00:54.364528+00:00",
     "0972e0bc5f3aaaffddde1793": "2026-11-30T13:15:25.771455+00:00",
     "099555db6b6ebfc2e5fbb7d4": "2026-11-28T08:16:46.503039+00:00",
@@ -3073,6 +3061,7 @@
     "38a364a4d445319f": "2026-12-02T04:45:30.235124+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
     "3a5cb4f779c24401": "2026-12-01T04:00:41.423309+00:00",
+    "3ac3dc31763e85bd": "2026-12-02T07:45:31.429668+00:00",
     "3c21c055829e3f45": "2026-12-01T11:00:43.251119+00:00",
     "3c278cd1ccf1c0ee": "2026-12-01T18:00:42.134692+00:00",
     "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
