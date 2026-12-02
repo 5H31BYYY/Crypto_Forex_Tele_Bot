@@ -261,6 +261,19 @@
       "title": "Gold Analysis: Is XAU/USD Losing Direction Again?"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "87f2d8f5f9c392082baf6c54",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUMzYUs1SDEyZGZJam5lU2tOVVJNMnFpZ0IwUVkySmxKWWR1VHRJcWhlTjFtZzVQZ1lvTXNYSjk0VXNKb1pmTWpUMl9LSnVrYmNUR0dIcE5PZzdRcVBoWFNVdzBQWnRDbVpEZUFqMUpKZU5id0tDYl9OZVl5bGV5QmF5ZF9pVkhOTWNB0gGQAUFVX3lxTFAzNHNDbENQVkZOWGh1U2QwRS1vblZ1WVg5Q01DY3BWSDBmOUJkeEN1YUk4VjAtZVIyYlF0SEtyWXNtVlhxNnAyYnh2T1hMY2I5WUNWVzMyUEJ3Qk16UXJ2MWdIMThpX1RBRnVLMmdyanBRd1dEcWY2MjBVLXpaajdWT1hOYW1XaV84N1laRUNWYQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T16:06:34+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's Lane: Prudent To Hike At Next Meeting If No Surprising Change"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1962,32 +1975,6 @@
       "source": "The Block",
       "summary": "Democratic Reps. Steven Horsford and Josh Gottheimer voiced their optimism that lawmakers could revisit some version of the Clarity Act.",
       "title": "Democrats Horsford and Gottheimer see a path to reviving the Clarity Act in 2027"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3413c109d99668ecc41b94d5",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUhNb2RiTDFEMWxobnRYYzZSenc5azlBbGdGWnBqdFFOTG1tMFNmaDZMQjJqVzQ4MWt1bjV4ZDNkaUo5a1hPMEdmcUpjd2RRbElES29rTVVXZjJWMFpOWTVIbDNybzZuZ2gyaG43WVBHbGdhZ2FrcnJDMTl0ekhSRzU3Q1F2Sjh5QmUzbnNtWkZsVWRQRnJ6R1d3ci1rYmZ4MmVtMkltbGYtYVlBbk9HS3FQVklIakpFUkhDWHUtWnRFWjhzQ25lQQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T15:56:20+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "EXCLUSIVE: Brazil's next finance minister did not receive USP philosophy degree reported in bank filings"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "443bd68f85c9973607841c2c",
-      "link": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149",
-      "previous": "",
-      "published_at": "2026-12-01T15:52:44+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive"
     }
   ],
   "ff_cache": {
@@ -2618,6 +2605,7 @@
     "852a6144a3563fb7d1cd214f": "2026-12-02T12:45:26.246521+00:00",
     "85b8bbbb33bdbd4bbee0a45a": "2026-12-01T06:30:36.011740+00:00",
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
+    "87f2d8f5f9c392082baf6c54": "2026-12-02T22:00:39.119967+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
     "88abd221439f959089ac52f2": "2026-11-30T01:00:40.644486+00:00",
     "898abb97bb33612283f76cc0": "2026-12-02T05:00:39.271702+00:00",
@@ -3195,6 +3183,7 @@
     "9a55e09ad828ee2e": "2026-12-02T17:30:34.920830+00:00",
     "9ab93aa0387b6849": "2026-11-28T12:31:20.350160+00:00",
     "9ae11bd12a5bc618": "2026-12-02T13:15:33.651076+00:00",
+    "9bc2f546fa987fe0": "2026-12-02T22:00:39.119967+00:00",
     "9c13abc739ba9d00": "2026-11-30T08:00:41.126944+00:00",
     "9d11b6adba2f223e": "2026-11-29T17:30:35.416717+00:00",
     "9d2ee0348c61f6cc": "2026-12-01T22:15:29.665204+00:00",
