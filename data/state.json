@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "9a8df40838e7d4c80c303af5",
+      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "previous": "",
+      "published_at": "2026-12-02T11:22:38+00:00",
+      "source": "CoinDesk",
+      "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a3e089db3feefbf951472b20",
       "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
       "previous": "",
@@ -12,6 +25,19 @@
       "source": "The Block",
       "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
       "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "99c15bbb4f93abb3961b4803",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T10:24:56+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown"
     },
     {
       "category": "crypto",
@@ -2448,7 +2474,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-02T10:15:32.516292+00:00"
+    "fetched_at": "2026-12-02T11:30:36.222017+00:00"
   },
   "last_digest_date": "2026-12-01",
   "seen_ids": {
@@ -2741,6 +2767,8 @@
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
+    "99c15bbb4f93abb3961b4803": "2026-12-02T11:30:36.222017+00:00",
+    "9a8df40838e7d4c80c303af5": "2026-12-02T11:30:36.222017+00:00",
     "9a9de89bac6556a74179f885": "2026-12-01T15:45:28.388697+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
     "9bb8cd11c050bd8ea5cd0647": "2026-11-27T17:04:10.924535+00:00",
@@ -3013,6 +3041,7 @@
     "30d091bec61fd443": "2026-12-01T19:45:27.913256+00:00",
     "3133fd64273f0c64": "2026-12-01T15:15:30.274730+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
+    "316c33f7e09ee04c": "2026-12-02T11:30:36.222017+00:00",
     "31ede6e08f52be25": "2026-11-30T09:45:29.178714+00:00",
     "31f411639eeabb80": "2026-11-30T10:30:38.109947+00:00",
     "32537c4f22cf7ea2": "2026-11-30T17:00:44.129248+00:00",
@@ -3244,6 +3273,7 @@
     "ad7ddef6a1d5f9b1": "2026-11-28T00:22:43.217217+00:00",
     "ae450514bc5f5786": "2026-12-01T12:45:29.496293+00:00",
     "ae69bab88ce926f0": "2026-12-02T07:15:27.407760+00:00",
+    "ae6cdad3ceab9b19": "2026-12-02T11:30:36.222017+00:00",
     "af1e19ad42c01392": "2026-11-29T22:30:35.124693+00:00",
     "b00075e1bf4fc416": "2026-12-02T04:30:41.804387+00:00",
     "b0782e3b405b8b0d": "2026-11-30T12:45:31.672051+00:00",
