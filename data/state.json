@@ -92,6 +92,19 @@
       "title": "Kalshi to stop taking sports bets from New Yorkers under 21"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "cbf4005a7d2a0299bd742de3",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDVjcHBmTFRsUGNhSFMwX3pwWTNYckpLZFJTbXAyaHRleExYZmVrTjhBUjlrSmZjVUZ1M0l3VnJQSHlVZW5RNVpDLUdKa3dqSEV1T3hBV3VtaTlYZXZPaktiRTYtM21uMHExTkl5SGdmMUVIZnZFVE5BazJCTkppLTRnTWUzLWZ1TUZjSm9yRUFGNGJVbFZjZHYwOWFBUm9X0gGmAUFVX3lxTE1iTHl2SDlpNGRPMXNTU3NCM1hZbkk0SklOVFRMVDJscE5ud2VZTG5oUXZoRWdvY255Q2VSaVZjYzZkaG9iQ1ZPYXJqeWlpenRpU0N1X09Qb0hac0JKaHVybzVmS1FrM1l5dVZ4a2RyTmw0eUszRE9NUVlrTWh0bmR0Y1hDa3prN09rWDhscUFBX1I1S19PRXM5R3YxVFBfeEhRTzF3cWc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T07:12:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Yen Intervention Fears Intensify as USD/JPY Tests Critical Levels Near 161"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2144,19 +2157,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Tata Group stocks add $834 million as Tata Sons moves towards listing"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1cb5e6b40c4d164689a236ea",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T03:35:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Indian rupee climbs past 92/USD as tide turns across speculators to hedgers"
     }
   ],
   "ff_cache": {
@@ -2857,6 +2857,7 @@
     "ca020ae838c59f1f39a06cc5": "2026-12-01T14:30:36.086842+00:00",
     "ca43f527b6d28f22bdf9fdeb": "2026-11-27T17:04:10.924535+00:00",
     "cad3031cbf19e44e7397943f": "2026-12-01T10:00:41.192693+00:00",
+    "cbf4005a7d2a0299bd742de3": "2026-12-02T09:45:26.956404+00:00",
     "cc0cebe4ad726caf33eb16d4": "2026-12-02T04:30:41.804387+00:00",
     "cc51083baf705a527d3e015d": "2026-12-01T15:15:30.274730+00:00",
     "cce87ee40b83e5f361391def": "2026-11-30T23:00:41.695459+00:00",
@@ -3026,6 +3027,7 @@
     "27ab4864d1bcfff9": "2026-11-27T17:04:10.924535+00:00",
     "27ebbec597afc59d": "2026-12-01T12:30:37.256135+00:00",
     "286d674add867991": "2026-12-01T09:15:27.649441+00:00",
+    "28e822394f0a1b29": "2026-12-02T09:45:26.956404+00:00",
     "29b78ad7d66f285c": "2026-11-28T12:18:37.946202+00:00",
     "29d36c4ee12c96fe": "2026-11-30T06:00:39.322489+00:00",
     "29e64d288f9a2c9d": "2026-11-30T20:45:25.265225+00:00",
