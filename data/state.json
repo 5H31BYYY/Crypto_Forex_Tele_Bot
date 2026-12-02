@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2f97a3f234822f192ad6b9ef",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDFUU21aSTBpRC1fTVF2ZDA1S19GVDJCRllONzJ6MFNLd3BUOVVXcmI4VXhQZnphcVJtT01fV2hHd2JvN0VLUE9kT2kyQ3dISjF2aHZybGYyeHFMSTVQbl85NnNpajFza3JfUi00TnlRVURNUTBCenpjSUc1RjAyemloZ29tWW9JRGhuMXJuR0YxTjNMbVpOdFV0VXM4V3FvbXpJMTNn?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T02:27:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's Stournaras: December Rate Hike Highly Likely, Uncertainty About What Follows"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2196,19 +2209,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "cce87ee40b83e5f361391def",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYl9FaXdnelZ1cG5kOTZ0bDlBNUt6UlZOMlpFaHhIUXM3VkNkdzljaXEybVEyelZiYk5QX0dzcUl5NnBiWnp2alByMkU5LV9kamRUZHRFbWxYNW1sZGcyY2V1WFkyMTZkSW9MdzRlWE1jZ2VXc3JUel9lM3FPOWRtcmZOZXBqdXhnVkHSAY8BQVVfeXFMTjVyamkyb3kwTXk5TmQwWWkzN0V4UFpVTHQtMHd1aXVPeWdoSDYxeDd4dTZGMmJUX0VUQ0VYOEVCeV9zX0NnZXhfRUZaVWxiZnpGVmlsLUd0dzg1TkU2eWZNMjZPZ2wwREx1WV9RQ0puWW9OZ0UydDllUjdGLTBycWU4UExWeHA2V0J5bXkxNjQ?oc=5",
-      "previous": "",
-      "published_at": "2026-11-30T21:45:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "EUR/USD Breakdown May Be a Trap for Bears"
     }
   ],
   "ff_cache": {
@@ -2622,6 +2622,7 @@
     "2abf0cd818bfda83a921cc58": "2026-11-30T07:00:41.994938+00:00",
     "2d59c6ed4e155e8c43deee35": "2026-11-30T22:15:26.615699+00:00",
     "2eb0afbaec9181e88f33a775": "2026-12-01T12:30:37.256135+00:00",
+    "2f97a3f234822f192ad6b9ef": "2026-12-02T03:45:27.415472+00:00",
     "2fde025d31fcc5803e963389": "2026-11-29T09:45:26.189080+00:00",
     "2fe5eb47ffc5abeb9ceb4227": "2026-12-01T16:30:35.201975+00:00",
     "30360f99b7d013e44875374c": "2026-11-30T11:15:33.214918+00:00",
@@ -3121,6 +3122,7 @@
     "525770fde0e1f3fa": "2026-11-27T17:04:10.924535+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
     "53989daabee20944": "2026-12-01T09:45:30.656364+00:00",
+    "53ceff3415863cc9": "2026-12-02T03:45:27.415472+00:00",
     "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "54ef7abd902941cf": "2026-12-01T09:15:27.649441+00:00",
     "56b9f27354af5bc3": "2026-12-01T10:15:28.825794+00:00",
