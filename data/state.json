@@ -2118,45 +2118,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "54d1afd9daca48d798822dad",
-      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "previous": "",
-      "published_at": "2026-12-01T13:00:00+00:00",
-      "source": "CoinDesk",
-      "summary": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "09242485d7de4b6a0a0b7ffb",
-      "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "previous": "",
-      "published_at": "2026-12-01T12:55:42+00:00",
-      "source": "CoinDesk",
-      "summary": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the tools crypto uses to keep data private are...",
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6e183cc66b5852446cf2694b",
-      "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "previous": "",
-      "published_at": "2026-12-01T12:51:11+00:00",
-      "source": "CoinDesk",
-      "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
-      "title": "Live updates: Bitcoin bounces after disastrous November"
     }
   ],
   "ff_cache": {
