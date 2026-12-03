@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c309071bf2d3b9fab07d8744",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T17:16:37+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -454,6 +467,19 @@
       "source": "CoinDesk",
       "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
       "title": "Polygon brings payments to rival Base, even though its POL token gets no fees"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2339de4054ac71cb8b551b4b",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFJTZjZ6SEREajFocGFucmxWYjJxMXZKNUlmTlIzb1JnUkhIVkNPTG1LWHQ2WnFOZFR0OTl1YU8wRGhSNExjS21pVVMtaWt2RWpfd0JiWWVhQ2IyV1p0Q3lNY3hZV0lEdzBLbjd3clgwZDJwZHVtZVZZNGdkQkR4U3VDVU9NMjFrTGxpN3pfc2RTb1Fib0VVMEZR?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T13:39:20+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Sterling trades around 20-month low versus dollar"
     },
     {
       "category": "forex",
@@ -2573,32 +2599,6 @@
       "source": "CoinDesk",
       "summary": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
       "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9f5b3b754d68395b34049d01",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHlUTjducHJmRDJ1WGdFQ0kwYWNvNTg4cmZlU3hFR1lYb2ZadXJYcW1XSGlSbW5uNFo4SVYzOHFWdmFwQWNEcGw1SnVxM24zVU5GZ25PeWladkszT2xUd19OYThBb0k5MjlacTZnMkUxeDdsMVFUUE9BNFFxN2RBSHZHNDFUQXloMzlvSjF4a0tfNGZpZWQweXNidTNCSGw4WnNIWWU1Qk5hUnVyUlE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T11:35:29+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "China confident in achieving 2026 economic targets, premier says"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9a8df40838e7d4c80c303af5",
-      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-      "previous": "",
-      "published_at": "2026-12-02T11:22:38+00:00",
-      "source": "CoinDesk",
-      "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
-      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs"
     }
   ],
   "ff_cache": {
@@ -3036,6 +3036,7 @@
     "21fc7359553161c8d54d4b9a": "2026-12-01T15:15:30.274730+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
     "22aad543bbc71889886cc3d0": "2026-12-03T05:15:26.564685+00:00",
+    "2339de4054ac71cb8b551b4b": "2026-12-03T17:30:38.104124+00:00",
     "2375ab11677ba5a109117f4b": "2026-12-02T16:00:44.927743+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
     "2453b5ac6be7a753f0f0ad0e": "2026-11-30T20:45:25.265225+00:00",
@@ -3464,6 +3465,7 @@
     "c29dad66c64c7543b8a43e76": "2026-12-03T09:15:28.449822+00:00",
     "c2c2e4610bb146328beba56c": "2026-12-02T12:00:42.623863+00:00",
     "c2cb486bbaa1afba3fde703f": "2026-12-03T13:00:44.276744+00:00",
+    "c309071bf2d3b9fab07d8744": "2026-12-03T17:30:38.104124+00:00",
     "c45714d62640b428c9407483": "2026-12-01T09:00:39.509518+00:00",
     "c4722fbc797064430d1fc568": "2026-12-01T04:00:41.423309+00:00",
     "c4b0b568556c9e1c81856a74": "2026-12-02T18:00:47.613716+00:00",
@@ -3911,6 +3913,7 @@
     "6f8ddc01d6666418": "2026-12-01T14:15:27.517627+00:00",
     "6fe0438ca28b6421": "2026-12-01T16:00:43.769612+00:00",
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
+    "7158c82edecba0cd": "2026-12-03T17:30:38.104124+00:00",
     "717bbbaaaa4aede0": "2026-11-30T08:00:41.126944+00:00",
     "724937233e3cf899": "2026-11-30T11:30:38.118422+00:00",
     "7266505e2c685390": "2026-12-01T08:45:29.862645+00:00",
@@ -4120,6 +4123,7 @@
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
     "bb6a7b57a0238754": "2026-12-03T10:00:40.124399+00:00",
     "bccdc671ac6f8a8b": "2026-12-01T08:30:48.036722+00:00",
+    "bcf99fc06ca4d9dc": "2026-12-03T17:30:38.104124+00:00",
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
     "bd9ee4d563bc848f": "2026-12-01T12:00:41.389962+00:00",
     "be58ed5da2d95c8a": "2026-12-03T08:00:41.556592+00:00",
