@@ -1,6 +1,58 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3debe0684855e7454be495b4",
+      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "previous": "",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source": "CoinDesk",
+      "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
+      "title": "Sequoia backs new crypto trading platform Twilight"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "bee8f5f4e12e0b60c2a3913a",
+      "link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+      "previous": "",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "source": "The Block",
+      "summary": "Lido has launched a lending platform that aims to stop users from borrowing against stolen crypto and address liquidity risks.",
+      "title": "Lido expands into lending with checks for stolen crypto collateral"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1d9ecd8f60623edab67d3ac6",
+      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+      "previous": "",
+      "published_at": "2026-12-03T13:48:25+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "US weekly jobless claims decline further"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "160fa2a70f72f2ed987975c3",
+      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "previous": "",
+      "published_at": "2026-12-03T13:45:02+00:00",
+      "source": "CoinDesk",
+      "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -584,6 +636,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Spanish services growth slowed sharply ahead of election, PMI shows"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4d963e2c63524b247ec4dc17",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY2VrZ3p5SnFyRDVtQzNZclpTWlFuYVZ3cUlRdWlqdzVZWHVKY3AxSTM1bGZIY2dmYWE5NE4xaDZ0TGdEbmJjdnU4V0tOVWV4SW5XMTBEYVczT1NocjRndTY1NEQ0S2ZHTlYxYy1Ic2N5N3NVUGJraTRWdXR5ajVQVm9jRW1lYm1PWU5NaTZMVk5tcWR0ci1lMzloV0dBWW1qXzdBNEIxYm5FdFk3LWFBSjJFYnp3UUpfakE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T07:39:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Indian lenders raise reserve buffers on rising bets of upsized RBI rate hike"
     },
     {
       "category": "crypto",
@@ -2669,7 +2734,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T13:00:44.276744+00:00"
+    "fetched_at": "2026-12-03T14:00:45.988658+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2734,6 +2799,7 @@
     "158c08415e283e42d6883588": "2026-12-01T15:00:46.154528+00:00",
     "15b0f456310ecbd0264a9a4c": "2026-12-03T12:45:28.774603+00:00",
     "15be83113e8d2c3c068717ad": "2026-12-01T11:00:43.251119+00:00",
+    "160fa2a70f72f2ed987975c3": "2026-12-03T14:00:45.988658+00:00",
     "167604810c01bd5275b112f2": "2026-12-01T22:15:29.665204+00:00",
     "16b7027feac30b5f313eed23": "2026-11-30T11:30:38.118422+00:00",
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
@@ -2757,6 +2823,7 @@
     "1d56e6932a87501e27458715": "2026-11-30T16:30:36.798167+00:00",
     "1d627ff6e8d83918efafb2a1": "2026-12-03T06:00:40.393872+00:00",
     "1d7e7ac60a6defe465a5cbd9": "2026-12-01T06:30:36.011740+00:00",
+    "1d9ecd8f60623edab67d3ac6": "2026-12-03T14:00:45.988658+00:00",
     "1deaf1cb039d14c8ac6dac44": "2026-12-01T14:30:36.086842+00:00",
     "1e2e3192f5b2bd5b7f3b003a": "2026-12-01T09:45:30.656364+00:00",
     "1e3ac7180d119a71fcae245e": "2026-12-02T05:15:30.614372+00:00",
@@ -2849,6 +2916,7 @@
     "3d7d4445658e14f010240a82": "2026-12-03T09:15:28.449822+00:00",
     "3d96fba84bd0e1839719cb5e": "2026-12-02T15:00:46.211113+00:00",
     "3dc3bf816258d4e7114b5cee": "2026-12-01T17:30:35.485332+00:00",
+    "3debe0684855e7454be495b4": "2026-12-03T14:00:45.988658+00:00",
     "3e41b68538f05481de653ad7": "2026-11-30T12:30:39.209505+00:00",
     "3e57dbb05a1824b483ebdb99": "2026-12-02T05:15:30.614372+00:00",
     "3ee46e623f923eae7322b8ca": "2026-12-02T13:15:33.651076+00:00",
@@ -2884,6 +2952,7 @@
     "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
     "4d8520cb3d9569f1ca8bd558": "2026-12-02T22:30:45.389787+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
+    "4d963e2c63524b247ec4dc17": "2026-12-03T14:00:45.988658+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
     "50060c9ddb55130747ccf5b6": "2026-12-02T17:30:34.920830+00:00",
@@ -3156,6 +3225,7 @@
     "bd5262bda240336e755b3570": "2026-12-01T05:00:40.769622+00:00",
     "bd775815c868afdc59b38c50": "2026-12-02T15:30:37.208207+00:00",
     "be5475258395fbc5c70a6bc3": "2026-12-01T03:45:26.840142+00:00",
+    "bee8f5f4e12e0b60c2a3913a": "2026-12-03T14:00:45.988658+00:00",
     "bf084bc8573e635b7ee9f857": "2026-11-30T14:45:28.048939+00:00",
     "bf3b7e452ca38785bcb4dab9": "2026-12-02T16:00:44.927743+00:00",
     "bf4ee59480b482cc6f07ab6e": "2026-12-02T12:45:26.246521+00:00",
@@ -3383,6 +3453,7 @@
     "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
     "17bb93fb58a466de": "2026-11-30T17:30:44.105213+00:00",
     "17c7dbcb3829da8c": "2026-12-02T14:00:42.152662+00:00",
+    "18325a48e81403d2": "2026-12-03T14:00:45.988658+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
     "1aaa96cd3c129791": "2026-12-01T06:30:36.011740+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
@@ -3468,6 +3539,7 @@
     "3c21c055829e3f45": "2026-12-01T11:00:43.251119+00:00",
     "3c278cd1ccf1c0ee": "2026-12-01T18:00:42.134692+00:00",
     "3c3bb6bd06e914e7": "2026-11-30T11:15:33.214918+00:00",
+    "3c5ce1efaefd9b02": "2026-12-03T14:00:45.988658+00:00",
     "3c5d176666f1625a": "2026-12-01T16:00:43.769612+00:00",
     "3c5e893b9a690f17": "2026-11-30T13:30:35.232568+00:00",
     "3d200744123d1bd4": "2026-12-01T22:15:29.665204+00:00",
@@ -3654,6 +3726,7 @@
     "89df8abc6e1fc831": "2026-12-03T00:15:26.279555+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
     "8a1bc6fdb9fc4f6f": "2026-12-02T10:15:32.516292+00:00",
+    "8ae9acfb449a0945": "2026-12-03T14:00:45.988658+00:00",
     "8b4d9cfd38080f04": "2026-12-02T19:45:26.643883+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "8b868b4127593535": "2026-12-01T16:15:28.777623+00:00",
@@ -3733,6 +3806,7 @@
     "a626bebc945344c9": "2026-12-01T19:45:27.913256+00:00",
     "a6412706ded5477c": "2026-11-30T16:00:40.958022+00:00",
     "a6677d904761eec6": "2026-12-01T10:00:41.192693+00:00",
+    "a6d75e3e60c22260": "2026-12-03T14:00:45.988658+00:00",
     "a7c4cfe060664e2a": "2026-12-03T10:15:30.239394+00:00",
     "a8bbd3e2bff1c967": "2026-12-03T12:30:37.317521+00:00",
     "a9039654043f14ce": "2026-12-02T08:15:29.351578+00:00",
@@ -3875,6 +3949,7 @@
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
     "dce4a8ff40d93329": "2026-12-02T12:15:31.200876+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
+    "dd4bec67f3726e78": "2026-12-03T14:00:45.988658+00:00",
     "dd5c62062da366a4": "2026-12-03T05:45:35.136748+00:00",
     "dd9d177edf730afd": "2026-12-03T13:00:44.276744+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
