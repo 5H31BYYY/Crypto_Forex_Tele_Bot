@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "eb009b9c30e17b26a27b43eb",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+      "previous": "",
+      "published_at": "2026-12-03T20:12:56+00:00",
+      "source": "The Block",
+      "summary": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
+      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2430,45 +2443,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitrue Outlook: Bitcoin Low Matches Timing of Last Three Cycle Bottoms"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "24f1888d94f71a4bcc15ab41",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmJoZlFmOC1nNmI2NTJJSFQ1S1JQcFZHS0hMRWpmbWJWdXJSQVVHLWxCX0hmRzZQZ3NFaXRBMjdoSEExSUl0VDRnbW1VQWlDWWhOU0VRSWRpVUhPX0NjNUJ6WThMNkloblAyUlpwMmZZNWFycGFRcXRJMUJlYVRJX0VxZEROZDUwaXhkMDZhdzJQUV9NNHNnVnMwNTE4S0k1aXRmN00yRDY2SHdZQjA2alR5eGs?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T14:09:06+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Canadian dollar seen rebounding as fiscal spending boosts growth outlook"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9be385885a237aff3f702dfc",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T14:08:37+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: As Fed tightens, \"real\" rates are still zero"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "dc82c768d6d29cf8c65b74f6",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T14:02:38+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Wall St set for mixed open as AI rebound fizzles, Fed in focus"
     }
   ],
   "ff_cache": {
@@ -3457,6 +3431,7 @@
     "ea40d0a1113977a5c8171c4e": "2026-12-01T20:15:39.186971+00:00",
     "ea861680380a111460f41a03": "2026-12-02T00:30:37.781689+00:00",
     "eaa05af9637fc5682e13dd23": "2026-12-03T13:00:44.276744+00:00",
+    "eb009b9c30e17b26a27b43eb": "2026-12-03T20:15:30.361353+00:00",
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
@@ -3725,6 +3700,7 @@
     "4f2c8b076cee3bd4": "2026-12-03T16:45:28.498089+00:00",
     "4f571164849b4ed8": "2026-12-02T09:30:35.327972+00:00",
     "4ffbcf9b8790f1f8": "2026-11-30T06:00:39.322489+00:00",
+    "501db6bdc08b7770": "2026-12-03T20:15:30.361353+00:00",
     "5038014a27806206": "2026-12-03T18:30:39.513086+00:00",
     "5084c98d92d546a6": "2026-11-30T20:45:25.265225+00:00",
     "50c7318fb579745b": "2026-12-02T17:30:34.920830+00:00",
