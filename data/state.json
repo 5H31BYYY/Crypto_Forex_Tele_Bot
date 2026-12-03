@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "570527f2f6a67cc3bb8654f9",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVA1VUstUG1yNlVPM3JQMkh6ZEJmNXFINXVvSjA1aHZvUGlRanN2SlBSMVFGR0c0SzZzcFVETlZwSGRCYXk4NWI1c1ExS3dtSld5c3g4bEVwdWEzZXAyV0toNEhkQWc4V21BUmg1WFZTNWhaZWRZZXpuc0FnLUVIUFhkcWppVk9KemtRatIBkgFBVV95cUxQQUtMM1ZmcXVmMXZlMVpSNm5TZmhpcC1TVU1ZTUZmS3ltWXFvMFVzNEh4WG5MbnpXVUZ3VUtEaHhSRXY5SmVWQkpwQmFEQ2xrdVNzOHpISnduanFVLXROSFZjenZyd3duODlSZmlWZjdxYWEtdWtuRFdMNWxBMFpmQlZqRnN4VkJlMkh4R195Q2J4UQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T22:31:42+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Dollar Rally Faces NFP Reality Check as USD/JPY Eyes 162"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -25,6 +38,19 @@
       "source": "CoinDesk",
       "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
       "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ae3b7632d5dbf57d3f518074",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T21:23:24+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Trump says he spoke with Fed Chair Warsh about strong US economy"
     },
     {
       "category": "crypto",
@@ -1903,6 +1929,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "4b6d553e9bbb928a270b1ef3",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPalQxMktvYnRJdU4wME5hT0tKU1dyajU2MnFOdWZqTTdMblBYODV5dUtSamRleG9lclFtdG5xLUVfQ0h4MEdXZXZCTU5mYllZelVYb1NaYW1HSFl1WTFYM0pTU0IwMTRWTUJKR2lWc1FpOVlsV0V3UUhfeVlFWnZPemIwRGRSVmZSa0HSAY8BQVVfeXFMTm1ORWNEcEZxc1JVSE5SR3JucWtBcElJYjhidUZYdkliWU5ZWVVqVFZNZ05mU21VZHptUUoySEprUU1lUGd0YWkxaFhOZ1pDMTROYzEtVVM2UFBrbmh2RDBtQ1hjU0JlQ2JjVUppOVpZenRZLTRGODVYYVZoeGs3emxGMXZHbEpkYUR2M1F6SVk?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T23:54:57+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Trade Rep Greer: Right now, the average tariff on China is about 25%"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9be385885a237aff3f702dfc",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T23:30:29+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "'Real' rates at zero show Fed has room to hike"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "5c84f38649099158f3cf6fbd",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUd3b0dlR2pKQVA5WEFnRHlHNFA0UXp4cF9BS3Rxc0RRM2Nub283bHdNRTUzWHJMeEVFRkhPblJJSnlpWlhkTFFfMnlldWZMRDNETkhhMHVycGlRZ08teVhxeWR2WWFsQ21lSkVVeU8teEUtelc5ZWZzdHlUT3RqSGJYZXY2M2VWTnYtZjlhaEVxdVhCYkFRN2Y1WWF1SnVXdnA5VFlFS1BIc3RnbHBv?oc=5",
       "previous": "",
@@ -2248,19 +2300,6 @@
       "source": "The Block",
       "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
       "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d77840f831f7850cf2592d7a",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzFSaVRUWVFsTUlhX3pqV0JwTVV0S2k4WjdMSWQ4Tk1EcVIyY1JweWIxd3d2dkZqd1o1OFN6VDBZVjNGbG9KS20yeThOdUhUUkQ5ZVZnX2NrcnhUODhYYWdGbGtSQ0xmYk9zd09yVFVSU2M4ZjBrVFE5blRvcWJ5NV8yaDQ1c1pkaTg2eFY0XzFZZ9IBlwFBVV95cUxPQ3c5RnlwejJtVF9iUFdqU2g4UC1jeENybWE1YVd4dm1tSEhQSUh0anNUQTNjd081a08xV0MxQnNtTmxDNEFGRFZRMjBteVYxOGRIMzJ1NVNVRjRVZzB5a0xYQUEzeExNaWR6STRTVllON1AzODladldqRWJKbllxNzV4MHZ6RXRyQVE2SFJRMW5oR3d5UE1V?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T16:35:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Gold Analysis: Is XAU/USD Losing Direction Again?"
     }
   ],
   "ff_cache": {
@@ -2593,7 +2632,7 @@
     ],
     "fetched_at": "2026-12-03T22:00:43.361577+00:00"
   },
-  "last_digest_date": "2026-12-03",
+  "last_digest_date": "2026-12-04",
   "seen_ids": {
     "005e153cd17b194f56f88f7f": "2026-12-02T07:15:27.407760+00:00",
     "00a6a4812c9a0a0e44ee66ae": "2026-12-02T10:15:32.516292+00:00",
