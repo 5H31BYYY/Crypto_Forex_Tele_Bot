@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ad3734a6e213939c4f03abc4",
+      "link": "https://www.investing.com/news/economic-indicators/japan-services-pmi-slips-to-sixmonth-low-in-november-93CH-5063321",
+      "previous": "",
+      "published_at": "2026-12-03T05:47:46+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Japan services PMI slips to six-month low in November"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -12,6 +25,45 @@
       "source": "CoinDesk",
       "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month.",
       "title": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "98bee0d2f10967c1cc27164b",
+      "link": "https://www.investing.com/news/economic-indicators/irish-services-pmi-rises-to-3month-high-of-545-in-november-93CH-5063309",
+      "previous": "",
+      "published_at": "2026-12-03T05:42:08+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Irish services PMI rises to 3-month high of 54.5 in November"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1d627ff6e8d83918efafb2a1",
+      "link": "https://www.investing.com/news/economic-indicators/singapore-pmi-rises-to-570-in-november-on-stronger-demand-93CH-5063308",
+      "previous": "",
+      "published_at": "2026-12-03T05:41:49+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Singapore PMI rises to 57.0 in November on stronger demand"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3b37982298dfc18a2b1f664f",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+      "previous": "",
+      "published_at": "2026-12-03T05:40:00+00:00",
+      "source": "The Block",
+      "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
+      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more"
     },
     {
       "category": "forex",
@@ -2305,7 +2357,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T05:00:39.193478+00:00"
+    "fetched_at": "2026-12-03T06:00:40.393872+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2384,6 +2436,7 @@
     "1ce956c2cd2020460d1cd042": "2026-12-02T16:30:48.009893+00:00",
     "1d2a7e6be73674864dd9c6fb": "2026-11-30T10:00:41.644786+00:00",
     "1d56e6932a87501e27458715": "2026-11-30T16:30:36.798167+00:00",
+    "1d627ff6e8d83918efafb2a1": "2026-12-03T06:00:40.393872+00:00",
     "1d7e7ac60a6defe465a5cbd9": "2026-12-01T06:30:36.011740+00:00",
     "1deaf1cb039d14c8ac6dac44": "2026-12-01T14:30:36.086842+00:00",
     "1e2e3192f5b2bd5b7f3b003a": "2026-12-01T09:45:30.656364+00:00",
@@ -2454,6 +2507,7 @@
     "3a679e4b219ded690ceb709f": "2026-12-01T06:00:52.666847+00:00",
     "3afffb76ca21f43391c89802": "2026-12-01T09:15:27.649441+00:00",
     "3b1c98f857a5bb0d91fbd68a": "2026-11-28T08:16:46.503039+00:00",
+    "3b37982298dfc18a2b1f664f": "2026-12-03T06:00:40.393872+00:00",
     "3b42aa7c5330480c29281ff7": "2026-12-02T15:15:29.592688+00:00",
     "3b67f463288d21fb03b876fb": "2026-11-29T21:30:38.384514+00:00",
     "3c02c6a07b2a0e73e80c00bf": "2026-12-03T03:15:24.598196+00:00",
@@ -2663,6 +2717,7 @@
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9832a5689a56094bdd0577cd": "2026-12-03T04:45:26.794124+00:00",
+    "98bee0d2f10967c1cc27164b": "2026-12-03T06:00:40.393872+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
     "99c15bbb4f93abb3961b4803": "2026-12-02T11:30:36.222017+00:00",
     "9a8df40838e7d4c80c303af5": "2026-12-02T11:30:36.222017+00:00",
@@ -2703,6 +2758,7 @@
     "ac17db66c5bdfcb1fa209d8c": "2026-12-02T16:30:48.009893+00:00",
     "acbfecc726fcf085cd25d09e": "2026-11-30T17:00:44.129248+00:00",
     "ad0c8c2340bae226f8b85fed": "2026-12-02T12:00:42.623863+00:00",
+    "ad3734a6e213939c4f03abc4": "2026-12-03T06:00:40.393872+00:00",
     "ad63a23260b3e98b2551e76d": "2026-11-30T04:00:46.015903+00:00",
     "ae0aafef75510ff69bef00f6": "2026-12-02T20:15:28.597304+00:00",
     "ae142b91d196cf95760c7d42": "2026-11-30T07:15:28.850851+00:00",
@@ -2953,6 +3009,7 @@
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
     "1b69724f334ef03c": "2026-12-01T18:00:42.134692+00:00",
     "1bcf8f5aae78748f": "2026-12-02T20:00:41.243772+00:00",
+    "1bfb31c01c5b8906": "2026-12-03T06:00:40.393872+00:00",
     "1c2709e0f31a7722": "2026-12-02T12:45:26.246521+00:00",
     "1c31aae830d33a26": "2026-11-30T15:30:37.673964+00:00",
     "1c42fb6ef3f8b3f0": "2026-12-02T22:45:39.865490+00:00",
@@ -3103,6 +3160,7 @@
     "5b0d96663d342cb1": "2026-11-30T15:15:34.198580+00:00",
     "5b3df43743e7c137": "2026-12-01T08:30:48.036722+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
+    "5b714de3f61d3f3d": "2026-12-03T06:00:40.393872+00:00",
     "5b81347d2dc39c57": "2026-12-02T14:00:42.152662+00:00",
     "5bb005d611894c20": "2026-12-01T19:15:30.871091+00:00",
     "5c032eb419479709": "2026-12-01T13:00:54.364528+00:00",
@@ -3243,6 +3301,7 @@
     "9e46395c5b909f4a": "2026-11-27T17:04:10.924535+00:00",
     "9e8d4f753102ef78": "2026-11-29T22:45:26.145544+00:00",
     "9eb7a53fc6b84071": "2026-12-02T14:00:42.152662+00:00",
+    "9ed2b1cd3b828858": "2026-12-03T06:00:40.393872+00:00",
     "9f4b977e9070a7bd": "2026-12-01T06:30:36.011740+00:00",
     "9fc86d067ac3ce3b": "2026-12-02T14:00:42.152662+00:00",
     "a0c66607f013b740": "2026-11-30T18:45:28.632432+00:00",
@@ -3466,6 +3525,7 @@
     "fce27f331ac60772": "2026-12-02T17:30:34.920830+00:00",
     "fd01638d40c79ab2": "2026-11-27T17:04:10.924535+00:00",
     "fda19b5f6d55bc13": "2026-11-30T09:30:39.824061+00:00",
+    "fdd36eebce31d7f6": "2026-12-03T06:00:40.393872+00:00",
     "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
     "ff08b667a4ff627a": "2026-11-28T22:15:29.414309+00:00",
     "ff1ebb3db5fa6370": "2026-12-02T15:00:46.211113+00:00",
