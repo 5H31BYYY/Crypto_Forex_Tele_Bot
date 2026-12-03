@@ -5,6 +5,45 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "8d0e550e7adf10542510befd",
+      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+      "previous": "",
+      "published_at": "2026-12-03T06:54:20+00:00",
+      "source": "The Block",
+      "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "96ee375f6a1e3222dc2cdbd2",
+      "link": "https://www.investing.com/news/economic-indicators/russia-services-sector-contracts-in-november-pmi-falls-to-492-93CH-5063414",
+      "previous": "",
+      "published_at": "2026-12-03T06:49:04+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Russia services sector contracts in November, PMI falls to 49.2"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "27a40558b3caa3bcfae25da3",
+      "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "previous": "",
+      "published_at": "2026-12-03T06:46:21+00:00",
+      "source": "CoinDesk",
+      "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "888e1fa8ad5af34fee750463",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
       "previous": "",
@@ -2344,7 +2383,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T06:00:40.393872+00:00"
+    "fetched_at": "2026-12-03T07:00:50.815883+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2450,6 +2489,7 @@
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
     "2729fae7cc06663cf883ade3": "2026-12-01T04:00:41.423309+00:00",
     "277f8585986e11ca3e1d408c": "2026-12-01T12:15:29.540372+00:00",
+    "27a40558b3caa3bcfae25da3": "2026-12-03T07:00:50.815883+00:00",
     "27c529c7b53e99ec379993b6": "2026-11-30T09:45:29.178714+00:00",
     "28766774cbdbfb1020124363": "2026-11-30T12:45:31.672051+00:00",
     "28774589fe898c0ae02580e4": "2026-12-02T12:45:26.246521+00:00",
@@ -2671,6 +2711,7 @@
     "8cc8c1df5247fa8ccdaab507": "2026-12-02T04:15:38.643201+00:00",
     "8cdb192c7acbe21898725f51": "2026-12-01T10:15:28.825794+00:00",
     "8d009843a0fe89d0b31201e9": "2026-12-01T08:00:41.803282+00:00",
+    "8d0e550e7adf10542510befd": "2026-12-03T07:00:50.815883+00:00",
     "8d5033afef552a1d5a01dc68": "2026-12-03T03:45:27.212955+00:00",
     "8db098cbb5d777c048da2d6d": "2026-12-02T14:00:42.152662+00:00",
     "8dc156cd6ce8d8fb212dbc28": "2026-12-01T07:45:32.594371+00:00",
@@ -2702,6 +2743,7 @@
     "95d610c561e2053981418fce": "2026-12-01T17:00:44.794733+00:00",
     "962457ceb26111c2666d09d1": "2026-12-01T05:45:29.896348+00:00",
     "96ecc9a63b029e204b9967b1": "2026-12-01T04:30:33.570066+00:00",
+    "96ee375f6a1e3222dc2cdbd2": "2026-12-03T07:00:50.815883+00:00",
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9832a5689a56094bdd0577cd": "2026-12-03T04:45:26.794124+00:00",
@@ -2956,6 +2998,7 @@
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "04c43cb0479b9fb7": "2026-12-01T22:45:29.664523+00:00",
+    "04d26907b5957d2e": "2026-12-03T07:00:50.815883+00:00",
     "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
     "0670e7c69d75d0ee": "2026-12-01T15:15:30.274730+00:00",
     "0717a8a49212eb22": "2026-12-01T04:30:33.570066+00:00",
@@ -3080,6 +3123,7 @@
     "3c5e893b9a690f17": "2026-11-30T13:30:35.232568+00:00",
     "3d200744123d1bd4": "2026-12-01T22:15:29.665204+00:00",
     "3d5ae8977f397bae": "2026-11-30T11:00:46.457257+00:00",
+    "3dd9db2e3e9dadcc": "2026-12-03T07:00:50.815883+00:00",
     "3e0dcb50abc48a8e": "2026-12-01T01:15:27.254641+00:00",
     "3e2e90656f7316d5": "2026-11-30T02:15:27.963483+00:00",
     "3f2be1c9265d152c": "2026-12-02T05:00:39.271702+00:00",
@@ -3522,6 +3566,7 @@
     "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
     "ff08b667a4ff627a": "2026-11-28T22:15:29.414309+00:00",
     "ff1ebb3db5fa6370": "2026-12-02T15:00:46.211113+00:00",
-    "ff70c7a5e7188595": "2026-11-30T17:00:44.129248+00:00"
+    "ff70c7a5e7188595": "2026-11-30T17:00:44.129248+00:00",
+    "fff29f3be22e6098": "2026-12-03T07:00:50.815883+00:00"
   }
 }
