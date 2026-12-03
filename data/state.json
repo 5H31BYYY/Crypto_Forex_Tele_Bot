@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "5c18130b7b5ed3dcd494b595",
+      "link": "https://www.investing.com/news/economic-indicators/spanish-services-growth-slowed-sharply-ahead-of-election-pmi-shows-5063580",
+      "previous": "",
+      "published_at": "2026-12-03T08:18:27+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Spanish services growth slowed sharply ahead of election, PMI shows"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2027,45 +2040,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Firmer dollar, RBI's partial easing of FX measures may temper rupee rally"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ac17db66c5bdfcb1fa209d8c",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMC1fRzgtX0Vyc2M4czI0OGJQNF9IZGUtRlY3REowQThoeHU2ZWZEOWR5TF9MX2dkUVFzbUs0c1M4QzhoSm85ai00MzJGb2xuY1R0alJwZWEwV0hUQ2tLRjQyd0FhWXRIaFhVZWo4VEU0WjMwYk5vWW16RDdlMXE1ZllVOHlnS1AtTVI4SHZHZ1RWc0U0RlBQMkRfcHdVLUJGUG9Jaw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T02:40:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Indonesia's rupiah hits a record low of 18,400 per US dollar"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "8cc8c1df5247fa8ccdaab507",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlBQVGdsandRazBIekVFM0c1Y3JCS1J5WGtXSVk2OW9zbW5XRUFpN1llcGFCUkVfZFV0YmtPWXZyeTF5LXBPeGlUeVE2WjF2d1h0TkxCeFZXRDE2VS1oOUpwZGFYTVgtTzFoTUwxQUdPaEZLOTVFaVVYLWk0MmUxMWdiNm1tMEp3clVLc1VOZGh0eHl4aDZtQ1lTT21LUzktbVpyWlFtMjRLZw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T02:36:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Indian shares set for a muted start as higher crude, US yields weigh"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9eb09662e92f623814007817",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLTYtTmwwRm14WmRmZkZWMTZUTjBrd084OW51RFpUSmw1TVloc2ZCXzJmc1cwdDFEQ1RWQ3NidHZwQ3pwTVF4RDFjYlZ3RGt2OWF4V0pnaGdSSmhSUW5ZSUZXR1daelFmUHlXYkp0eWFyakdNWlFEUFVvWlUwNlNwMFNwUDlpSW9yUXRsR3BrUTdGeThsdHVEdkx2a0tGQ2hPaWgxZVlIeko1clQ0T0xJSw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T02:34:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Dollar holds near 21-month high, yen faces rising intervention risk"
     }
   ],
   "ff_cache": {
@@ -2622,6 +2596,7 @@
     "5b344ddec33b1e8c8f73c414": "2026-11-27T17:04:10.924535+00:00",
     "5b622353e1ff2286c3ea3744": "2026-12-01T21:30:37.635129+00:00",
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
+    "5c18130b7b5ed3dcd494b595": "2026-12-03T08:45:29.127754+00:00",
     "5c41855982b58cf62008cd24": "2026-11-27T17:04:10.924535+00:00",
     "5c9e173bf93b301924e39112": "2026-11-27T17:04:10.924535+00:00",
     "5ce57f35d292a9fcc14a12a3": "2026-11-30T09:45:29.178714+00:00",
@@ -3561,6 +3536,7 @@
     "f16bb209c598bef5": "2026-11-30T05:15:26.262185+00:00",
     "f179c2309755d92a": "2026-12-02T21:30:35.646530+00:00",
     "f180330c74526cf6": "2026-12-01T19:00:40.130951+00:00",
+    "f1a7274147c2e8a4": "2026-12-03T08:45:29.127754+00:00",
     "f1c3f818fd5d16fe": "2026-12-01T07:00:40.305769+00:00",
     "f21575b8538a0350": "2026-12-01T12:30:37.256135+00:00",
     "f3f1e9dec35102b9": "2026-12-01T10:00:41.192693+00:00",
