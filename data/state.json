@@ -27,6 +27,19 @@
       "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "aa73a7fb235c39c396fe497b",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTBnNF9aeDlXNXBvUlFKX243ZC1RTlIxTzR1NkxlWVBzNWhHQnoxY0Q2MWdBdlBOVWJLcWxhTjhjTENWU0JNcmRRcl9Md1dyR3pucGttRzRfZktsYUdEQm9KMjY5UlRMdzFrOXNOeTdEOVhMR3NNY1lLbGNWWnZRZ3laZ1ROc0gwb21IZ3J5azRqOTJLNGhTX0lrRXdGMjFZ0gGgAUFVX3lxTE5tMGc0X1p4OVc1cG9SUUpfbjdkLVFOUjFPNHU2TGVZUHM1aEdCejFjRDYxZ0F2UE5VYktxbGFOOGNMQ1ZTQk1yZFFyX0x3V3JHem5wa21HNF9mS2xhR0RCb0oyNjlSVEx3MWs5c055N0Q5WExHc01jWUtsY1ZadlFneVpnVE5zSDBvbUhncnlrNGo5Mks0aFNfSWtFd0YyMVk?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T10:56:32+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "EUR/USD Hits Fresh Lows as Selling Momentum Challenges Recovery Hopes"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2248,19 +2261,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "European Investment Bank seeks common standard for assessing climate risks in lending"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0798a0b5718f21cc7d3c1ffa",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T05:45:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar"
     }
   ],
   "ff_cache": {
@@ -2591,7 +2591,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T10:30:41.608086+00:00"
+    "fetched_at": "2026-12-03T11:45:40.564899+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -3012,6 +3012,7 @@
     "aa3ceb434f2a4acaccd69a96": "2026-12-01T19:15:30.871091+00:00",
     "aa47bbf248593e1bea63d725": "2026-11-28T19:15:34.271835+00:00",
     "aa65f949d238bb9b9a783c2b": "2026-11-30T09:30:39.824061+00:00",
+    "aa73a7fb235c39c396fe497b": "2026-12-03T11:45:40.564899+00:00",
     "aae87f826b29a90b61e9f54b": "2026-12-03T10:30:41.608086+00:00",
     "ab6a627817d69d2847d687f0": "2026-11-27T17:04:10.924535+00:00",
     "abb4380eec3f01e5d1795749": "2026-12-02T05:30:38.627162+00:00",
@@ -3675,6 +3676,7 @@
     "b68e19414c2d4e58": "2026-12-01T01:00:46.678306+00:00",
     "b6a1826ce7e9488b": "2026-12-02T05:15:30.614372+00:00",
     "b8b627837b4a3cae": "2026-11-28T12:18:37.946202+00:00",
+    "b8f79d1e1c5fe21d": "2026-12-03T11:45:40.564899+00:00",
     "b96474e65bad5501": "2026-12-02T21:00:45.967400+00:00",
     "b9c9002f5480f6ab": "2026-12-02T00:45:26.875555+00:00",
     "b9fa660208a6e06e": "2026-12-02T11:45:44.064058+00:00",
