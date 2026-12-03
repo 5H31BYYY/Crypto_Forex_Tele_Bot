@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "888e1fa8ad5af34fee750463",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+      "previous": "",
+      "published_at": "2026-12-03T06:21:07+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2001,32 +2014,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "US Dollar in Beast Mode as Kiwi Cracks Historical Support"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3c11b6997ae13b9bc37becec",
-      "link": "https://www.investing.com/news/economic-indicators/australia-gdp-growth-misses-forecasts-as-households-stay-cautious-prices-stay-hot-5060101",
-      "previous": "",
-      "published_at": "2026-12-02T00:44:43+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Australia GDP growth misses forecasts as households stay cautious, prices stay hot"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b5d50653ca444d712fc5237c",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGlvRmZLQk9fZTFIYlpTU3hSOEFxZ1pleEpNVmhDRlZnckNQbDdQX0poU1J0RmE4WGtVTTRGR096Sk13S0kyUjk3cmtSMjNtbkVxOXhsaGxKSW9yT3ZRLS01dWdJYVpOM2JxVnFjcjIwc1EwdHF6NVk0a1F2eE5acUdWaUZKYXRWSFFwZWdQZmJMZ1I2LW9MTGgyR2FRWFVlXzdqUk9HTFVPY3Y1S2lMUDcyUGFNLXZXOXJWdFNn?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T00:34:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank"
     }
   ],
   "ff_cache": {
@@ -2677,6 +2664,7 @@
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
     "87f2d8f5f9c392082baf6c54": "2026-12-02T22:00:39.119967+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
+    "888e1fa8ad5af34fee750463": "2026-12-03T06:45:35.853710+00:00",
     "88abd221439f959089ac52f2": "2026-11-30T01:00:40.644486+00:00",
     "898abb97bb33612283f76cc0": "2026-12-02T05:00:39.271702+00:00",
     "8a1bd7b5ed301ef55ea2aee3": "2026-12-03T05:00:39.193478+00:00",
@@ -3025,6 +3013,7 @@
     "21209c07c58e65eb": "2026-12-01T20:45:28.027522+00:00",
     "218fab3d65a50f7c": "2026-11-30T12:45:31.672051+00:00",
     "224ce228d3ac185f": "2026-12-01T12:15:29.540372+00:00",
+    "2268b4210b3b3b2c": "2026-12-03T06:45:35.853710+00:00",
     "2321748f242df3cf": "2026-12-01T15:45:28.388697+00:00",
     "2337e47927e67511": "2026-11-30T22:15:26.615699+00:00",
     "23679453651d0ca6": "2026-11-28T12:30:12.941285+00:00",
