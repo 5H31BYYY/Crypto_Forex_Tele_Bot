@@ -109,6 +109,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "da03cfb2a760ce12c6325e30",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXc0dmt5SEFuYzZvdVdhbVlXOVdHdWxqaklSVFF5R08tR2FTcHhYc1BFUGx6S2NxTFpkUUlWb0ZyRE1VbVc4UVRIN0RuRVF4QTlMM1Y5QU9QRjYtUzgwVGpTYXNqY2hBVlpEZjhkTWJIdk9GeHdZYTJZUmdIWVRXdjRMazBMY0UyTE9SdEREZ2EtZ0tIZnfSAZsBQVVfeXFMT0VnVmFEbUNmUjEtU195ZjEtbEpHZV9IUGhXQUlHLW5xTWRUN3lvZGNiRGpCdzkyQTBMTXZvZ0xveUY1eWNSUVBUMkoxLWkwSFdHR2xtandUcjVoM1dEckppLXV1SEE5dncyNEx3bURIalFWSzUxbWN1LTJ6ZDFkLTFBbTFhVExZVHFKRS1LMDhDVG9QbkNmbldGWDQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T05:07:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott’s Paul Wong"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "8a1bd7b5ed301ef55ea2aee3",
       "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
       "previous": "",
@@ -2014,19 +2027,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "35784ee824f15c62c535e7a9",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbU8tT3JmczFMQ3JrVi1YeGRGeDFCYjctVm1kUVpRbXBOMElacHZBWWJkRWtuTDU5OXFfWG0tTjRqcFJkU0tIVGo4TFA4a3p3MFdyUUdnblhPanlJV1FCTGxZS0kzSkVNMkY4bVRwZW5RNDFtR0lBT3l3V25EN21UczdYelR6LVVUV2hQbEMwdEZJdnRtck9kcWtyTVp4SW5JT3pnT0V0bG43ODNSc3Z2WlNMV1dMOERURWhFMTZSUXJCS2c5aUxjOUwtMHRLcHhSdWY1aUdn?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T00:05:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says"
     }
   ],
   "ff_cache": {
@@ -2864,6 +2864,7 @@
     "d9b1d326b2d6442e08d30cae": "2026-11-27T17:04:10.924535+00:00",
     "d9c49f0a8aef7f6c0993ef91": "2026-12-02T14:45:28.247547+00:00",
     "d9d3e6096eb9e5ad40b8ae38": "2026-12-02T05:15:30.614372+00:00",
+    "da03cfb2a760ce12c6325e30": "2026-12-03T06:15:40.085054+00:00",
     "da68e1d2496381bf793f7dca": "2026-12-01T08:45:29.862645+00:00",
     "db401e669dce75a0e8a2e1d1": "2026-11-28T12:18:37.946202+00:00",
     "dbde53e4318988e6bd4e41df": "2026-11-28T19:15:34.271835+00:00",
@@ -3345,6 +3346,7 @@
     "ae69bab88ce926f0": "2026-12-02T07:15:27.407760+00:00",
     "ae6cdad3ceab9b19": "2026-12-02T11:30:36.222017+00:00",
     "af1e19ad42c01392": "2026-11-29T22:30:35.124693+00:00",
+    "afb55de6ea1e41e8": "2026-12-03T06:15:40.085054+00:00",
     "b00075e1bf4fc416": "2026-12-02T04:30:41.804387+00:00",
     "b0782e3b405b8b0d": "2026-11-30T12:45:31.672051+00:00",
     "b087c1d5fc822e65": "2026-12-01T09:15:27.649441+00:00",
