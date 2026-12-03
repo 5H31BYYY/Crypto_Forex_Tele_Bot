@@ -57,6 +57,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "5ef943f1e1a5f203ca3e5b57",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T02:27:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "China's central bank to assess AI impact, keep policy supportive, governor says"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "e8ac278239877b3b0f88d44e",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
       "previous": "",
@@ -1858,32 +1871,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin stages rebound, tops $60k after falling on Anthropic cryptography fears"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "678035592532ec34b4a19a54",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566",
-      "previous": "",
-      "published_at": "2026-12-01T22:26:34+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "7d796c776b37754d310847ba",
-      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "previous": "",
-      "published_at": "2026-12-01T22:21:42+00:00",
-      "source": "CoinDesk",
-      "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation"
     }
   ],
   "ff_cache": {
@@ -2440,6 +2427,7 @@
     "5d4e090332c2b617e9bdd3d0": "2026-11-28T15:30:39.472443+00:00",
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "5e027efc877afe70e755ec6f": "2026-12-01T16:15:28.777623+00:00",
+    "5ef943f1e1a5f203ca3e5b57": "2026-12-03T04:30:35.084953+00:00",
     "60d6b160106c6080b73a05e7": "2026-12-02T12:45:26.246521+00:00",
     "6112593d545c83184fb441e4": "2026-12-01T02:45:28.754829+00:00",
     "62316be2044e970dc95be57e": "2026-12-01T17:30:35.485332+00:00",
@@ -3260,6 +3248,7 @@
     "d61e3a765b254d6a": "2026-12-02T05:15:30.614372+00:00",
     "d6377249238b547f": "2026-11-29T17:30:35.416717+00:00",
     "d68d3a50f4709e0e": "2026-12-01T14:00:41.815989+00:00",
+    "d786312b29ea54d8": "2026-12-03T04:30:35.084953+00:00",
     "d7a7a869a27547b0": "2026-11-30T12:45:31.672051+00:00",
     "d8979c9d8c4a3e06": "2026-12-01T13:15:35.949234+00:00",
     "d8a4f215d2081a2a": "2026-12-02T20:00:41.243772+00:00",
