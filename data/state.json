@@ -1,6 +1,45 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a65ba8db0743985eba8c88e4",
+      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "previous": "",
+      "published_at": "2026-12-03T15:26:36+00:00",
+      "source": "CoinDesk",
+      "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "25369e7f579150529bb26b9b",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+      "previous": "",
+      "published_at": "2026-12-03T15:17:46+00:00",
+      "source": "The Block",
+      "summary": "BlackRock's new blockchain paper said token investors need to account for fees and supply, alongside adoption.",
+      "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1b7fc6a3cd1595f4b7909d54",
+      "link": "https://www.investing.com/news/economic-indicators/us-services-sector-activity-speeds-up-in-november-5064946",
+      "previous": "",
+      "published_at": "2026-12-03T15:17:02+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "U.S. services sector activity speeds up in November"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2469,19 +2508,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "USD/CHF: Carry Trade Flexes Its Muscles"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c8459e684d0e0073a6719a4d",
-      "link": "https://www.investing.com/news/economic-indicators/italy-october-jobless-rises-for-third-month-to-65-but-14000-jobs-created-5060720",
-      "previous": "",
-      "published_at": "2026-12-02T09:24:32+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Italy October jobless rises for third month to 6.5%, but 14,000 jobs created"
     }
   ],
   "ff_cache": {
@@ -2891,6 +2917,7 @@
     "196fc17f121a3117c6c9b8f6": "2026-12-02T14:30:35.940717+00:00",
     "1a472d42c33a2f1f1c8e314b": "2026-12-03T12:15:27.637389+00:00",
     "1b1884a4d1b9835f665e08da": "2026-11-28T08:16:46.503039+00:00",
+    "1b7fc6a3cd1595f4b7909d54": "2026-12-03T15:30:36.953222+00:00",
     "1c0458c8edd0736a2c9c547a": "2026-11-28T12:18:37.946202+00:00",
     "1c596553018e0b477f68e082": "2026-11-28T12:31:20.350160+00:00",
     "1c9448804415607bcc907729": "2026-12-01T09:15:27.649441+00:00",
@@ -2924,6 +2951,7 @@
     "24cf812e83be3a8d7ab43743": "2026-12-02T19:45:26.643883+00:00",
     "24de904111a77da9168c0e63": "2026-11-28T12:18:37.946202+00:00",
     "24f1888d94f71a4bcc15ab41": "2026-12-02T15:44:12.056719+00:00",
+    "25369e7f579150529bb26b9b": "2026-12-03T15:30:36.953222+00:00",
     "2561f9d302fc696f4fab5581": "2026-11-29T20:15:27.000238+00:00",
     "267c040e0e0bd7d2d2018d72": "2026-12-03T10:15:30.239394+00:00",
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
@@ -3244,6 +3272,7 @@
     "a4804ec4fda92de6734aafb3": "2026-12-01T14:00:41.815989+00:00",
     "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a50957d175dd0a9738644925": "2026-12-03T12:00:41.804082+00:00",
+    "a65ba8db0743985eba8c88e4": "2026-12-03T15:30:36.953222+00:00",
     "a67ff548ef28eb1148b93bf1": "2026-12-01T16:00:43.769612+00:00",
     "a76f4b42446428cb32e7e86a": "2026-12-02T22:30:45.389787+00:00",
     "a845ce10d75e6e9e193503fd": "2026-12-03T15:15:29.495087+00:00",
@@ -3499,6 +3528,7 @@
     "02435d12992ec625": "2026-12-02T15:15:29.592688+00:00",
     "027cd3693b4916b4": "2026-12-01T15:15:30.274730+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
+    "03c4aac40f6467ef": "2026-12-03T15:30:36.953222+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
     "04c43cb0479b9fb7": "2026-12-01T22:45:29.664523+00:00",
     "04d26907b5957d2e": "2026-12-03T07:00:50.815883+00:00",
@@ -3581,6 +3611,7 @@
     "27ab4864d1bcfff9": "2026-11-27T17:04:10.924535+00:00",
     "27ebbec597afc59d": "2026-12-01T12:30:37.256135+00:00",
     "286d674add867991": "2026-12-01T09:15:27.649441+00:00",
+    "28a818a513fdf0a6": "2026-12-03T15:30:36.953222+00:00",
     "28e822394f0a1b29": "2026-12-02T09:45:26.956404+00:00",
     "299e194d237bd7d4": "2026-12-02T16:00:44.927743+00:00",
     "29b78ad7d66f285c": "2026-11-28T12:18:37.946202+00:00",
@@ -4139,6 +4170,7 @@
     "fda19b5f6d55bc13": "2026-11-30T09:30:39.824061+00:00",
     "fdd36eebce31d7f6": "2026-12-03T06:00:40.393872+00:00",
     "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
+    "fef87d049aff01be": "2026-12-03T15:30:36.953222+00:00",
     "ff08b667a4ff627a": "2026-11-28T22:15:29.414309+00:00",
     "ff1ebb3db5fa6370": "2026-12-02T15:00:46.211113+00:00",
     "ff70c7a5e7188595": "2026-11-30T17:00:44.129248+00:00",
