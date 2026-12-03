@@ -27,6 +27,19 @@
       "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "112d33bddecaaf930e67c3f6",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUW12T09BRnZpSmNDMXZ0YlZhRVRVYkZIZXlvdzRESkFTdUFfLXBLdGVTc0NqaHhadmR5cUl0empEWVFRTTkzaDNnbDdZMWU1VjREa2hFQ3hEcVZhVXdLbkJjYmJ2Q3hkblMzYy0zOUlOdHctQ3FobXNrQTQta3RKSDZ3RHpjS1VNekFMWFR30gGOAUFVX3lxTE5RbXZPT0FGdmlKY0MxdnRiVmFFVFViRkhleW93NERKQVN1QV8tcEt0ZVNzQ2poeFp2ZHlxSXR6akRZUVFNOTNoM2dsN1kxZTVWNERraEVDeERxVmFVd0tuQmNiYnZDeGRuUzNjLTM5SU50dy1DcWhtc2tBNC1rdEpINndEemNLVU16QUxYVHc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T21:45:30+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "The big US November jobs report will be released Friday. Here's what to expect"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2248,58 +2261,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "ECB's Lane backs hike as inflation peak is yet to come"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "658fa127c6482812d045d37e",
-      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "previous": "",
-      "published_at": "2026-12-02T16:54:36+00:00",
-      "source": "CoinDesk",
-      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "8e1d2cec2f2d4a85ad0ce5df",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanZ1N0VNX2hzQnZMS0hJSFZ4MVV1MnhwVDZub0xkRlc3T0RBWU02N1lCVmt2cHlodERSeGRKemJ5cnBuQlB5aVVVVkFkOHgza0FZRTVHamxCWmp3M3VGNFlYMExIcC1DSV9laDNrM2ZBdjdDRDROVjdtc2NNLUItNzRNeUFwSGRGRndZck5tVmtfcHdUZWpVT21rZHA4SmFTa0hidDZ5ZGFBa3RvdmdFUEFfNEFrTVVN?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T16:54:11+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Petrobras sees market sell-off as temporary, expects return of investors"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "05450ede029f977cde8fc969",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T16:53:23+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "November inflation drop not a game changer for ECB, Kocher says"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "caf92fcb225710230ca4f45d",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
-      "previous": "",
-      "published_at": "2026-12-02T16:50:18+00:00",
-      "source": "The Block",
-      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
-      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks"
     }
   ],
   "ff_cache": {
@@ -2630,7 +2591,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T22:00:43.361577+00:00"
+    "fetched_at": "2026-12-03T23:00:45.911251+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -2679,6 +2640,7 @@
     "109320663142547dc5f1cc2a": "2026-12-03T11:15:28.181850+00:00",
     "10bd5910c9c23f8cbb64d86b": "2026-12-02T10:15:32.516292+00:00",
     "1123ef39ee5c6ed07da701c3": "2026-12-03T20:30:37.221107+00:00",
+    "112d33bddecaaf930e67c3f6": "2026-12-03T23:00:45.911251+00:00",
     "1174f34332a660fe6ff2c4b4": "2026-11-30T12:30:39.209505+00:00",
     "1195b6dca8545347e883084f": "2026-11-27T17:04:10.924535+00:00",
     "11b73850908ab0b2fd5e557e": "2026-12-03T09:00:40.963118+00:00",
@@ -3906,6 +3868,7 @@
     "c95ea41c09585fd7": "2026-12-02T13:15:33.651076+00:00",
     "c988554118e3f8d4": "2026-12-03T15:00:45.344309+00:00",
     "ca94f7d78ae6f9c8": "2026-12-03T04:45:26.794124+00:00",
+    "cabcf68b55e26525": "2026-12-03T23:00:45.911251+00:00",
     "cad90b0e952ae596": "2026-12-03T11:15:28.181850+00:00",
     "cadff525c550d6f3": "2026-12-02T16:30:48.009893+00:00",
     "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
