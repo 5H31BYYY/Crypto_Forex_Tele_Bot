@@ -629,6 +629,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "369bf0c877e7873f3799e90b",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlVBeVpyUnR2MGF3TjRPMEN4ZnFCS2x3eWl5OEhNRDhFNGVMMEUyemc1cE5ldW1QZldwXzRwSGpJZTdyVU1KbmhUdy1Wcm1zZ01kMDhkcVU4eDNoNVpqcW15T1E5SEZPcEJMX0VnWDRINWtEcHc4R2Vva0ZZNUJfb2hBaFYxLWlEcHdzZmNTSljSAZYBQVVfeXFMTUF2eGdGWG16cGZnV2o4R2hKMTFJRWFUdXdpbVp2NkJQOHZTWkd0cjIxLVRxem5ZaENVYjdwaXVkZFoxUnRHLXE3ZzlyRS0ycDlkX1dYRVEwX2p1WXJNUW40TFBnNjMtaVFOTmdETk5tVkRzaGIya2lpemdoUEJtaEFHRkxpSjctWmZKNXp6aE1YSTM4LWln?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T19:00:30+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "ECB's Rehn: ECB may conclude December rate hike is warranted"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "2b31cfbd34e55d9265982665",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2dQMnFGdnd4aFVpZ2xPUHZpUUxBNnMycGRMaFIwMkhPQUJLYzh0NVo3LW1KSEtIc2w4b2hJNFlWVGdJbDVlM016Q2ZsU244ZTlzY1ZSSlpFaHZNa1RMcjNveU5oTFFqWVZDMUVnVUlrUFhqbGQtM0kwVVJSTjR1clhoX1VzV290M2ptODlvM1hjSHIxNmdncEVGdG9oZ9IBowFBVV95cUxNbUdXV2hEZFAtUjJ2c01iQkFOclFZZDh6aEVWUUExdk5FeHBJT01YR2ItM1lmNkFiRVVwdHFEcDFwdUQxVUxkSXlkY0h0b0xKS29hdVQ3a0FsS3d1aTQwQjFYeTVGcExXSERFR0VMLTlfWUJsQ0hSbTlTaEZXUHhGeTBLUnRLcDZ4cThvakxoNGhOOTAySloxbEFsRkd6UjVmQzkw?oc=5",
       "previous": "",
@@ -2422,7 +2435,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T07:00:50.815883+00:00"
+    "fetched_at": "2026-12-03T08:15:28.953741+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2561,6 +2574,7 @@
     "354bdb911277026279aa9c82": "2026-12-02T18:30:46.931288+00:00",
     "35784ee824f15c62c535e7a9": "2026-12-02T22:45:39.865490+00:00",
     "36378f06dddec6227174a723": "2026-12-03T07:30:36.641847+00:00",
+    "369bf0c877e7873f3799e90b": "2026-12-03T08:15:28.953741+00:00",
     "36b5c6a475505d2b2444c0ad": "2026-11-30T23:30:47.688764+00:00",
     "36c156e10e7fb3e1b8f2e799": "2026-11-30T19:30:35.864299+00:00",
     "36d23b4bebb94106c95d8be7": "2026-12-01T22:00:39.233195+00:00",
@@ -3200,6 +3214,7 @@
     "49b25e2e23dae7b2": "2026-12-01T06:30:36.011740+00:00",
     "4a0d40aef0d4d55b": "2026-11-30T01:00:40.644486+00:00",
     "4a4d9b3b6f66624f": "2026-12-03T05:45:35.136748+00:00",
+    "4a672144caf04c29": "2026-12-03T08:15:28.953741+00:00",
     "4b478c7ab10f40b0": "2026-11-30T07:15:28.850851+00:00",
     "4b6771ff639836b3": "2026-12-02T15:44:12.056719+00:00",
     "4b812a60dd717523": "2026-11-29T20:00:41.421622+00:00",
