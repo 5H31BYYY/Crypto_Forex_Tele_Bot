@@ -304,6 +304,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "ad70475540c7b54424fa49ec",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDFKTG1JOHNZcG5LaFd5MnhhcTBtSVFWSlpoTkhxbmNZblJSTzB1UHR6Vk9Ed2dxanIySFpVNzFodEVlTXhIeF9QcXFmVU1SRkJnYXR3ZXVpT0JZVlB4cUJ2YTE1N21tNnI2QTdUTUVSUm80cDExQW93bEJNX2poeTNNZjR2UU9ITGpDa2IxVnVuTjE0MFRmQnFxNzZwU3FhLW8wLTh6Y0lyQk1GNHJKWXk3c3JRXzNrUVZSSUd1RQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T00:42:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Japan, US finance chiefs to hold online meeting Thursday as yen slumps"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "836448bcf3d9eec37c8850c7",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
       "previous": "",
@@ -2014,19 +2027,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c5d716b3fe5260c9917583b0",
-      "link": "https://www.investing.com/news/economic-indicators/south-korea-cpi-hits-7mth-low-in-nov-core-cpi-rises-further-above-bok-target-5060081",
-      "previous": "",
-      "published_at": "2026-12-02T00:28:40+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target"
     }
   ],
   "ff_cache": {
@@ -2760,6 +2760,7 @@
     "ad0c8c2340bae226f8b85fed": "2026-12-02T12:00:42.623863+00:00",
     "ad3734a6e213939c4f03abc4": "2026-12-03T06:00:40.393872+00:00",
     "ad63a23260b3e98b2551e76d": "2026-11-30T04:00:46.015903+00:00",
+    "ad70475540c7b54424fa49ec": "2026-12-03T06:30:38.599641+00:00",
     "ae0aafef75510ff69bef00f6": "2026-12-02T20:15:28.597304+00:00",
     "ae142b91d196cf95760c7d42": "2026-11-30T07:15:28.850851+00:00",
     "af3f49c716f2bb20c13830ce": "2026-11-27T17:04:10.924535+00:00",
@@ -3411,6 +3412,7 @@
     "cb64c447821e9bad": "2026-11-30T19:30:35.864299+00:00",
     "cb97040ba8008302": "2026-12-01T13:00:54.364528+00:00",
     "cc03e19b7871c7b9": "2026-12-02T13:00:50.209323+00:00",
+    "cc94cb2313c24840": "2026-12-03T06:30:38.599641+00:00",
     "cc9a7e4467dd132b": "2026-11-30T13:45:27.161674+00:00",
     "cca9e260f9d8afd8": "2026-12-02T16:15:38.599835+00:00",
     "cd322dbe2c8bc95f": "2026-11-30T12:30:39.209505+00:00",
