@@ -5,6 +5,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "4bd9fb876c27d016e14f60b2",
+      "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
+      "previous": "",
+      "published_at": "2026-12-03T12:43:27+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "eaa05af9637fc5682e13dd23",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
+      "previous": "",
+      "published_at": "2026-12-03T12:43:27+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "15b0f456310ecbd0264a9a4c",
       "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
       "previous": "",
@@ -77,6 +103,19 @@
       "source": "CoinDesk",
       "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
       "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c2cb486bbaa1afba3fde703f",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUVxVHFiNV90Y0RiVXZxR3d2Mm1lV05VNTdrajdtdFVKcFlxR2lrRWt6WmtsX19YREd5MU9BVmRURk1ybDhZdnVoOWNSQV9vNlNYOVQxSVlwa3BZS2J2SWRRM0JJOE1zY2haaW90ckdIQmVWc213QkJiMXFBdDA3eHpsaDNNMURlYWs5LUJ1NVrSAZYBQVVfeXFMT2FiWEJHVlVUY3pCUkRIS3M3dkU3T2VfbVJpZEdFUmlpaEdBWGptWjU1RjFrU0ZOWUxyNVBDLXdESHNCT2tiQlp6bWZUcDAzamE1endTSGhoMnBYU1hXTmljcGNUcUh0dnVoYVJsQWVWRUY3MXlwcXlLcHgwLW5LLUtYLV8yU05Pd0RIbzRQUm4xRzExZFR3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T11:34:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors"
     },
     {
       "category": "crypto",
@@ -2669,7 +2708,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T11:45:40.564899+00:00"
+    "fetched_at": "2026-12-03T13:00:44.276744+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2877,6 +2916,7 @@
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4b6d553e9bbb928a270b1ef3": "2026-12-02T21:30:35.646530+00:00",
+    "4bd9fb876c27d016e14f60b2": "2026-12-03T13:00:44.276744+00:00",
     "4ce63137883af225afc55c80": "2026-12-03T10:30:41.608086+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
@@ -3164,6 +3204,7 @@
     "c227b5aa4a7181774013fcbf": "2026-11-27T17:04:10.924535+00:00",
     "c29dad66c64c7543b8a43e76": "2026-12-03T09:15:28.449822+00:00",
     "c2c2e4610bb146328beba56c": "2026-12-02T12:00:42.623863+00:00",
+    "c2cb486bbaa1afba3fde703f": "2026-12-03T13:00:44.276744+00:00",
     "c45714d62640b428c9407483": "2026-12-01T09:00:39.509518+00:00",
     "c4722fbc797064430d1fc568": "2026-12-01T04:00:41.423309+00:00",
     "c4b0b568556c9e1c81856a74": "2026-12-02T18:00:47.613716+00:00",
@@ -3269,6 +3310,7 @@
     "e9ac319ae104235207dd09b2": "2026-12-02T16:45:29.769167+00:00",
     "ea40d0a1113977a5c8171c4e": "2026-12-01T20:15:39.186971+00:00",
     "ea861680380a111460f41a03": "2026-12-02T00:30:37.781689+00:00",
+    "eaa05af9637fc5682e13dd23": "2026-12-03T13:00:44.276744+00:00",
     "eb16746d1d4d3b1c402a38df": "2026-11-27T17:04:10.924535+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
@@ -3475,6 +3517,7 @@
     "3fffae144039d581": "2026-12-02T05:00:39.271702+00:00",
     "4012416835acf4cf": "2026-12-01T11:15:28.908281+00:00",
     "404b8298b76b5f3e": "2026-12-01T14:30:36.086842+00:00",
+    "410b65770a38a6e1": "2026-12-03T13:00:44.276744+00:00",
     "414f348ddb8dd81f": "2026-12-01T05:15:39.655811+00:00",
     "416c71e20e86d800": "2026-11-30T20:15:29.768099+00:00",
     "4187735e61c77f35": "2026-12-01T05:00:40.769622+00:00",
@@ -3677,6 +3720,7 @@
     "971da325a4e12c4f": "2026-12-03T10:00:40.124399+00:00",
     "97ddbcbe90b99be5": "2026-11-29T18:30:35.286729+00:00",
     "988e658a9afe694c": "2026-11-28T12:18:37.946202+00:00",
+    "99d3a4b0d85759c0": "2026-12-03T13:00:44.276744+00:00",
     "99e5884928bde129": "2026-12-03T09:00:40.963118+00:00",
     "99e6cb3cdacae17c": "2026-12-01T09:15:27.649441+00:00",
     "99fa6d8e50fae9e9": "2026-11-30T15:00:53.296621+00:00",
@@ -3863,6 +3907,7 @@
     "dce4a8ff40d93329": "2026-12-02T12:15:31.200876+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
     "dd5c62062da366a4": "2026-12-03T05:45:35.136748+00:00",
+    "dd9d177edf730afd": "2026-12-03T13:00:44.276744+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
     "ddc16b5eb0af30dc": "2026-12-01T22:15:29.665204+00:00",
     "de08caaab6fd1270": "2026-11-28T08:16:46.503039+00:00",
