@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "1a472d42c33a2f1f1c8e314b",
+      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "previous": "",
+      "published_at": "2026-12-03T12:10:56+00:00",
+      "source": "CoinDesk",
+      "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within...",
+      "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "bd135e01edb5ac718b6a73ab",
       "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
       "previous": "",
@@ -2287,19 +2300,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fba918df23c919c689ea5124",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0EzMHk4VnNrdURaM3VjelFwVnNheklPX3ZmMk1yWGs1QkIwWVVOLXJJbENfQlpNUHpfay1zWTZrRnFMQUhXYzVJbjdyQ0hqZ0pXQnJHVWctbHlIR2llWVM1a1FkcGxJZjB4RllHeEtXZmxjNVd2WlZ5NEFadExyZ0ZjT3Axc0xBX0syMU9XQTE2eTQ0b2JWLXdfZVE1aXlobGVZTjh3ZWI5cFRJekxaMWNUMnlhWmwyMnU5LVZIYjlnMGlweTFVWEtWYzFTZw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T06:03:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "European Investment Bank seeks common standard for assessing climate risks in lending"
     }
   ],
   "ff_cache": {
@@ -2705,6 +2705,7 @@
     "18cef2114bd3a8c1b37047d6": "2026-12-01T19:00:40.130951+00:00",
     "1921dd833436dc2a03d96f94": "2026-12-02T09:30:35.327972+00:00",
     "196fc17f121a3117c6c9b8f6": "2026-12-02T14:30:35.940717+00:00",
+    "1a472d42c33a2f1f1c8e314b": "2026-12-03T12:15:27.637389+00:00",
     "1b1884a4d1b9835f665e08da": "2026-11-28T08:16:46.503039+00:00",
     "1c0458c8edd0736a2c9c547a": "2026-11-28T12:18:37.946202+00:00",
     "1c596553018e0b477f68e082": "2026-11-28T12:31:20.350160+00:00",
@@ -3778,6 +3779,7 @@
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
     "ce6dc3b61710567b": "2026-12-01T10:15:28.825794+00:00",
     "ce6e2ddfda125524": "2026-12-01T04:15:37.474934+00:00",
+    "cf9b8edc6710f4c9": "2026-12-03T12:15:27.637389+00:00",
     "cfc1cd9a340444b8": "2026-12-01T15:00:46.154528+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
     "cfe666e6052868f9": "2026-12-02T14:30:35.940717+00:00",
