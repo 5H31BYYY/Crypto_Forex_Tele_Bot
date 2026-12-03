@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "03cd26a6b79c9606b57cccb0",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmhxZEhVMGU0cVhxaHhRQjZDNzBLUE4yWW53eE8tMFdSXzctd0JNYnRIaFBvai12aXlhQkZRTTRrb3RFQnF0c0VYNV90U05NS1ZIeE5SVmgyR09na2VRY1JobFBGOWhKNlVOeWpnVEVYbEgtVWljbjkwYTBOZ3NmeWNvRFNpMDR2OGZtSExmOFR4YkpsVzRQaHFVZzg2NWZWdDhYSmliRQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T19:14:27+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Breakingviews - COMMENTARY: Crypto bros were short technology all along"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "fba040cfef9107a2ac751a95",
       "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
       "previous": "",
@@ -2560,32 +2573,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "US private payrolls increase moderately in November, ADP says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bd775815c868afdc59b38c50",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbURGSGNDUTExLUtzYi1tSXhMM3ZOclh2MW5ETzd4TjM5MWM5U3NZdnhXc3pBYnZDUTlSaUw4OWpwQTdxMXlZZFM0V1EwZ1YzOHIzczl0ZWp5X1BfZkcwR04tZjVVTXFrWGszYk95WGxiN2FiME1SSzZVYTlvMWF0Q0M4OFpPR0pxR1czSNIBkgFBVV95cUxOc2d0ZXVIZlN2X05lVmd0OWlYQ3RxZm4xTGpDWEdoSUw0Z2RyM2dnYVNlRzU4N3g3ejlZSDFoMGZtUEl5bFJnQ280Q3NtdjA4ZmpVVU40RkpWRlJaZG45Ry0wZDVtRVBUR21tSVg3Sk5HdUZhYzQwTDlYb1NWaGxwSFBsT1gzaG9TVGdJYWtoNVdIdw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T13:27:48+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Lane: The euro yield curve: 2026 versus 2019"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "37ec1eca5018bd31885ff94f",
-      "link": "https://www.investing.com/news/economic-indicators/adp-nonfarm-employment-change-misses-forecast-exceeds-previous-figure-93CH-5061570",
-      "previous": "",
-      "published_at": "2026-12-02T13:16:10+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "ADP Nonfarm Employment Change Misses Forecast, Exceeds Previous Figure"
     }
   ],
   "ff_cache": {
@@ -2929,6 +2916,7 @@
     "02da1012a81ca95e1219e0be": "2026-12-02T20:00:41.243772+00:00",
     "0309a4af2a07865ed9e37746": "2026-12-01T02:06:40.194853+00:00",
     "03693d669779d7dc11704919": "2026-12-01T15:45:28.388697+00:00",
+    "03cd26a6b79c9606b57cccb0": "2026-12-03T19:30:45.505973+00:00",
     "040afa0544a87642401c86a9": "2026-11-27T17:04:10.924535+00:00",
     "041e2ceeea513152af2e26a4": "2026-12-02T19:45:26.643883+00:00",
     "043118898d778a2247916153": "2026-12-02T05:00:39.271702+00:00",
@@ -4127,6 +4115,7 @@
     "ba94bebad56c1785": "2026-11-29T20:15:27.000238+00:00",
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
     "bb6a7b57a0238754": "2026-12-03T10:00:40.124399+00:00",
+    "bc324c1ee4751514": "2026-12-03T19:30:45.505973+00:00",
     "bccdc671ac6f8a8b": "2026-12-01T08:30:48.036722+00:00",
     "bcf99fc06ca4d9dc": "2026-12-03T17:30:38.104124+00:00",
     "bd3762165477d48e": "2026-11-27T17:04:10.924535+00:00",
