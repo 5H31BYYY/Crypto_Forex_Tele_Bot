@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "795d79c25efa0c01155f0ad8",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "previous": "",
+      "published_at": "2026-12-03T22:13:44+00:00",
+      "source": "The Block",
+      "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "0aeab725e65ca053a898e17c",
       "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
       "previous": "",
@@ -2248,32 +2261,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold Analysis: Is XAU/USD Losing Direction Again?"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3108d86bd18476a9745830bc",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2Z1anNIeWFXQ0YyMUttUldxNjAwa2pXOWoyMnRfaTlvUzFKWG82SFhuSHJJSGZWMEN2eTg4cFVMRUl6dGhpdlNySG02b0VuMjVDckd6NEc1UFdtNFBTaXZIY2N0dzMzOEJfT2owWHBlWGJUdThHNnNWVktZNGlWU3pWZU5fXzc0UnNVcVBhYjlDU2pXMlJ3WWZIQWNZRjVIdVhmNFhwRXVlTGtTQTZTMWg1bXFjdw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T16:09:31+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "ECB chief economist tells Die Zeit he backs December rate hike"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "87f2d8f5f9c392082baf6c54",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUMzYUs1SDEyZGZJam5lU2tOVVJNMnFpZ0IwUVkySmxKWWR1VHRJcWhlTjFtZzVQZ1lvTXNYSjk0VXNKb1pmTWpUMl9LSnVrYmNUR0dIcE5PZzdRcVBoWFNVdzBQWnRDbVpEZUFqMUpKZU5id0tDYl9OZVl5bGV5QmF5ZF9pVkhOTWNB0gGQAUFVX3lxTFAzNHNDbENQVkZOWGh1U2QwRS1vblZ1WVg5Q01DY3BWSDBmOUJkeEN1YUk4VjAtZVIyYlF0SEtyWXNtVlhxNnAyYnh2T1hMY2I5WUNWVzMyUEJ3Qk16UXJ2MWdIMThpX1RBRnVLMmdyanBRd1dEcWY2MjBVLXpaajdWT1hOYW1XaV84N1laRUNWYQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T16:06:34+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "ECB's Lane: Prudent To Hike At Next Meeting If No Surprising Change"
     }
   ],
   "ff_cache": {
@@ -2952,6 +2939,7 @@
     "78672600c5ba9dae5ff7d56f": "2026-12-01T12:00:41.389962+00:00",
     "78b41aaf0cbadcd6575ff65f": "2026-12-02T13:15:33.651076+00:00",
     "78fe679c529de69b9ea303bc": "2026-12-01T09:15:27.649441+00:00",
+    "795d79c25efa0c01155f0ad8": "2026-12-03T22:15:32.763100+00:00",
     "79a058fec9a38370c322fd52": "2026-12-03T16:30:49.675253+00:00",
     "79abe3c778caa140aac9f760": "2026-12-03T16:15:28.513763+00:00",
     "7aca7fe3932286533c196d58": "2026-11-30T04:30:47.735144+00:00",
@@ -4011,6 +3999,7 @@
     "f988d13fcfd46f13": "2026-11-29T15:15:27.456498+00:00",
     "f9b7d48ab8279919": "2026-12-02T18:15:31.157289+00:00",
     "fa484f03d7b48ee3": "2026-11-27T17:04:10.924535+00:00",
+    "fa54a81a5ffe316c": "2026-12-03T22:15:32.763100+00:00",
     "fa6924f1893dcfe7": "2026-12-03T10:00:40.124399+00:00",
     "fa9f6581d8cb2cd9": "2026-12-02T21:30:35.646530+00:00",
     "fb71235a6f0cdfd0": "2026-11-27T17:04:10.924535+00:00",
