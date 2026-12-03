@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "81bcb1e572a2d21b181b8184",
+      "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+      "previous": "",
+      "published_at": "2026-12-03T05:14:43+00:00",
+      "source": "CoinDesk",
+      "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
+      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1470,6 +1483,19 @@
       "title": "UK builder Berkeley sinks on profit warning as downturn hits every corner of housing market"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "22aad543bbc71889886cc3d0",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmZhYk9UWjNkLTBaVFhlSy1CdzhnSlVaYkFnMDFPclpwdDEyQnlBQk9lWjBQRmdFU283Q1lrdEx6dm9GNldyMXZaZ1lnWnJfR0NVcE9UOUhCZWZWT2JtcWtvbVFSMi04aFRiZXZVQzZQN1JmQk05RHVYTFJDYWwwdWNxQldQRktySWJndnJ4N1RQNlNOTG5OSVhyT25HSzVl?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T07:08:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "South African rand slips as oil rebounds and gold softens"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2321,6 +2347,7 @@
     "2158ae946bc5dd754617b42f": "2026-12-02T10:30:33.724370+00:00",
     "21fc7359553161c8d54d4b9a": "2026-12-01T15:15:30.274730+00:00",
     "2243f14319f24351ecb57a50": "2026-11-27T17:04:10.924535+00:00",
+    "22aad543bbc71889886cc3d0": "2026-12-03T05:15:26.564685+00:00",
     "2375ab11677ba5a109117f4b": "2026-12-02T16:00:44.927743+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
     "2453b5ac6be7a753f0f0ad0e": "2026-11-30T20:45:25.265225+00:00",
@@ -2528,6 +2555,7 @@
     "80d6a8484a66ae70bcaac1e9": "2026-12-02T17:00:47.788875+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
     "8172cf01cb166c5364bd2b7b": "2026-12-01T08:30:48.036722+00:00",
+    "81bcb1e572a2d21b181b8184": "2026-12-03T05:15:26.564685+00:00",
     "82c3240340e3957bf5bb1b2f": "2026-12-01T14:30:36.086842+00:00",
     "8329582064e2151b84dd67bc": "2026-12-01T08:45:29.862645+00:00",
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
@@ -2934,6 +2962,7 @@
     "3681621333d49f69": "2026-11-30T22:30:38.227622+00:00",
     "387c4d9a4befbf74": "2026-11-30T20:00:43.020795+00:00",
     "38a364a4d445319f": "2026-12-02T04:45:30.235124+00:00",
+    "38e828c5cbdfa02e": "2026-12-03T05:15:26.564685+00:00",
     "39323ad507d1aa09": "2026-11-29T23:45:25.220784+00:00",
     "3a5cb4f779c24401": "2026-12-01T04:00:41.423309+00:00",
     "3ac3dc31763e85bd": "2026-12-02T07:45:31.429668+00:00",
@@ -3087,6 +3116,7 @@
     "7dbdeb509cb9d116": "2026-12-03T01:45:30.925804+00:00",
     "7de494c274ceeac9": "2026-11-27T17:04:10.924535+00:00",
     "7e1775f93efdbb25": "2026-12-02T07:00:40.620868+00:00",
+    "7eca8d5af925e278": "2026-12-03T05:15:26.564685+00:00",
     "7f032b17b5a5e1b1": "2026-11-28T12:18:37.946202+00:00",
     "8074438cb795689f": "2026-11-30T07:45:32.824522+00:00",
     "8189dc1638a0a1fc": "2026-12-01T20:15:39.186971+00:00",
