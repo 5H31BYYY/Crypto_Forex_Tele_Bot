@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "646234dc2b224da5ae8d5a4f",
+      "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "previous": "",
+      "published_at": "2026-12-03T11:18:48+00:00",
+      "source": "CoinDesk",
+      "summary": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029.",
+      "title": "South Korea delays crypto income tax for fourth time"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "109320663142547dc5f1cc2a",
       "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
       "previous": "",
@@ -2248,19 +2261,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "18b01dc28018140335f0882a",
-      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-      "previous": "",
-      "published_at": "2026-12-02T05:16:57+00:00",
-      "source": "CoinDesk",
-      "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
-      "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish"
     }
   ],
   "ff_cache": {
@@ -2847,6 +2847,7 @@
     "62b5a80e08a357e66b30b02f": "2026-12-01T22:30:36.537856+00:00",
     "63440636cc4885a0f882fc60": "2026-12-01T14:15:27.517627+00:00",
     "63ccb0d6b8979ca09d1b7822": "2026-12-01T08:00:41.803282+00:00",
+    "646234dc2b224da5ae8d5a4f": "2026-12-03T11:30:35.799350+00:00",
     "64eda86973a618efaa682d50": "2026-12-01T18:00:42.134692+00:00",
     "64f9c2b949e6db1bdbfbb4f3": "2026-12-01T20:00:40.120198+00:00",
     "65079596918304635cdb91af": "2026-12-02T05:00:39.271702+00:00",
@@ -3460,6 +3461,7 @@
     "5d9d637b0ae79147": "2026-12-01T05:00:40.769622+00:00",
     "5eea761dc7fc2e2e": "2026-12-02T08:45:27.439130+00:00",
     "5fde1ed80c3c61ba": "2026-11-27T17:04:10.924535+00:00",
+    "60164cef363085b6": "2026-12-03T11:30:35.799350+00:00",
     "608412a13ced00ec": "2026-12-01T20:00:40.120198+00:00",
     "60a3cfc7147a7e81": "2026-11-29T05:45:30.259046+00:00",
     "60d7810009e67473": "2026-12-01T09:15:27.649441+00:00",
