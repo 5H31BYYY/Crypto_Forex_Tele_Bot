@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "79a058fec9a38370c322fd52",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+      "previous": "",
+      "published_at": "2026-12-03T16:30:00+00:00",
+      "source": "The Block",
+      "summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
+      "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "b82ffeb2df6c046166ad0bbf",
       "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
       "previous": "",
@@ -311,6 +324,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Italy ready to review tax hikes on banks following ECB criticism"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "cd11112bd9aa8b0576400f83",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDF0eVB2SjBlNXZTZVRMcWxQeW1tUnVoRmdXb19vQXkwMmR6cURXanBERGZaMHI5YWZ1VlpVLXhzUldBOXhYeWhyWFEyOFJwejF2dnFzaGt6bHZ5d3NEbDBLcnVWMTlhVWZFQ3VWRDdDWURvZ1BpTVZsMUlfbXNlSXZHNWdwTXIxRHo4TFFBZmoyU0Q1UWh3dWh2amlDNHVOYk1JMnNVMjBzc1pYMkE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T14:23:11+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Ukraine to switch reference currency to euro, central bank says"
     },
     {
       "category": "forex",
@@ -2573,32 +2599,6 @@
       "source": "The Block",
       "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
       "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bf3b7e452ca38785bcb4dab9",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUtUdng4NnFqbWZVT09icWdyODBXbUhkVjJyWnVPVzNBVEpDOEg2dVJFbm0yMHBxN2dsaEVmaEtwcmNhckljYm0tTXhIcWZNVERSdDlDUHU4NFJQQ0tLcU9ROEJMZTZmTzB6V1BJcmw2eHJXVkRIVEc0aE9NeXNzeFdZc2RMRGdMUkxnYmU3LVdUeE9SclZGdXFkZU9KVmQwaXVERUh5S1pmVXRManB5Y3dqVmlNR3d0VENBMA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T10:35:47+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "99c15bbb4f93abb3961b4803",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T10:24:56+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T15:15:29.495087+00:00"
+    "fetched_at": "2026-12-03T16:30:49.675253+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -3262,6 +3262,7 @@
     "78672600c5ba9dae5ff7d56f": "2026-12-01T12:00:41.389962+00:00",
     "78b41aaf0cbadcd6575ff65f": "2026-12-02T13:15:33.651076+00:00",
     "78fe679c529de69b9ea303bc": "2026-12-01T09:15:27.649441+00:00",
+    "79a058fec9a38370c322fd52": "2026-12-03T16:30:49.675253+00:00",
     "79abe3c778caa140aac9f760": "2026-12-03T16:15:28.513763+00:00",
     "7aca7fe3932286533c196d58": "2026-11-30T04:30:47.735144+00:00",
     "7b787de6b7ef6d1f87ec658e": "2026-11-27T17:04:10.924535+00:00",
@@ -3486,6 +3487,7 @@
     "cc0cebe4ad726caf33eb16d4": "2026-12-02T04:30:41.804387+00:00",
     "cc51083baf705a527d3e015d": "2026-12-01T15:15:30.274730+00:00",
     "cce87ee40b83e5f361391def": "2026-11-30T23:00:41.695459+00:00",
+    "cd11112bd9aa8b0576400f83": "2026-12-03T16:30:49.675253+00:00",
     "cd340a910c8f3fc8c899ff60": "2026-12-02T16:15:38.599835+00:00",
     "cd406e0cbbdc3719e3fa8183": "2026-12-02T08:15:29.351578+00:00",
     "cd6c30c6801ac6118ae54c2b": "2026-12-01T08:45:29.862645+00:00",
@@ -3982,6 +3984,7 @@
     "924f963e29df6769": "2026-12-01T20:00:40.120198+00:00",
     "9339cf510e10188f": "2026-11-28T12:31:20.350160+00:00",
     "9367972c0fcd4bc3": "2026-12-01T10:00:41.192693+00:00",
+    "9376c02721dd683b": "2026-12-03T16:30:49.675253+00:00",
     "9378a87697fc0c6c": "2026-12-01T09:00:39.509518+00:00",
     "93b4e4c8d1a2e45e": "2026-12-02T19:15:32.396695+00:00",
     "93bb5f164633bfbc": "2026-12-02T12:45:26.246521+00:00",
@@ -4027,6 +4030,7 @@
     "9fc86d067ac3ce3b": "2026-12-02T14:00:42.152662+00:00",
     "a067f6d8b6963587": "2026-12-03T09:15:28.449822+00:00",
     "a0c66607f013b740": "2026-11-30T18:45:28.632432+00:00",
+    "a108a641219f381f": "2026-12-03T16:30:49.675253+00:00",
     "a154606eb7d0212e": "2026-12-01T15:00:46.154528+00:00",
     "a1868925ae46b0ce": "2026-11-30T13:00:47.675671+00:00",
     "a1d3c713d1912837": "2026-11-28T12:30:12.941285+00:00",
