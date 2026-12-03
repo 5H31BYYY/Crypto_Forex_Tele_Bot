@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "457e001044517704d201b1bf",
+      "link": "https://www.investing.com/news/economic-indicators/weekly-us-jobless-claims-unexpectedly-decline-touching-more-than-57year-low-5064669",
+      "previous": "",
+      "published_at": "2026-12-03T14:06:44+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Weekly U.S. jobless claims unexpectedly decline, touching more than 57-year low"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2365,19 +2378,6 @@
       "source": "The Block",
       "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
       "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "10bd5910c9c23f8cbb64d86b",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFktVU50NmxNcWJvejVmcEh4TXpGMGFRYnlhR3QzYVl1TFg0SWxNOXItTFgtRlpneF9yUXk0cVdVTW03VjZDdlhxNk9vRDJsb0k1bGx2cDFzcG5OOWkxd1NJZVl5SE1FVkdiTnR3TVZwN2x5dzFycnhKQXdqc3Y5c0t0NFNlVGpqbVJHeERQU1VTazTSAZgBQVVfeXFMTU14SEZRX2lzZGx3UTd3aXJiS2RZNGZXTV9VWEsxT2Q4MEMtamxjVU9QSDN2R3RMSGFfc3hCUEZZNjlnbnBpbHRiRjBXVVFlOHNOUlZjZHk3dzhSVmtXd1N2UWV0R2NmVVdKT0Z1TlQ5OUxoMlZsdUNhUFlMd1gzNG1kUlRMZWZKWjlfSnZBTFJxT3JNU2VLbTU?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T08:29:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Australian GDP Slows Despite AI Boom, GBP/AUD and EUR/AUD Eye Upside"
     }
   ],
   "ff_cache": {
@@ -2905,6 +2905,7 @@
     "443bd68f85c9973607841c2c": "2026-12-01T16:30:35.201975+00:00",
     "44447fbbd287c84b5b673a4e": "2026-11-27T17:04:10.924535+00:00",
     "4449e1486b188504cf9b53fb": "2026-12-01T03:30:39.139221+00:00",
+    "457e001044517704d201b1bf": "2026-12-03T14:30:36.176280+00:00",
     "45f9b220325ed5af1ff42892": "2026-12-03T10:45:44.628956+00:00",
     "461b05ca1bb865d46b122ecb": "2026-11-28T12:18:37.946202+00:00",
     "464134388d5207e7f35286c8": "2026-11-30T06:00:39.322489+00:00",
@@ -3167,6 +3168,7 @@
     "b1319699c6766a6ba508d962": "2026-11-30T11:00:46.457257+00:00",
     "b218150d16cc8370894991be": "2026-12-02T08:00:40.752423+00:00",
     "b31e98e7e8b266e34590c753": "2026-12-02T13:45:29.108001+00:00",
+    "b32c9644e82188730b71b40b": "2026-12-03T14:30:36.176280+00:00",
     "b3cc19256c200a17c8fe583e": "2026-11-30T09:00:44.759638+00:00",
     "b4d984a2b2b52e7d12de84f3": "2026-11-30T03:00:50.705907+00:00",
     "b59aeee9cf5dc0235c614ef3": "2026-12-02T15:44:12.056719+00:00",
@@ -3810,6 +3812,7 @@
     "afdd40c4890f1dcf": "2026-12-03T10:45:44.628956+00:00",
     "b00075e1bf4fc416": "2026-12-02T04:30:41.804387+00:00",
     "b0782e3b405b8b0d": "2026-11-30T12:45:31.672051+00:00",
+    "b08760347a7afcf6": "2026-12-03T14:30:36.176280+00:00",
     "b087c1d5fc822e65": "2026-12-01T09:15:27.649441+00:00",
     "b08fd569e4f0ec75": "2026-12-01T14:00:41.815989+00:00",
     "b0d4d8015f94aa70": "2026-12-02T10:15:32.516292+00:00",
