@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d2dba8dddabfeee44dea4193",
+      "link": "https://www.investing.com/news/economic-indicators/china-ratingdog-services-pmi-rises-as-official-gauge-slips-into-contraction-5063072",
+      "previous": "",
+      "published_at": "2026-12-03T02:08:36+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "China RatingDog services PMI rises as official gauge slips into contraction"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "1789b399473a2c40419a0bc8",
       "link": "https://www.investing.com/news/economic-indicators/australia-trade-balance-falls-more-than-expected-in-oct-5062988",
       "previous": "",
@@ -1910,19 +1923,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Venezuela's oil exports down in November to 9-month low, shipping data says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5b622353e1ff2286c3ea3744",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVkdLbnUxMkNySGI3c20yY3F5ajIxdnRnTW5ZYWhkT1lwQ3BPQ2lwUERvd0xhRG5EdDJ0VjhkNnVlM1RSOW14M2tlX2JqN01RcUI4d20zbnl1WGIzVHJHUUlsTmcwNUJpdS1tVURMU09OR2ktUEd0a1g0UUU5Z1ZIRFhaczVGdmMyck9oNGNPdlg5Ykda0gGaAUFVX3lxTFBUWld6OGFMREhobHVtOXhvblNYZkFKLUZWRHhsSXdqb29BNk9IXzJLUUNqbjdhOUxXQzc3UW9zOWtXNmFYWnJGc0hKMDZtcng2UkpqWGUxTE1KM0EwcW15Z1NKdERCQU0ybWpEWUZZSEZrS1lEa2JjdV9wdlB0SjNtaXVsUkVqMi1RMV9VMzZjNzlKNlBlOGZrUlE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T20:15:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "CMC Markets Canada Removes a Recurring Cost from Leveraged Share Trading"
     }
   ],
   "ff_cache": {
@@ -2722,6 +2722,7 @@
     "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
     "d21bd315d0b11286527320f2": "2026-12-02T12:45:26.246521+00:00",
     "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
+    "d2dba8dddabfeee44dea4193": "2026-12-03T02:15:30.207801+00:00",
     "d2fe8716f2bb20c33631d436": "2026-11-30T19:45:26.639643+00:00",
     "d3c50412ed53d4cf1933acc4": "2026-12-01T04:30:33.570066+00:00",
     "d59b5edd1f65c85aba7f219d": "2026-11-30T17:00:44.129248+00:00",
@@ -2992,6 +2993,7 @@
     "4c9a2cf7f96e386c": "2026-11-28T08:16:46.503039+00:00",
     "4d5c970367ec161a": "2026-11-27T17:04:10.924535+00:00",
     "4e2aa83a330dbc56": "2026-11-27T17:04:10.924535+00:00",
+    "4e99c84316816148": "2026-12-03T02:15:30.207801+00:00",
     "4eebfdff3754a3ff": "2026-11-30T10:30:38.109947+00:00",
     "4f571164849b4ed8": "2026-12-02T09:30:35.327972+00:00",
     "4ffbcf9b8790f1f8": "2026-11-30T06:00:39.322489+00:00",
