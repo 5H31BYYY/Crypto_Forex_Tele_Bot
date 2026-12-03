@@ -642,6 +642,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "26e08f83e29945e8d186ab7f",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVctTXZ4WVMwNXcwcUNEdUFiZlFkRExMaTBFWXNQNmMyanRhY1NpVVdtMC1GcDdpaGZxQ015UGpuVTZEODVqRnpSUnpuQWhFUkZjQU5tQnNJc19aSWF2eWFlU2EzV3JuaGUydHdDMWR3SHdsX3Nia2tLR2xwV3UzcnBMQ29PclZCWW1oNkQxd08zRy16VWVtLUJxUGhfT3BqZ3o3aGczV0o4c1RKZEhLb1l3aUp3NlRVWVJQZ2N3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T10:47:44+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Gucci owner Kering enters Chinese pure gold jewellery market"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a50957d175dd0a9738644925",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3lvLXJURng2VS0xU1dTUHlFMFJsUmJjT1NETmpCM2EtOFdDV2xiVnl1c0FYay0ySlg0SEtES1h0b3dYZWRUMEZxbnRXcEdKdHJiaWQ0NDNBRERSbnVYZjV3RmMwNzUyT00zVDJNQ3lQOFNKRjROd3FnY29USkZ6dURha0hpYXFZdWxYTzZoX0llbEoz0gGaAUFVX3lxTE1iMGI5Q2tLeG5uaFI5blFuMkJyUHBxcmN5N2kzY3pUNzRTcjRYS3R5ak5oR2ZXbUd1bzdQMVMwMUEtV2RSLTVIZEVjdmdhWWlVT01Da2V1TnFteDNPNnQ1cDZibEU1R2tSbjhteUFvYXVsZ1dNeEFxUzdPdi1NRmtfQWRPdDBOMUM4aTlKQTRSWFhJZVc1V3NhU2c?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "ECB omits 2029 launch date for digital euro as talks hit snag"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c95a5116680c7174877468e4",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOC0tRUJwd0Frenh0VkxTQWRJa29tSm1EZzZ6TllqU0VJeHU4OHM1aUo2X3BVNnNCbFJ4NGVIZ2dRWDMyMXdmcHhsOXNxRWdmTi1KYWN0c2NET3pIVDg5cTdHUUZJSGlZOFVUcmRYSHlKQkZ1TDBFTlN0X2F0TjkzTEhodURfekZH?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T11:03:18+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Mapping the Market: Gasoline could be headed lower still"
     }
   ],
   "ff_cache": {
@@ -3046,6 +3046,7 @@
     "2561f9d302fc696f4fab5581": "2026-11-29T20:15:27.000238+00:00",
     "267c040e0e0bd7d2d2018d72": "2026-12-03T10:15:30.239394+00:00",
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
+    "26e08f83e29945e8d186ab7f": "2026-12-03T17:00:51.443112+00:00",
     "2729fae7cc06663cf883ade3": "2026-12-01T04:00:41.423309+00:00",
     "277f8585986e11ca3e1d408c": "2026-12-01T12:15:29.540372+00:00",
     "27a40558b3caa3bcfae25da3": "2026-12-03T07:00:50.815883+00:00",
@@ -4185,6 +4186,7 @@
     "d6377249238b547f": "2026-11-29T17:30:35.416717+00:00",
     "d639deb9a6b1ff0a": "2026-12-03T09:00:40.963118+00:00",
     "d68d3a50f4709e0e": "2026-12-01T14:00:41.815989+00:00",
+    "d73edf6ba96c6248": "2026-12-03T17:00:51.443112+00:00",
     "d786312b29ea54d8": "2026-12-03T04:30:35.084953+00:00",
     "d7a7a869a27547b0": "2026-11-30T12:45:31.672051+00:00",
     "d87438f1a6673c26": "2026-12-03T15:00:45.344309+00:00",
