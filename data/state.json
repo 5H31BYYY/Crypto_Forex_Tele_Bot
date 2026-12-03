@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "5bc20e25cf434fe065d5b2dd",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "previous": "",
+      "published_at": "2026-12-03T17:56:30+00:00",
+      "source": "The Block",
+      "summary": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "fdee0e81212ae7492b5468a5",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "previous": "",
+      "published_at": "2026-12-03T17:50:49+00:00",
+      "source": "The Block",
+      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -701,6 +727,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "EUR/USD Hits Fresh Lows as Selling Momentum Challenges Recovery Hopes"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "07eb4ccef9d49e7b19b3e86c",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0RQQ2VGNVBZaXJKbnA0TU5iYXlmNDZmaUdxZFNwdkNzYVJYeDZqbzg0ZG4zM1BqM1pMdkFhMEFKeHhDRThjV0swVFFCcWNmZVhNcFl3dWZsR3hVZS1zTFp6SVF6dm9oU01SaE5pdjdQZ3hYSTdsUVZhUXZMRy1NeEtfX1NIVkVhbEJSWWhjYmxUQWlMbDFnNVJSaVZ1UHB6MkRv?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T10:55:33+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Bank of England allocates record £154.230 billion in weekly repo"
     },
     {
       "category": "forex",
@@ -2560,45 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Fed to raise interest rates this month and again early next year"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d21bd315d0b11286527320f2",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "previous": "",
-      "published_at": "2026-12-02T12:33:53+00:00",
-      "source": "CoinDesk",
-      "summary": "Your day-ahead look for Dec. 2, 2026",
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "852a6144a3563fb7d1cd214f",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTk5NLV9hR3ExTi1pLWx6WkJhT3JWWnlCLUtUdEZBcjdRdVRJSXRYVC1WZ2d4UlpQMEFUSXd6dURxcVZydTFUUTl2bS1VcGt1dUhneGFLSllXeHN5T01jU3lRRlZULW9ZWEp3QU54T1dBa0txZmNjVG1RdlQ0dHdiY2VJajRNLXJ2RlUwTHZDd1ZZVDNWSldHUjlQalNVTEd5R1FGbDVKRkxIMVXSAbABQVVfeXFMT3FVdEJhdVMycTh6NHlpS2Z0T0l2T1loeDJYWGFqMlNkT3RoM3ZuMlRhWUJWcWh5aVJKNTFubnc5M0IySUtUYW9tWWhZd0RNMXB1ZEVxZnBBQ2U0TF9GaEVwTjU2X3pyNFJQOUxnWmI3cHQtUXRzR2x0MUxHSEVuRHRZOW5rRnRTMWhYNk5wRjFUS1B5NGppNHdTRmZKVXFUclpieXZRQ0VxQy1lazhJbWg?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T12:31:06+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Milquetoast Verbal Intervention Emboldens the Market, which Tested JPY161.50."
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "287c320a80edca12a00d040a",
-      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-      "previous": "",
-      "published_at": "2026-12-02T12:09:21+00:00",
-      "source": "CoinDesk",
-      "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
-      "title": "Russia's top stock exchange logs only 50 crypto trades on day one"
     }
   ],
   "ff_cache": {
@@ -2957,6 +2957,7 @@
     "06d3783eaa541c0b2de27f0c": "2026-11-30T13:15:25.771455+00:00",
     "076d1c629a87e19e00294d00": "2026-12-01T10:15:28.825794+00:00",
     "0798a0b5718f21cc7d3c1ffa": "2026-12-02T07:45:31.429668+00:00",
+    "07eb4ccef9d49e7b19b3e86c": "2026-12-03T18:00:42.910670+00:00",
     "09242485d7de4b6a0a0b7ffb": "2026-12-01T13:00:54.364528+00:00",
     "0972e0bc5f3aaaffddde1793": "2026-11-30T13:15:25.771455+00:00",
     "099555db6b6ebfc2e5fbb7d4": "2026-11-28T08:16:46.503039+00:00",
@@ -3198,6 +3199,7 @@
     "5b344ddec33b1e8c8f73c414": "2026-11-27T17:04:10.924535+00:00",
     "5b622353e1ff2286c3ea3744": "2026-12-01T21:30:37.635129+00:00",
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
+    "5bc20e25cf434fe065d5b2dd": "2026-12-03T18:00:42.910670+00:00",
     "5c18130b7b5ed3dcd494b595": "2026-12-03T08:45:29.127754+00:00",
     "5c41855982b58cf62008cd24": "2026-11-27T17:04:10.924535+00:00",
     "5c84f38649099158f3cf6fbd": "2026-12-03T17:45:27.174747+00:00",
@@ -3625,6 +3627,7 @@
     "fc7d43c0646d009b576a0b94": "2026-12-01T05:15:39.655811+00:00",
     "fcb055ebb56cf572ef903779": "2026-12-01T00:45:27.666272+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
+    "fdee0e81212ae7492b5468a5": "2026-12-03T18:00:42.910670+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
     "ff58916a993cb8d8143708a2": "2026-11-30T21:30:46.429741+00:00",
     "ffa782e756c4200dab129ca2": "2026-11-30T23:30:47.688764+00:00",
@@ -4205,6 +4208,7 @@
     "d8a4f215d2081a2a": "2026-12-02T20:00:41.243772+00:00",
     "d908b17dacb49a17": "2026-12-01T12:45:29.496293+00:00",
     "d999199f976ed28b": "2026-12-02T17:15:27.336869+00:00",
+    "d9d46283d1b71dae": "2026-12-03T18:00:42.910670+00:00",
     "da6e5f90d48cdd46": "2026-11-29T13:30:36.601691+00:00",
     "dace42d0ec6b379c": "2026-11-30T19:30:35.864299+00:00",
     "db353c6bfc5e55a1": "2026-11-30T09:00:44.759638+00:00",
@@ -4232,6 +4236,7 @@
     "e23c05e460bc40b4": "2026-11-30T14:30:36.603290+00:00",
     "e26de057482ee565": "2026-12-02T04:45:30.235124+00:00",
     "e2cad52c96d0223f": "2026-11-27T17:04:10.924535+00:00",
+    "e3729565ecf81968": "2026-12-03T18:00:42.910670+00:00",
     "e3d2ab08bcc43f3f": "2026-12-02T14:45:28.247547+00:00",
     "e50dc06be006ca02": "2026-11-27T17:04:10.924535+00:00",
     "e532f9ec945d07f1": "2026-11-30T16:45:27.618600+00:00",
@@ -4263,6 +4268,7 @@
     "eeecc2946de1fbf4": "2026-12-02T07:00:40.620868+00:00",
     "ef03248add85687e": "2026-11-30T10:30:38.109947+00:00",
     "ef1ea69afd0c32a6": "2026-12-01T06:30:36.011740+00:00",
+    "ef527e916b9edc91": "2026-12-03T18:00:42.910670+00:00",
     "f00fad44200e6b5e": "2026-11-28T15:30:39.472443+00:00",
     "f0539ab53b1ea907": "2026-12-02T14:00:42.152662+00:00",
     "f05bd953826c9412": "2026-11-30T20:30:34.293920+00:00",
