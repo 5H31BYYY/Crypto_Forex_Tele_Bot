@@ -18,6 +18,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "4a503459ec828be39dd805b5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T01:44:00+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "1789b399473a2c40419a0bc8",
       "link": "https://www.investing.com/news/economic-indicators/australia-trade-balance-falls-more-than-expected-in-oct-5062988",
       "previous": "",
@@ -1897,32 +1910,6 @@
       "source": "The Block",
       "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
       "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ea861680380a111460f41a03",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFIzaVJLUVhLYi1hTmhla0tOeXJ3YldVU254OF9ZLU43MVN1bmJTcDB6NU5yZGJjZnRaU0REMWRXRzZPeFN2SUxFWTVTMDVMaDQ5enpiWjg5QllGV2xKenBuVnE3VjBKNDQ5TXRWQzFyaGVJZGZiZjdkWGEydlBTcm13NHMtV25zT0hSenZCTkhIZjNzOWpFWk1jTy0tZGJOV1hB?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T20:26:28+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Vatican condemns Israeli settler attacks on West Bank churches"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b64dd3ed9eab1f4a65540251",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDEzdGF2X2llb3NXbGJLTXlxcTZ6VDhQRzBQSEVUXzdtVEVYZm1NREUxd3BCUEdRVXpWeHRGMU5qUHd5bG1zZ2VTMXpzQ2UzSko4OVA0d0szVDIyZ2F6Rkgtako4dFBqTW1iTjc1Y0cwUmZUdEQ1SDc5VC0zS1RTRWRDRDdwdnJZZ3F5WjRvQllkUVpWWFFzcTFlME5pV0N1d0UzZThuUGp5Rmk1b3E2X1YyQW04WXJlZF93?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T20:24:26+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Venezuela's oil exports down in November to 9-month low, shipping data says"
     }
   ],
   "ff_cache": {
@@ -2253,7 +2240,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T01:15:31.512226+00:00"
+    "fetched_at": "2026-12-03T02:30:36.808764+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2431,6 +2418,7 @@
     "47b2ec7ac54b5007a457a1ea": "2026-11-30T20:45:25.265225+00:00",
     "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
+    "4a503459ec828be39dd805b5": "2026-12-03T02:30:36.808764+00:00",
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4b6d553e9bbb928a270b1ef3": "2026-12-02T21:30:35.646530+00:00",
@@ -3316,6 +3304,7 @@
     "e532f9ec945d07f1": "2026-11-30T16:45:27.618600+00:00",
     "e62624a28f5752bd": "2026-11-30T08:30:34.181514+00:00",
     "e6a466a39ba551d8": "2026-12-02T15:44:12.056719+00:00",
+    "e6aee379cafb62c8": "2026-12-03T02:30:36.808764+00:00",
     "e738410769c2d36b": "2026-11-30T13:15:25.771455+00:00",
     "e7820a37b68d08cb": "2026-11-28T16:15:26.084831+00:00",
     "e7c21db40418fcbe": "2026-12-01T19:15:30.871091+00:00",
