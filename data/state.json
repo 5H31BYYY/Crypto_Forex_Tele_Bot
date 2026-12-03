@@ -70,6 +70,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a097e8985cc470d15b804bb8",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkdMWnhhWXZlZk1tZ1RvQXBwOGptcjZnTUQ1UTJXcHViM2ZxZXhlSEF0cGV3NjFpeW5fWmt4LTg5Und1bkNnZHF3M09RMlItZFdFSkVqOFJMLVdYWE5LSXFNNFFoMDBBOWJtdmJnZTdLNHNzS1NwUklsSnczRWIweERTdU1scUpNdFN3REMwZDBnUVZRWGfSAZsBQVVfeXFMTldOb0YxXzQwMWV4MDF1YnlycUlvc1ZSUVBNcjJxRTducU9yUl84WGh6V2oteUNjUE1ZejRNa01sRkNZeTFPTmVwcks4Zi1Sc3h5WjRiSmRxcTdJTW9Sd3V6M2hqZzV3ZWJCQzJQUks2bzY2T3FyRy14NVVmNXlhNHc3S2t6b0FreEVvNERvSVQ5RmNQZ2NIOVJUcTg?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T17:45:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Gold Breaks Out as Quantum Fears Overtake Bitcoin"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c309071bf2d3b9fab07d8744",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Japan Finance Minister Katayama, US Treasury Secretary Bessent To Meet Online Dec 3 - TV Asahi"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2e915b194e43c387bf6b4631",
-      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-      "previous": "",
-      "published_at": "2026-12-02T13:09:40+00:00",
-      "source": "CoinDesk",
-      "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
-      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise"
     }
   ],
   "ff_cache": {
@@ -3374,6 +3374,7 @@
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
     "a0554b97278cb05ca265ef66": "2026-11-30T17:00:44.129248+00:00",
+    "a097e8985cc470d15b804bb8": "2026-12-03T19:00:49.081433+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
     "a1f6ddf1871063992e69eda3": "2026-12-01T11:45:25.961786+00:00",
@@ -3908,6 +3909,7 @@
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
     "65bd6bd3336deea7": "2026-11-30T18:00:49.125837+00:00",
     "65beac1957bb2843": "2026-12-01T18:00:42.134692+00:00",
+    "663a8eeb5d35aa0c": "2026-12-03T19:00:49.081433+00:00",
     "666b103b262e46b3": "2026-11-30T05:15:26.262185+00:00",
     "66fe3f30117a812e": "2026-12-01T15:15:30.274730+00:00",
     "67040cad0d25500c": "2026-12-01T12:15:29.540372+00:00",
