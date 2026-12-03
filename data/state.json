@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "186a256f4bde0e8cf8a152f2",
+      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "previous": "",
+      "published_at": "2026-12-03T10:27:34+00:00",
+      "source": "CoinDesk",
+      "summary": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "baf6fae243808a577c8d328b",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmlhTmJZZWFsN21IcnhIcTNuQnYzTHJaT1djSndUWVB3N1p3T3pmNEdRVjFhd0VhQ1lFenlWdFhnMk5rdzR3cGhCRGF4WmtGVDctd0tnaHRUVVp4NS1tYVA4V2hhQ0ItdzhoU1AwQ0F6Mm5ESm5pUEVhZXd6OExRTmRyQzhsazZoUzhXY0pmYU5qTGpvd0hhTHJsU01QQzl3VXFOSGJmaDBqc25iVXBMM19ha3k4VE1L?oc=5",
       "previous": "",
@@ -12,6 +25,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4ce63137883af225afc55c80",
+      "link": "https://www.investing.com/news/economic-indicators/euro-zone-business-growth-tops-forecasts-in-november-on-german-strength-5063782",
+      "previous": "",
+      "published_at": "2026-12-03T10:06:35+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Euro zone business growth tops forecasts in November on German strength"
     },
     {
       "category": "crypto",
@@ -51,6 +77,19 @@
       "source": "CoinDesk",
       "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
       "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "aae87f826b29a90b61e9f54b",
+      "link": "https://www.investing.com/news/economic-indicators/uk-services-growth-beats-forecasts-despite-accelerating-job-cuts-5063772",
+      "previous": "",
+      "published_at": "2026-12-03T09:57:32+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "UK services growth beats forecasts despite accelerating job cuts"
     },
     {
       "category": "crypto",
@@ -2261,19 +2300,6 @@
       "source": "CoinDesk",
       "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
       "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d7fc27d282901ec05a472c5d",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2JHZzZSb2h0ZWRiQW1rQnhHR1l0ZFFOS0RGX3VPRFJGSXRDSnZPbElyNllfOXV2NkdDU2htVjBGdlNQQUsyNFY5SUFGT0Q0Z3pzTFpld2QwNjNfRGJxczZqOXEzYnVIcGpxV2FaNDhkZmxsekNzMVR1S21qSE8wSnNFVW9OOE1t0gGOAUFVX3lxTE9VVFhpQ29yVGtRNHJYakhscmx4UDYzU3FITmRERzdkMTloX3RDaE1obXVkTUdZN2tHN1VGWTVaNF9USzhWQ0dWQjloSU0yck91TmZYei1TR2otLXBGWE9EMlpLSjIwaTJ3RG5POVZabllBTEppRzM4VGExMXpCZVVQaHczZU5HYXIxb3d4dnc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T04:28:58+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "ECB's Kocher Says Rate Hike Needed If No Outlook Change"
     }
   ],
   "ff_cache": {
@@ -2604,7 +2630,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T09:30:38.780342+00:00"
+    "fetched_at": "2026-12-03T10:30:41.608086+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2672,6 +2698,7 @@
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
     "1789b399473a2c40419a0bc8": "2026-12-03T01:00:41.724486+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
+    "186a256f4bde0e8cf8a152f2": "2026-12-03T10:30:41.608086+00:00",
     "1876543d88cecd4e67427f90": "2026-12-03T04:45:26.794124+00:00",
     "18b01dc28018140335f0882a": "2026-12-02T05:30:38.627162+00:00",
     "18cef2114bd3a8c1b37047d6": "2026-12-01T19:00:40.130951+00:00",
@@ -2804,6 +2831,7 @@
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
     "4b58ef266083b03128b5c7bb": "2026-12-01T11:15:28.908281+00:00",
     "4b6d553e9bbb928a270b1ef3": "2026-12-02T21:30:35.646530+00:00",
+    "4ce63137883af225afc55c80": "2026-12-03T10:30:41.608086+00:00",
     "4ced508b7f40215583d43b92": "2026-11-28T12:18:37.946202+00:00",
     "4d7287fa784782eb3a5a5a3f": "2026-12-02T18:15:31.157289+00:00",
     "4d8520cb3d9569f1ca8bd558": "2026-12-02T22:30:45.389787+00:00",
@@ -3019,6 +3047,7 @@
     "aa3ceb434f2a4acaccd69a96": "2026-12-01T19:15:30.871091+00:00",
     "aa47bbf248593e1bea63d725": "2026-11-28T19:15:34.271835+00:00",
     "aa65f949d238bb9b9a783c2b": "2026-11-30T09:30:39.824061+00:00",
+    "aae87f826b29a90b61e9f54b": "2026-12-03T10:30:41.608086+00:00",
     "ab6a627817d69d2847d687f0": "2026-11-27T17:04:10.924535+00:00",
     "abb4380eec3f01e5d1795749": "2026-12-02T05:30:38.627162+00:00",
     "abb80691400fc7717c08fd87": "2026-12-02T09:30:35.327972+00:00",
@@ -3264,6 +3293,7 @@
     "0aef1e47b99b9e68": "2026-12-01T15:45:28.388697+00:00",
     "0bd8e5f144aadd44": "2026-11-30T15:30:37.673964+00:00",
     "0be352fa8bd44bc0": "2026-12-01T08:45:29.862645+00:00",
+    "0c3baaead2833836": "2026-12-03T10:30:41.608086+00:00",
     "0c7595aa1b19d40d": "2026-11-30T19:45:26.639643+00:00",
     "0da7b7e8b85cb32e": "2026-11-28T19:15:34.271835+00:00",
     "0e860c914ad0394e": "2026-11-27T17:04:10.924535+00:00",
@@ -3582,6 +3612,7 @@
     "9511c08f4c459b1c": "2026-12-01T10:00:41.192693+00:00",
     "95a13880e99ec1b6": "2026-12-01T05:00:40.769622+00:00",
     "9637a3fa7665a2af": "2026-11-28T08:16:46.503039+00:00",
+    "966093ab7c8cb441": "2026-12-03T10:30:41.608086+00:00",
     "96af9d1c8ea553de": "2026-11-27T17:04:10.924535+00:00",
     "96d907d215933015": "2026-11-27T17:04:10.924535+00:00",
     "96f26b07b99ceece": "2026-11-27T17:04:10.924535+00:00",
@@ -3634,6 +3665,7 @@
     "a7c4cfe060664e2a": "2026-12-03T10:15:30.239394+00:00",
     "a9039654043f14ce": "2026-12-02T08:15:29.351578+00:00",
     "a941e6bcaa7cdfb8": "2026-12-01T04:30:33.570066+00:00",
+    "a9a7f8666083da4a": "2026-12-03T10:30:41.608086+00:00",
     "a9c80947c7d7c68a": "2026-12-02T00:30:37.781689+00:00",
     "aa46b1fb60b41da6": "2026-12-01T15:00:46.154528+00:00",
     "aa57d505039302ca": "2026-11-28T12:30:12.941285+00:00",
