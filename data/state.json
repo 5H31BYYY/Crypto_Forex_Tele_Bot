@@ -1617,6 +1617,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "5c84f38649099158f3cf6fbd",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUd3b0dlR2pKQVA5WEFnRHlHNFA0UXp4cF9BS3Rxc0RRM2Nub283bHdNRTUzWHJMeEVFRkhPblJJSnlpWlhkTFFfMnlldWZMRDNETkhhMHVycGlRZ08teVhxeWR2WWFsQ21lSkVVeU8teEUtelc5ZWZzdHlUT3RqSGJYZXY2M2VWTnYtZjlhaEVxdVhCYkFRN2Y1WWF1SnVXdnA5VFlFS1BIc3RnbHBv?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T22:37:25+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Continental signs production agreement for oil block in Venezuela"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "f26c362e9621aa667f9f7a4a",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnZJeUpXaklRTkxqUFI1cGxOb2lZSGhQcVBZRTJkME9TWXpHeDFTTnluNElJd2d1MmU0MjRRd09kTDAyN3dMSlFxeWpmZXRHcnV4SVFPRTNpYThhR04yZmROMnRYSVh1c29ZN2MtX2Z4VjVjeV9XN1lpVFRJNTYtX0V3MXB6NDJld0htNWtkSXZEWHRu0gGaAUFVX3lxTFBKQ2pyXzFyNGRPbGdUbkxsTElDRHRZNHpLbzdicUc0akRlYWI1YWNyNTBGc045ZmhBNWQ4Y0FrXzlNMzdUQV83LTQtZzJtRm5sSTFqU0hpdU9HUkYyZGdqVkJHalJiUGszenFYcHZOeUtrOWtJZElMT1l4eXRqOWRwVE8zX2RmV1hHczdIOHBfUGwwUVZwNm1vVFE?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "CoinDesk",
       "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
       "title": "Russia's top stock exchange logs only 50 crypto trades on day one"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d1b9c206a8b19c9184c6ac07",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnROREg2WS16UjNRZUV3bDRJNzNtQVRrZGlIZzNFaFJZbVF0Y19zaDZOa2YtQTMxOHVFTEloUE1sbUM1b3FnVlFNcm5RcFdtWFNoYjdvUlpGTFNHcm9vR3B4NnZRTmVXSXhJU1VCWTlWTjVmYmE5S3ZoTk8tRWtTVzA4eFlkMzB5S0JFcl9ON0hTUkNOVWhBbXlQWFNnUDVQQ3dfaHN5YVA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T12:08:02+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Commodity stocks push FTSE 100 to two-week high, Berkeley slumps"
     }
   ],
   "ff_cache": {
@@ -3200,6 +3200,7 @@
     "5b9f267decd07a6739b1b7ad": "2026-11-27T17:04:10.924535+00:00",
     "5c18130b7b5ed3dcd494b595": "2026-12-03T08:45:29.127754+00:00",
     "5c41855982b58cf62008cd24": "2026-11-27T17:04:10.924535+00:00",
+    "5c84f38649099158f3cf6fbd": "2026-12-03T17:45:27.174747+00:00",
     "5c9e173bf93b301924e39112": "2026-11-27T17:04:10.924535+00:00",
     "5ce57f35d292a9fcc14a12a3": "2026-11-30T09:45:29.178714+00:00",
     "5d0e6df98ac8b93aaeb30205": "2026-11-29T04:15:30.864474+00:00",
@@ -4252,6 +4253,7 @@
     "ebac52b7a9e02a07": "2026-11-28T12:30:12.941285+00:00",
     "ec29c8eb39606afa": "2026-11-30T20:00:43.020795+00:00",
     "ec53259d879e1659": "2026-12-02T14:00:42.152662+00:00",
+    "ec7af2c42bfb5a25": "2026-12-03T17:45:27.174747+00:00",
     "ecb23eb487937f95": "2026-11-30T10:00:41.644786+00:00",
     "ed07b9328d4d71d6": "2026-12-02T12:45:26.246521+00:00",
     "eda211e2ca8df827": "2026-12-02T02:45:29.535241+00:00",
