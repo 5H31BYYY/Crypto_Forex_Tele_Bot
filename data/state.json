@@ -963,6 +963,19 @@
       "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9f5b3b754d68395b34049d01",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHlUTjducHJmRDJ1WGdFQ0kwYWNvNTg4cmZlU3hFR1lYb2ZadXJYcW1XSGlSbW5uNFo4SVYzOHFWdmFwQWNEcGw1SnVxM24zVU5GZ25PeWladkszT2xUd19OYThBb0k5MjlacTZnMkUxeDdsMVFUUE9BNFFxN2RBSHZHNDFUQXloMzlvSjF4a0tfNGZpZWQweXNidTNCSGw4WnNIWWU1Qk5hUnVyUlE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-02T11:35:29+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "China confident in achieving 2026 economic targets, premier says"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1897,45 +1910,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "CMC Markets Canada Removes a Recurring Cost from Leveraged Share Trading"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "53bf3b2bdf1124db40e8eac1",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-      "previous": "",
-      "published_at": "2026-12-01T19:38:00+00:00",
-      "source": "The Block",
-      "summary": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
-      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1386d27d48e566c1052e5418",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEF0NmNQcFNXNHVkcjRVQVlSVm01T2pYR2F6ZElkaVFEYVdieWNCdkJVYTFkaFJYMFRzSEVtUzBMX3R0Smx3bHpFTjdHWmFRTjc0ZUNhUV95ZzItbzNOT0FVbUNoclNhSTlQYUlKTzNETGZmMG5NU0xmcUhIcUtqRHhvcndCcURDWm5La2luT1lsZmswdkRyMGc4RUpvOF9uVUpr?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T19:34:00+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Jamaica is preparing new stablecoin 'off-ramp' law"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "93898810300227db39218e55",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWJBZHdWZks5dXQtY05fRVJscHFPbDNDTm1JV3pDM3FleEM5ZVN6eDUwVzRUSEdnTVZyaHJGX01mQVIyREtlYjFacjhCTjVRV3Z0U0p3OE5MMFNnRzV4ZlFIanpvM3VMZnJ4dHM2bkVMZnpqTUJlYkJOUFNmallsN09JeTdmZWRRZU1xQlp1VHVZQ0Rua2llU9IBngFBVV95cUxQVm9TWHNYSk9yV3VOZmQtNHpCeVRWTlVFYU9xMndJaE9qLW03UmQtUmp2R2h5UjNqeUdYeEo4bkIwaG9fdlZyaE5rS2FqTXlSbWhUVWwwY3lHSWdOc1c2ekduZFJFR0U2aGRuMzFzVEl4RkJlaXB5WWcwVXZmREJIQ00zX2VramRwRHN4WGlxQ1pORUdxWXNOaVItNnRtdw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-01T19:32:43+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Australian Dollar Outlook: Bullock, GDP and NFP Raise the Stakes for AUD/USD"
     }
   ],
   "ff_cache": {
@@ -2621,6 +2595,7 @@
     "9ed9140d32bafa712d0735af": "2026-12-02T00:00:53.302846+00:00",
     "9f11588bba2b1486d8b8123b": "2026-11-30T13:00:47.675671+00:00",
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
+    "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
     "a0554b97278cb05ca265ef66": "2026-11-30T17:00:44.129248+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
@@ -3098,6 +3073,7 @@
     "7bd87bc6fffa267b": "2026-12-01T15:00:46.154528+00:00",
     "7c0d1161a9234162": "2026-11-27T17:04:10.924535+00:00",
     "7c16b91b76d93df6": "2026-12-01T16:30:35.201975+00:00",
+    "7dbdeb509cb9d116": "2026-12-03T01:45:30.925804+00:00",
     "7de494c274ceeac9": "2026-11-27T17:04:10.924535+00:00",
     "7e1775f93efdbb25": "2026-12-02T07:00:40.620868+00:00",
     "7f032b17b5a5e1b1": "2026-11-28T12:18:37.946202+00:00",
