@@ -109,6 +109,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "e3358c5978a0cc1b578b3310",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW0wdGVGNUM0YWpXNk5PNmNscEVZVW1hMFhEbVNUd2NjYXY3Vl9Hbm1zRjcxb3JjMWFhWF9COWhFZ1lsSEdxeEExSnlEUzRFRGxqWnNjX0Q0ZUdHZENkclFQVmgxQ3BPb3ZQTHlseEdRb1Ztank4NkJwYzkwTEpSYmFsX2JsMDRtZEtSdm53dFp1OHVuc3VqdzBOUmJMcG_SAaQBQVVfeXFMT3hId1QtTWhOZ1JNcTBNSlluV2h2RFFGRjBCOUhDM1pxdGh5X3dzQTRtbExkQkF2U1pDYUhXamtkOFJuYWxWX1VDSTlXanpVbTdBNDNSLTN4YTEzRVY3aEs4RlRjZW1YQnJwUXFYVk5nZjBrNkRMeXM5RjVaMjhjaE5GNkVVV1JvLVU4WkxzMHBzVGhiZDMtNW92MTYxRnc0UW1NR3I?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T08:45:47+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "The USD/JPY currency pair experiences a decline, reversing its gains with a 0.1% drop to 160.67, reaching a day low at 160.59."
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "5c18130b7b5ed3dcd494b595",
       "link": "https://www.investing.com/news/economic-indicators/spanish-services-growth-slowed-sharply-ahead-of-election-pmi-shows-5063580",
       "previous": "",
@@ -2422,7 +2435,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T08:15:28.953741+00:00"
+    "fetched_at": "2026-12-03T09:30:38.780342+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -2973,6 +2986,7 @@
     "e29b4348e28d83a048ba0cd2": "2026-12-01T09:15:27.649441+00:00",
     "e2beec851e5c1816add8a744": "2026-11-30T15:00:53.296621+00:00",
     "e3172f530a215bf2ace29571": "2026-11-30T23:45:26.572343+00:00",
+    "e3358c5978a0cc1b578b3310": "2026-12-03T09:30:38.780342+00:00",
     "e394b502e6435ff1e467aba4": "2026-12-01T12:45:29.496293+00:00",
     "e3db0f73464b86793ac64688": "2026-11-30T08:00:41.126944+00:00",
     "e4ea70bea1f9252296b85232": "2026-11-30T01:45:26.141928+00:00",
@@ -3072,6 +3086,7 @@
     "0da7b7e8b85cb32e": "2026-11-28T19:15:34.271835+00:00",
     "0e860c914ad0394e": "2026-11-27T17:04:10.924535+00:00",
     "0ecae7021a8fbdf5": "2026-12-03T04:00:39.091013+00:00",
+    "0f89792cdd395654": "2026-12-03T09:30:38.780342+00:00",
     "0fb13f8b30519ba3": "2026-11-30T13:15:25.771455+00:00",
     "101d5e4c959ffdec": "2026-12-03T09:00:40.963118+00:00",
     "10482062d407ea0a": "2026-11-29T06:45:27.654750+00:00",
