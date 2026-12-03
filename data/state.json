@@ -57,6 +57,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "5f745a75d46a0c0da647f75d",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVdsLTU2eVl2QzFPNGMwaUpiT1R4emZlZzZrMGNSbUZCMTRrVzV3VEZHeTcweTRzTC1QQ0NKWmJZdjlOV182SjU4X0FFWmpBendpY1U5OVZXTWFubzE1c1hiMmhwYnpfMnNybVpvSjVFbUIycGRMNkRzQ3F4MXNTRlo2cTVQTk90TG5XTkgtYzJmMmdCMmx1VENEV2JXeFAx0gGmAUFVX3lxTE1LeUZ6SVdfcjdQT0RuWVFUR2sycTkzdFI5X1pUMW9rRmxTTWlZRnNTOHVQV1ZULWo5clRzZUo5WFZVTno4Z0ZSb3V4dkpZWTdGdHR1TXdUc2Z5d1pHYkxWdXRjdGRKd1dWZFRYY3VXakRnRDd0ODBIVXM2Q3hBWU9Pd1EzWWlDUDAwRXBFdzZMT2VGZ2ExdmVlTjFjU3RZejdoSlpsOXc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T16:10:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Donald Trump’s Gold-Filled Oval Office Makeover Comes With an 8-Figure Price Tag"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "4098edf0b1a587eb37e04fae",
       "link": "https://www.investing.com/news/economic-indicators/venezuela-puts-quake-recovery-bill-at-2195-billion-un-says-5065038",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Commodity stocks push FTSE 100 to two-week high, Berkeley slumps"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c2c2e4610bb146328beba56c",
-      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-      "previous": "",
-      "published_at": "2026-12-02T11:45:51+00:00",
-      "source": "CoinDesk",
-      "summary": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
-      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-03T16:30:49.675253+00:00"
+    "fetched_at": "2026-12-03T17:32:26.180067+00:00"
   },
   "last_digest_date": "2026-12-03",
   "seen_ids": {
@@ -3208,6 +3208,7 @@
     "5d66980d5d935dbb3eee3643": "2026-11-27T17:04:10.924535+00:00",
     "5e027efc877afe70e755ec6f": "2026-12-01T16:15:28.777623+00:00",
     "5ef943f1e1a5f203ca3e5b57": "2026-12-03T04:30:35.084953+00:00",
+    "5f745a75d46a0c0da647f75d": "2026-12-03T17:32:26.180067+00:00",
     "60d6b160106c6080b73a05e7": "2026-12-02T12:45:26.246521+00:00",
     "6112593d545c83184fb441e4": "2026-12-01T02:45:28.754829+00:00",
     "62316be2044e970dc95be57e": "2026-12-01T17:30:35.485332+00:00",
@@ -3971,6 +3972,7 @@
     "880d61d3704bfea9": "2026-11-30T23:45:26.572343+00:00",
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
     "88f767048f221b7b": "2026-12-03T09:15:28.449822+00:00",
+    "892a9cdfb2754ba0": "2026-12-03T17:32:26.180067+00:00",
     "8940498a5d4770cc": "2026-12-01T16:45:28.212371+00:00",
     "89df8abc6e1fc831": "2026-12-03T00:15:26.279555+00:00",
     "89e03c7433bb6b2d": "2026-11-27T17:04:10.924535+00:00",
