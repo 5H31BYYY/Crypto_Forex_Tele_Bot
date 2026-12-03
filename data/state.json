@@ -1,6 +1,45 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d9093a421fe85d1a63cf386f",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaE9abm5MdkZKYjc3QmJuV2d3Y0FWZzFaZGdQeGtIOTVJYzhjWGl0VGdyRi1mUEZYNmRuaGU1dS1XSnlEbV91RnpfRzlwXzN0SFZEYzZpam1UMWZPblcxMHdrQzJERm1fcFNSWWp6TXFGc1k3eXk0NFF4UWpkVDJ4S3JGbV9KOEcz0gGOAUFVX3lxTFBHTDc4STZKTktnaFdTc0dOc0xkQUNRZjJ6ZzJJNlJpbGQwTzlKY1libl9yUEtDa0c5THp5UXJTcGF3REtOZkgwSzRMVHhfNXpuQkktbVJBMWFfTFlDQmxwN3p6VnluLXEwTXp5bGFielJfNFNYWmVsR3l6RE1TemQyZU9sRlphQ3ZoczE2VlE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T13:33:58+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "US Unemployment Insurance Weekly Claims"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "f8170d95f279c63ead746fe0",
+      "link": "https://www.investing.com/news/economic-indicators/us-initial-jobless-claims-fall-surpassing-expectations-93CH-5064463",
+      "previous": "",
+      "published_at": "2026-12-03T13:32:08+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "U.S. Initial Jobless Claims Fall, Surpassing Expectations"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "99f083643ec14c931c3aca71",
+      "link": "https://www.investing.com/news/economic-indicators/uk-food-price-inflation-to-accelerate-in-2027-says-industry-researcher-5064429",
+      "previous": "",
+      "published_at": "2026-12-03T13:24:58+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "UK food price inflation to accelerate in 2027, says industry researcher"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2300,19 +2339,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Spain: Unemployment fell by 4,234 people in November"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b218150d16cc8370894991be",
-      "link": "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060521",
-      "previous": "",
-      "published_at": "2026-12-02T07:40:17+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Swiss CPI drops 0.3% in November, annual inflation at 1.4%"
     }
   ],
   "ff_cache": {
@@ -3040,6 +3066,7 @@
     "98bee0d2f10967c1cc27164b": "2026-12-03T06:00:40.393872+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
     "99c15bbb4f93abb3961b4803": "2026-12-02T11:30:36.222017+00:00",
+    "99f083643ec14c931c3aca71": "2026-12-03T13:45:27.012860+00:00",
     "9a8df40838e7d4c80c303af5": "2026-12-02T11:30:36.222017+00:00",
     "9a9de89bac6556a74179f885": "2026-12-01T15:45:28.388697+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
@@ -3198,6 +3225,7 @@
     "d7f4d4cdfdb8e71601181e79": "2026-11-27T17:04:10.924535+00:00",
     "d7fc27d282901ec05a472c5d": "2026-12-02T11:45:44.064058+00:00",
     "d9024f69aa2c9143a0413cb7": "2026-12-01T09:15:27.649441+00:00",
+    "d9093a421fe85d1a63cf386f": "2026-12-03T13:45:27.012860+00:00",
     "d924825d7d60c582357a00ed": "2026-12-01T04:30:33.570066+00:00",
     "d9524d36011be613cbcd5119": "2026-12-01T15:00:46.154528+00:00",
     "d95a47ad26ea5be75c18a400": "2026-12-01T15:15:30.274730+00:00",
@@ -3281,6 +3309,7 @@
     "f7b2b3ef31e7e741dc6d365d": "2026-12-02T15:30:37.208207+00:00",
     "f7d7f5d0d2c736eb481b2a63": "2026-11-30T10:45:37.352047+00:00",
     "f80f9bab2ec4eddaf7a837a9": "2026-11-28T21:15:29.452695+00:00",
+    "f8170d95f279c63ead746fe0": "2026-12-03T13:45:27.012860+00:00",
     "f84bc141e5bcc31fef5ed78e": "2026-11-28T12:30:12.941285+00:00",
     "f8587d0e1f39b790a5d74d04": "2026-12-01T04:30:33.570066+00:00",
     "f907957be67e8eaef679c7a9": "2026-11-28T22:15:29.414309+00:00",
@@ -3516,6 +3545,7 @@
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
     "5a974bffd0283e35": "2026-12-02T18:15:31.157289+00:00",
+    "5adbfe547e04ab3f": "2026-12-03T13:45:27.012860+00:00",
     "5b0d96663d342cb1": "2026-11-30T15:15:34.198580+00:00",
     "5b3df43743e7c137": "2026-12-01T08:30:48.036722+00:00",
     "5b61490b72353124": "2026-11-30T04:00:46.015903+00:00",
@@ -3613,6 +3643,7 @@
     "8579cd7cb24cc70a": "2026-12-03T12:30:37.317521+00:00",
     "857d5efa290ba4a4": "2026-11-30T15:00:53.296621+00:00",
     "858a27663e15d7b2": "2026-11-29T22:30:35.124693+00:00",
+    "860bd23459796179": "2026-12-03T13:45:27.012860+00:00",
     "86c0a59a12f762ce": "2026-11-30T00:15:36.412687+00:00",
     "87affbcae62e9451": "2026-11-30T23:30:47.688764+00:00",
     "88003976a83f5e33": "2026-12-02T16:30:48.009893+00:00",
@@ -3633,6 +3664,7 @@
     "902b3bea1024b0f2": "2026-11-30T03:00:50.705907+00:00",
     "904131ddfa885a14": "2026-11-27T17:04:10.924535+00:00",
     "905485958ae86b1b": "2026-12-01T08:00:41.803282+00:00",
+    "90a24c84db3fe63b": "2026-12-03T13:45:27.012860+00:00",
     "91929a3f2329885e": "2026-11-30T03:00:50.705907+00:00",
     "919734e5bc9da1ef": "2026-12-01T01:30:37.851253+00:00",
     "924f963e29df6769": "2026-12-01T20:00:40.120198+00:00",
