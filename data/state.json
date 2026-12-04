@@ -53,6 +53,19 @@
       "title": "Bitcoin dips $50,000"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2fd276b1833cfa8a9626db04",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW5XVTRMVkFOX1ZtT3RYSEtvekpUdTZ5cTVwc3JRX09fS3FyTDFwN0EyYXlpajVVRXhvd2oxaTVvRHFYOE9GcjB5RWxRVUd5b0hacDVvcDRxaU5ienNvajFaaFJFQWhjS05yZkFGdnJJUlI3WTdHRUlFNndsUG1qYktYcy1oSW9oeF9wT1pIa2Jwd9IBlwFBVV95cUxOaTRkcGhsU0JPX2NJM2FFVVZsRjNrM0FpaWwtLU8wQldSdmF2dS1QRmN5Wm85dDd3RWhVZUdQSnVMLWJLbkY4N082VDlZX3BaelFyb05XZmY3SjhSRVNCNjAyYnVzOVpWUXp5N1hoRUFDMkRlT3Nzc21VejNseTdVRUJ5eDJwcUlMdWZScWUwOVZuZGlxVElv?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T17:32:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Unfinished Business: FOMC Preview December 2026"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a6fe5c3b12261a0a1ab94101",
-      "link": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
-      "previous": "",
-      "published_at": "2026-12-03T15:43:24+00:00",
-      "source": "The Block",
-      "summary": "William Blair initiated Figure at Outperform, citing its Provenance blockchain, Connect channel growth and a 40% discount to fintech peers.",
-      "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation"
     }
   ],
   "ff_cache": {
@@ -3103,6 +3103,7 @@
     "2e915b194e43c387bf6b4631": "2026-12-02T13:15:33.651076+00:00",
     "2eb0afbaec9181e88f33a775": "2026-12-01T12:30:37.256135+00:00",
     "2f97a3f234822f192ad6b9ef": "2026-12-02T03:45:27.415472+00:00",
+    "2fd276b1833cfa8a9626db04": "2026-12-04T18:45:40.800502+00:00",
     "2fde025d31fcc5803e963389": "2026-11-29T09:45:26.189080+00:00",
     "2fe5eb47ffc5abeb9ceb4227": "2026-12-01T16:30:35.201975+00:00",
     "3028f9904699d66ae7583287": "2026-12-04T10:15:28.943955+00:00",
@@ -3800,6 +3801,7 @@
     "0be352fa8bd44bc0": "2026-12-01T08:45:29.862645+00:00",
     "0c3baaead2833836": "2026-12-03T10:30:41.608086+00:00",
     "0c7595aa1b19d40d": "2026-11-30T19:45:26.639643+00:00",
+    "0d1c429cee8bd61b": "2026-12-04T18:45:40.800502+00:00",
     "0da7b7e8b85cb32e": "2026-11-28T19:15:34.271835+00:00",
     "0ecae7021a8fbdf5": "2026-12-03T04:00:39.091013+00:00",
     "0f89792cdd395654": "2026-12-03T09:30:38.780342+00:00",
