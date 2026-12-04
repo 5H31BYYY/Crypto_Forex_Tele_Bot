@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "84aa0caff9e9d0e3f603fad8",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWFxWGdEN25JVW1Dc1l5QW96ZWRZVDhFRFBHMUlheVhkQ2tsZmgwYS14Qmpha193aTFaUEFrZEw3M2d6SWNVc21FZi1zckVsVDd2NzZRempraWh1Y1p3b2JqT3BCcFBtekxfRF9kWDRmR3VLT2JHNmUtQVRxTThzekVWbDVfaWQ5dk9SVDVZQ0RmZ3didHdtSDctcHFDN21nZVpHU0dvbzdFUTdyOWlCWkl3UEltNFRDbXZNNDV3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T12:17:26+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Crypto Daily"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "30c1151b8f6da698c1b60981",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMG9sc2hsQUp6RWRvaUpjTkh6Z3MyTjZFeWVmc1d0Z3ltcDVnYTE3eWstZ0FFV1F5dUk2aXVKckd1a3ZGNzhWYUc4TTdKYmdIclpDWFJsRThCZjQ5TmsxUFNhdXVnYV9vRkZvTmJZM1JwUlZCVGxMa0RuUm10YlRNeUQzU1pDZTRXOWVudlpJT3dURFlKRGJxQUF2UXMyUzJCdzNPc3hfQ3FBYWh0Zzd2OWhfTXZmbEJ6c3VzenR3ZXBYNE1BekZPRFRBZU53eVlnckE?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "US Unemployment Insurance Weekly Claims"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "f8170d95f279c63ead746fe0",
-      "link": "https://www.investing.com/news/economic-indicators/us-initial-jobless-claims-fall-surpassing-expectations-93CH-5064463",
-      "previous": "",
-      "published_at": "2026-12-03T13:32:08+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "U.S. Initial Jobless Claims Fall, Surpassing Expectations"
     }
   ],
   "ff_cache": {
@@ -3366,6 +3366,7 @@
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
     "840dd4664dfe73fa3f15a8a4": "2026-11-28T12:31:20.350160+00:00",
     "8467e968c47d600db98d26eb": "2026-11-30T08:00:41.126944+00:00",
+    "84aa0caff9e9d0e3f603fad8": "2026-12-04T12:30:36.909628+00:00",
     "84c29e104aa3cb483140f4d7": "2026-11-30T06:00:39.322489+00:00",
     "84d69e508983ee1ccbaba893": "2026-11-30T20:15:29.768099+00:00",
     "84dcf4706d66662903e986c1": "2026-11-27T17:04:10.924535+00:00",
@@ -4361,6 +4362,7 @@
     "c2440d23c2a6ccfb": "2026-12-03T12:45:28.774603+00:00",
     "c2cac7ee3a5f1cdd": "2026-11-30T07:45:32.824522+00:00",
     "c3c5b32fa709aa4c": "2026-12-04T08:15:29.737573+00:00",
+    "c46eb77fcdd620d5": "2026-12-04T12:30:36.909628+00:00",
     "c493c9c106a4ec0a": "2026-12-02T03:15:27.987012+00:00",
     "c4e4ae1c74fe0e05": "2026-11-30T10:30:38.109947+00:00",
     "c54acd96ff654174": "2026-12-02T09:00:42.778498+00:00",
