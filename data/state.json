@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9a1cfeefa88fbcf793caedbf",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcURLbXR3TlgyRW9heDdGUDNrb0dSbU9PWlNUcTY5UFdWYjNEQlFvb09oTkVGUHdZeGpyczRyNlNod2xKSkFYaFViQTBBNWxzb003SW1sRGU4SUo1U05mU1dzZlFCclN1QWR6c01YS19XTHh1M2JIVThmWnl6bTNXdkVJd3BTSEZoUlBoWS1hcUtOa09uWmxTZl9vRDd3UdIBowFBVV95cUxNUEFibjRNVHRTNWtueHNQWlpEZDc3S3F0a2ZBd0ZwelZ2ZkUtRE9FYW5iWXRhNHg3NllxS05lRHl5VlNPZEZzLVVheXlYM1BSamwyeUFpUTM4eG5LUDJ0bnZjdTNhQ0J5dXh0a3VKcGlHQm1oakNtb1AwQ1J3TjFYZjNPOERnYjJ6ZHN5Q2ExdHB4UFlVRVJRMnJIeUt3T3U4elpv?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T03:07:34+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "BoJ Deputy Governor Himino: Previous monetary easing and government actions boosted economy, supported modest wage and inflation gains"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2105,19 +2118,6 @@
       "source": "The Block",
       "summary": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
       "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4d8520cb3d9569f1ca8bd558",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JZNGo0VWUzYmV6U2laZEhUbFlIWXIzWnAyVDBiZXFXb1ZWaXktMjZzaEEtdEwzbGtIZzdleUF0eTkzVUFBWWhWVy1kYmo3QWJ3SGlBVzB0a01kQjdKaHE5cWpFUUhwTkk2anE2bW80VkkxdDZIS0JHeGREdVpEN1J3Qm90bmk0T25mejNqTS13T2xDa3RERGpzY1hjU2RXQXh2RnM5YVFoX0FGLTc5OTJ5eDZwQlBGeHE4OHlseWNKVE1LZXJvUw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T21:09:20+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say"
     }
   ],
   "ff_cache": {
@@ -2892,6 +2892,7 @@
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
     "99c15bbb4f93abb3961b4803": "2026-12-02T11:30:36.222017+00:00",
     "99f083643ec14c931c3aca71": "2026-12-03T13:45:27.012860+00:00",
+    "9a1cfeefa88fbcf793caedbf": "2026-12-04T03:15:26.907147+00:00",
     "9a8df40838e7d4c80c303af5": "2026-12-02T11:30:36.222017+00:00",
     "9a9de89bac6556a74179f885": "2026-12-01T15:45:28.388697+00:00",
     "9b289095353d2c4a86570110": "2026-11-28T12:30:12.941285+00:00",
@@ -3888,6 +3889,7 @@
     "fda19b5f6d55bc13": "2026-11-30T09:30:39.824061+00:00",
     "fdd36eebce31d7f6": "2026-12-03T06:00:40.393872+00:00",
     "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
+    "fed48ffc82bb9bc0": "2026-12-04T03:15:26.907147+00:00",
     "fef87d049aff01be": "2026-12-03T15:30:36.953222+00:00",
     "ff08b667a4ff627a": "2026-11-28T22:15:29.414309+00:00",
     "ff1ebb3db5fa6370": "2026-12-02T15:00:46.211113+00:00",
