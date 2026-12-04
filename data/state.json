@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7d5f72db17c8dbddb4a963e2",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "previous": "",
+      "published_at": "2026-12-04T07:25:25+00:00",
+      "source": "The Block",
+      "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5c979b3c25e8c99186df16db",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU29oSmREa29yb1VUUmVDdGtMSFlfQWlEdEV0ZWNRVFcyeGJ4SVE5bEQ0MlNUX19EOFRYQjdXSUcwNnJrQjB3MnE1R3Jsc3ViZmN1cmpvbnNRM1Y3R1dhY1VJZTdXWHBQTVg5eTV2eC1iYkVNajVBZ25SZ2Npa1FMbkQ5NWVmRTlXR2loSUNiNC1LVGs3RzlUcDl4Zllyek9tZnc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T11:28:41+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Form 8K Rhino Bitcoin Inc. For: 3 December By Investing.com - Investing.com Canada"
     }
   ],
   "ff_cache": {
@@ -3319,6 +3319,7 @@
     "7cc3c7fdbb19997838c59f68": "2026-12-02T04:45:30.235124+00:00",
     "7d2e86f75d53abbb2665989a": "2026-12-03T10:15:30.239394+00:00",
     "7d57f1b597830fd06de5a54d": "2026-12-04T07:15:28.229446+00:00",
+    "7d5f72db17c8dbddb4a963e2": "2026-12-04T07:30:35.408997+00:00",
     "7d796c776b37754d310847ba": "2026-12-01T22:45:29.664523+00:00",
     "7df6e05b23cf7007b3a3c802": "2026-12-04T04:30:36.179362+00:00",
     "7e118bd0db61acfa388ecec4": "2026-12-03T00:15:26.279555+00:00",
@@ -3982,6 +3983,7 @@
     "5bcc9eed6040330a": "2026-12-03T18:15:47.424465+00:00",
     "5c032eb419479709": "2026-12-01T13:00:54.364528+00:00",
     "5c41d9037b699ac3": "2026-11-27T17:04:10.924535+00:00",
+    "5c919b0ad371b3d3": "2026-12-04T07:30:35.408997+00:00",
     "5d181c080693e631": "2026-11-30T14:00:41.741494+00:00",
     "5d2230657a05d6e9": "2026-12-02T21:45:29.966355+00:00",
     "5d93789a258ee35a": "2026-12-01T08:45:29.862645+00:00",
