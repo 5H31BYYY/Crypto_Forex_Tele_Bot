@@ -196,6 +196,19 @@
       "title": "From Accumulation to Preservation: Managing the wealth for Crypto’s richest investors"
     },
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "e88ac6967bed683771616300",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Mc2RCSDFHbTFGc1ZBT29BbUdFYUVVN083Zlh4RjVsXy1iNXc5QzZQZTVtcERYakVtRVpIdW5lZVFPNG5rX1lTbWJfNW9VcnFIS1pfMmhTOA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T17:35:40+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Cyber Hornet S&P 500 and Ethereum 75/25 Strat ETF (EEE.O) | Stock Price & Latest News"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fdee0e81212ae7492b5468a5",
-      "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-      "previous": "",
-      "published_at": "2026-12-03T17:50:49+00:00",
-      "source": "The Block",
-      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
-      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months"
     }
   ],
   "ff_cache": {
@@ -3711,6 +3711,7 @@
     "e80a67c847554c798f2f6b49": "2026-12-04T20:30:35.090094+00:00",
     "e8196beb9bfb27864467fbf9": "2026-12-04T04:30:36.179362+00:00",
     "e8516bbac116f1c55e2d138d": "2026-11-30T09:30:39.824061+00:00",
+    "e88ac6967bed683771616300": "2026-12-04T21:15:35.730163+00:00",
     "e8ac278239877b3b0f88d44e": "2026-12-03T04:15:37.860237+00:00",
     "e8fbd7bb38476bc17111fbc8": "2026-12-01T15:00:46.154528+00:00",
     "e9119d651d16187112b180ee": "2026-12-01T12:45:29.496293+00:00",
@@ -4380,6 +4381,7 @@
     "ba94bebad56c1785": "2026-11-29T20:15:27.000238+00:00",
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
     "bb6a7b57a0238754": "2026-12-03T10:00:40.124399+00:00",
+    "bbfc07ab72f180b7": "2026-12-04T21:15:35.730163+00:00",
     "bc324c1ee4751514": "2026-12-03T19:30:45.505973+00:00",
     "bc936c236b53dd21": "2026-12-04T16:30:36.141457+00:00",
     "bccdc671ac6f8a8b": "2026-12-01T08:30:48.036722+00:00",
