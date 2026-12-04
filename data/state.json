@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "d680edbbac02d6b93cf68e9a",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "previous": "",
+      "published_at": "2026-12-04T19:15:59+00:00",
+      "source": "The Block",
+      "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -233,6 +246,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "29852ded90fb59d98b8961a2",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzdNcFBMNno0ZmI5OU5lWXNKNm5ZeTRMZjFfbWRsM2h0UWpFeW9wZ25kUzlFdmwyTzU0Y0hFQUZTLUpaY0dGNFNocWtQcmVBNXNIMVhtanJYcDlEa0VvdHI5WEJXeVVBRXp1UXBiVnZDQlZiX2twUXNfMzRJeDV0dEs5Ti1iM2dxZEtDbkVBbTBFTXJXZndRVmJlN05tT1AtZmJDc2tRUTM2YXlkU0pr?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T16:21:06+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high"
     },
     {
       "category": "crypto",
@@ -883,6 +909,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "00972ed52e821a983bddc1ad",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEMzWHlINmxHeWhnMFpZTVpjSkg1Y0lwNmZqZ2Npb0dzWjV4N3YtR0d1V3lPSE85QmVkTzF0NEdKaEczcDU3cTg2aGJXZFlBR3NGbTA0bjdKLWJmTHVQdXJkdHdteHlfM2ZOMno3b1JNb041eV9Na0V5OWwwS3kxOG5pVlVYTnAwMzF0d0llNDBvZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T10:09:43+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "OECD raises its growth forecasts for the UK economy"
     },
     {
       "category": "forex",
@@ -2560,45 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Kroger, Dollar General lean on keeping prices low as consumers turn choosy"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b82ffeb2df6c046166ad0bbf",
-      "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
-      "previous": "",
-      "published_at": "2026-12-03T16:14:36+00:00",
-      "source": "The Block",
-      "summary": "Sky co-founder Rune Christensen resigned from the Sky Frontier Foundation board but will remain an advisor.",
-      "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5f745a75d46a0c0da647f75d",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVdsLTU2eVl2QzFPNGMwaUpiT1R4emZlZzZrMGNSbUZCMTRrVzV3VEZHeTcweTRzTC1QQ0NKWmJZdjlOV182SjU4X0FFWmpBendpY1U5OVZXTWFubzE1c1hiMmhwYnpfMnNybVpvSjVFbUIycGRMNkRzQ3F4MXNTRlo2cTVQTk90TG5XTkgtYzJmMmdCMmx1VENEV2JXeFAx0gGmAUFVX3lxTE1LeUZ6SVdfcjdQT0RuWVFUR2sycTkzdFI5X1pUMW9rRmxTTWlZRnNTOHVQV1ZULWo5clRzZUo5WFZVTno4Z0ZSb3V4dkpZWTdGdHR1TXdUc2Z5d1pHYkxWdXRjdGRKd1dWZFRYY3VXakRnRDd0ODBIVXM2Q3hBWU9Pd1EzWWlDUDAwRXBFdzZMT2VGZ2ExdmVlTjFjU3RZejdoSlpsOXc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T16:10:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Donald Trump’s Gold-Filled Oval Office Makeover Comes With an 8-Figure Price Tag"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4098edf0b1a587eb37e04fae",
-      "link": "https://www.investing.com/news/economic-indicators/venezuela-puts-quake-recovery-bill-at-2195-billion-un-says-5065038",
-      "previous": "",
-      "published_at": "2026-12-03T16:00:41+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Venezuela puts quake recovery bill at $21.95 billion, UN says"
     }
   ],
   "ff_cache": {
@@ -2929,12 +2929,13 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T18:16:12.770548+00:00"
+    "fetched_at": "2026-12-04T19:30:36.489426+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
     "005e153cd17b194f56f88f7f": "2026-12-02T07:15:27.407760+00:00",
     "0088dc6433b675a560fd2bd8": "2026-12-04T04:30:36.179362+00:00",
+    "00972ed52e821a983bddc1ad": "2026-12-04T19:30:36.489426+00:00",
     "00a6a4812c9a0a0e44ee66ae": "2026-12-02T10:15:32.516292+00:00",
     "00dcd63ec71c983ecb6faaee": "2026-11-28T08:16:46.503039+00:00",
     "015fc66e9d54ba0e8388d6e1": "2026-11-30T23:45:26.572343+00:00",
@@ -3085,6 +3086,7 @@
     "287c320a80edca12a00d040a": "2026-12-02T12:15:31.200876+00:00",
     "295a381e1c79c7eb1623dd6c": "2026-12-01T01:15:27.254641+00:00",
     "296c2ab69512b974153e79ef": "2026-12-02T14:00:42.152662+00:00",
+    "29852ded90fb59d98b8961a2": "2026-12-04T19:30:36.489426+00:00",
     "2989f825c5dfe2ca9e428342": "2026-12-01T13:15:35.949234+00:00",
     "2a610364bd8f604ff512f357": "2026-11-30T10:15:26.302110+00:00",
     "2a9ed52e6d16cbdb2cc6d54f": "2026-11-30T00:45:38.183886+00:00",
@@ -3644,6 +3646,7 @@
     "d45631f4e633e400e6c92a79": "2026-12-04T18:00:38.898090+00:00",
     "d56b769263ee8ef28ae3244e": "2026-12-03T21:00:42.329206+00:00",
     "d59b5edd1f65c85aba7f219d": "2026-11-30T17:00:44.129248+00:00",
+    "d680edbbac02d6b93cf68e9a": "2026-12-04T19:30:36.489426+00:00",
     "d6c30dbef6f8b56d8623f002": "2026-12-01T10:45:28.315540+00:00",
     "d77840f831f7850cf2592d7a": "2026-12-02T18:45:30.241441+00:00",
     "d7f07b50e5dfd6ca733c000a": "2026-12-03T05:45:35.136748+00:00",
@@ -3954,6 +3957,7 @@
     "3c5d176666f1625a": "2026-12-01T16:00:43.769612+00:00",
     "3c5e893b9a690f17": "2026-11-30T13:30:35.232568+00:00",
     "3d200744123d1bd4": "2026-12-01T22:15:29.665204+00:00",
+    "3d478836e831d3d9": "2026-12-04T19:30:36.489426+00:00",
     "3d5ae8977f397bae": "2026-11-30T11:00:46.457257+00:00",
     "3d6caf195eaafc25": "2026-12-03T09:15:28.449822+00:00",
     "3dd9db2e3e9dadcc": "2026-12-03T07:00:50.815883+00:00",
@@ -4290,6 +4294,7 @@
     "a9a7f8666083da4a": "2026-12-03T10:30:41.608086+00:00",
     "a9b33ce44d1e1335": "2026-12-04T19:00:45.394694+00:00",
     "a9b82e70ef9713ea": "2026-12-04T04:30:36.179362+00:00",
+    "a9c004821e0134b4": "2026-12-04T19:30:36.489426+00:00",
     "a9c80947c7d7c68a": "2026-12-02T00:30:37.781689+00:00",
     "aa46b1fb60b41da6": "2026-12-01T15:00:46.154528+00:00",
     "aa57d505039302ca": "2026-11-28T12:30:12.941285+00:00",
@@ -4352,6 +4357,7 @@
     "b9fa660208a6e06e": "2026-12-02T11:45:44.064058+00:00",
     "b9fd1c444dae9167": "2026-11-28T12:31:20.350160+00:00",
     "ba4963121e1faf4d": "2026-12-02T15:30:37.208207+00:00",
+    "ba4ef56f6d92e6df": "2026-12-04T19:30:36.489426+00:00",
     "ba94bebad56c1785": "2026-11-29T20:15:27.000238+00:00",
     "bacef14cbdfcba71": "2026-11-30T03:00:50.705907+00:00",
     "bb6a7b57a0238754": "2026-12-03T10:00:40.124399+00:00",
