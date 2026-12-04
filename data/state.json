@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "6990d6919e9054b44bdcd024",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1pGenVfVHYtSW1DN0VBZkxGaW5rdjg5U1JkcHVsbl9YcFItaHhDU0VGZ2F1eWpSVDBxOXNJU3R3WXZYVmpTN2FCTF9ZaUtzVWE1a0FzSXdxaE1BVnJJSjl1MnFsaWpnRmowNUlqamJwcUpGZ3FvU3hhdkxCLWdka1hWSS1MMHJ4UUVrQWV1d9IBlAFBVV95cUxQdlN3WjAwX2tpY0VORmVEUFpzNElkTWNhX3dDV1cwejVLLVV1Skd2eXZRQjUyV2Vwcy1UTUltLTNnNzdzZEphU2FMMU5hbzVfUTNpNmpwT0ZnTV93ZU9taDlNME9jYUxmVEJRMlo2YkxodWxLN2hnWGdGcnBMOWU5bzk2YzBWcmNYTVZyY0ltc1cyY0U4?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T00:01:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "1c5e5a65f82fafdd49ae55c8",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
       "previous": "",
@@ -259,6 +272,19 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold Breaks Out as Quantum Fears Overtake Bitcoin"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "773bead2a3abe2f24654264c",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T17:36:28+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say"
     },
     {
       "category": "forex",
@@ -2144,19 +2170,6 @@
       "source": "The Block",
       "summary": "The price of bitcoin could fall toward $50,000 if demand stays weak, CryptoQuant said, pointing to $53,000 as the main level of support.",
       "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "dcabdd4e8efeb64030e430e6",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-      "previous": "",
-      "published_at": "2026-12-02T19:10:50+00:00",
-      "source": "The Block",
-      "summary": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility.",
-      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul"
     }
   ],
   "ff_cache": {
@@ -2803,6 +2816,7 @@
     "678035592532ec34b4a19a54": "2026-12-01T09:15:27.649441+00:00",
     "68d7833a9c95a9bbbc4cf6a4": "2026-12-01T09:00:39.509518+00:00",
     "69371347b39e58ff41cbbafd": "2026-12-03T02:00:41.188848+00:00",
+    "6990d6919e9054b44bdcd024": "2026-12-04T01:15:27.636506+00:00",
     "69a6c460818b0afd48d31ea7": "2026-11-30T16:45:27.618600+00:00",
     "6a49b532ace88f2018bcc204": "2026-12-01T15:45:28.388697+00:00",
     "6a4b26c481f8a9e437ab09aa": "2026-11-29T22:30:35.124693+00:00",
@@ -2833,6 +2847,7 @@
     "7521a6479dab89c86901eebd": "2026-12-01T09:30:35.881252+00:00",
     "754d429d83cae1f1005e51ca": "2026-12-01T14:30:36.086842+00:00",
     "75f56dc66bff4625a7cd0dea": "2026-11-28T12:31:20.350160+00:00",
+    "773bead2a3abe2f24654264c": "2026-12-04T01:15:27.636506+00:00",
     "773d59f48df6cae3d0e72d0e": "2026-11-27T17:04:10.924535+00:00",
     "777aea1d815339a55356fa01": "2026-11-30T10:30:38.109947+00:00",
     "78672600c5ba9dae5ff7d56f": "2026-12-01T12:00:41.389962+00:00",
@@ -3335,6 +3350,7 @@
     "2efa128d7306dac6": "2026-12-02T17:00:47.788875+00:00",
     "2f2ec14b92447725": "2026-11-30T08:15:27.039070+00:00",
     "3035749951162be5": "2026-11-27T17:04:10.924535+00:00",
+    "30c369efe09fb28c": "2026-12-04T01:15:27.636506+00:00",
     "30d091bec61fd443": "2026-12-01T19:45:27.913256+00:00",
     "3133fd64273f0c64": "2026-12-01T15:15:30.274730+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
@@ -3688,6 +3704,7 @@
     "ad101f5d0ce53a6c": "2026-11-28T17:30:32.728752+00:00",
     "ad73cb876c61abc4": "2026-12-01T15:45:28.388697+00:00",
     "ad7ddef6a1d5f9b1": "2026-11-28T00:22:43.217217+00:00",
+    "ad94b71abe39204b": "2026-12-04T01:15:27.636506+00:00",
     "ae450514bc5f5786": "2026-12-01T12:45:29.496293+00:00",
     "ae69bab88ce926f0": "2026-12-02T07:15:27.407760+00:00",
     "ae6cdad3ceab9b19": "2026-12-02T11:30:36.222017+00:00",
