@@ -31,6 +31,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "f1f0e60df111b08855e4fcde",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T02:22:51+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a11d5fd94560c0dc5c9adbd7",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXRScU92TmdlaUQxa3dhcU5KSWZRYmdrVDZZaWFSZUlkVS1mWUpzdWQxWmxEQ3hIb2RsMW9BU1dxUWhfTUQtaWFYczlLdDlBRFJDdlJrMVltTFowODJDQUZmV0p4dDJ1eVpna1dROTB0VHdfOHR1OVFWWWNQd21LWWRjcXF3QWw4ZjRIZ3hqLWRVZUd30gGaAUFVX3lxTFBqR01JZjRaUGlGUFpKZWJCb2d6TENRakI2YkN1cmxneHhaQ2Job2lBenFzT3ZiWmxOdTlaTFo5ZmwwU0N5OENoTnlRQTlJZnhxaW5UQmtUTmpFWmlaYWtFVGJnbEdSUWJRRUNhX2pNb01xYWVyWGwzTUVSSDJGcXU0WVJRV0pIdW9LRTY4SU45ZjNLeWhoc0dpbkE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T02:21:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Forex Technical Major Pairs Analysis | December 03, 2026"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "bb3ab63a45a58a6c16db1e1b",
       "link": "https://www.investing.com/news/economic-indicators/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump-5065932",
       "previous": "",
@@ -38,6 +64,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Congress embraces oversight of Nvidia after years of deference to Trump"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "80ed40aa982a581b3a8bb227",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T01:41:36+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions"
     },
     {
       "category": "forex",
@@ -2448,7 +2487,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T02:15:29.498448+00:00"
+    "fetched_at": "2026-12-04T03:30:37.332351+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -2822,6 +2861,7 @@
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "7f9bbc0d7b77d2681e6b47f6": "2026-12-02T20:00:41.243772+00:00",
     "80d6a8484a66ae70bcaac1e9": "2026-12-02T17:00:47.788875+00:00",
+    "80ed40aa982a581b3a8bb227": "2026-12-04T03:30:37.332351+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
     "8172cf01cb166c5364bd2b7b": "2026-12-01T08:30:48.036722+00:00",
     "81bcb1e572a2d21b181b8184": "2026-12-03T05:15:26.564685+00:00",
@@ -2909,6 +2949,7 @@
     "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
     "a0554b97278cb05ca265ef66": "2026-11-30T17:00:44.129248+00:00",
     "a097e8985cc470d15b804bb8": "2026-12-03T19:00:49.081433+00:00",
+    "a11d5fd94560c0dc5c9adbd7": "2026-12-04T03:30:37.332351+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
     "a1f6ddf1871063992e69eda3": "2026-12-01T11:45:25.961786+00:00",
@@ -3143,6 +3184,7 @@
     "f0a0ad9338bbf9777911aca6": "2026-12-01T05:00:40.769622+00:00",
     "f0eea090c08a7c45310e8a60": "2026-12-01T12:45:29.496293+00:00",
     "f17fdd1f9530fd960e26a0aa": "2026-11-30T10:00:41.644786+00:00",
+    "f1f0e60df111b08855e4fcde": "2026-12-04T03:30:37.332351+00:00",
     "f26c362e9621aa667f9f7a4a": "2026-12-03T00:15:26.279555+00:00",
     "f2a09457b2674fca7000af79": "2026-11-28T12:30:12.941285+00:00",
     "f350982f7274b2813d695b34": "2026-12-01T10:15:28.825794+00:00",
@@ -3415,6 +3457,7 @@
     "5418d2753075ebfe": "2026-12-02T16:00:44.927743+00:00",
     "54ec45f3357b8062": "2026-11-30T23:45:26.572343+00:00",
     "54ef7abd902941cf": "2026-12-01T09:15:27.649441+00:00",
+    "55469b67ff11a98c": "2026-12-04T03:30:37.332351+00:00",
     "567be960b24cf485": "2026-12-02T17:45:36.698544+00:00",
     "56b9f27354af5bc3": "2026-12-01T10:15:28.825794+00:00",
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
@@ -3485,6 +3528,7 @@
     "724937233e3cf899": "2026-11-30T11:30:38.118422+00:00",
     "7266505e2c685390": "2026-12-01T08:45:29.862645+00:00",
     "72dac0acb922caa6": "2026-12-02T16:00:44.927743+00:00",
+    "731267a20cb75a53": "2026-12-04T03:30:37.332351+00:00",
     "732f01a9868ef551": "2026-12-02T07:15:27.407760+00:00",
     "73738340cc727067": "2026-12-01T11:30:45.917765+00:00",
     "7384bfb6de144418": "2026-11-30T10:30:38.109947+00:00",
@@ -3759,6 +3803,7 @@
     "cfe666e6052868f9": "2026-12-02T14:30:35.940717+00:00",
     "d01df44f2e11682e": "2026-12-03T10:45:44.628956+00:00",
     "d05ef5d24c33d5a1": "2026-11-30T14:45:28.048939+00:00",
+    "d1363ed261aab08a": "2026-12-04T03:30:37.332351+00:00",
     "d1c627322d78d0a8": "2026-11-30T17:00:44.129248+00:00",
     "d2173b3bfe187a9a": "2026-11-27T17:04:10.924535+00:00",
     "d2346d1aa047b428": "2026-12-03T12:45:28.774603+00:00",
