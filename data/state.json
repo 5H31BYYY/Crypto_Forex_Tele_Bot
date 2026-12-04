@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a1793667b3e37b25659f59b8",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "previous": "",
+      "published_at": "2026-12-04T11:31:59+00:00",
+      "source": "The Block",
+      "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "0c138615ed75ea6e8ad3e003",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVN6alVGcUdvbzBkZTRxYnFLVHlvbGlrY24xRk5wWmxnVVQ2cjAydTV1VmVRTWxtV09Tb09BRm5YZTg1VlRJUnVsTlZ6RmJJTGhYbzVDdV9HWnpqZzVhbzBfZVlTMlhBNFctd3BSR3hLVlFQbzV1SG43Nkk0QjZmMFZkYnhhZWEtNTlBWDhGdS1oOVhBdXdFQ21jcHBRNU96bWlmTS1xWC1ZeEFsaDVQVkNkVVZuVnZYWU5tX2Y5RGFldUVBYnBlWjhSVnNMLWFTWWVkcnh3?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Key quotes from ECB nominees ahead of confirmation hearings"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "99f083643ec14c931c3aca71",
-      "link": "https://www.investing.com/news/economic-indicators/uk-food-price-inflation-to-accelerate-in-2027-says-industry-researcher-5064429",
-      "previous": "",
-      "published_at": "2026-12-03T13:24:58+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "UK food price inflation to accelerate in 2027, says industry researcher"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T10:30:37.828310+00:00"
+    "fetched_at": "2026-12-04T11:45:26.863114+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3450,6 +3450,7 @@
     "a11d5fd94560c0dc5c9adbd7": "2026-12-04T03:30:37.332351+00:00",
     "a155e17b7fc84dcc89121e9b": "2026-12-04T07:15:28.229446+00:00",
     "a16a5e48620402b813e54074": "2026-11-30T07:00:41.994938+00:00",
+    "a1793667b3e37b25659f59b8": "2026-12-04T11:45:26.863114+00:00",
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
     "a1f6ddf1871063992e69eda3": "2026-12-01T11:45:25.961786+00:00",
     "a2deb1a711d2729e974a8c9b": "2026-12-03T16:00:52.103196+00:00",
@@ -4515,6 +4516,7 @@
     "f21575b8538a0350": "2026-12-01T12:30:37.256135+00:00",
     "f2429204b339475a": "2026-12-04T07:00:48.799112+00:00",
     "f3f1e9dec35102b9": "2026-12-01T10:00:41.192693+00:00",
+    "f48e9c9416b86978": "2026-12-04T11:45:26.863114+00:00",
     "f5050353eb2e7d3e": "2026-12-01T22:45:29.664523+00:00",
     "f56deb47dcb163d7": "2026-11-30T03:00:50.705907+00:00",
     "f5943f6f37a14a62": "2026-11-27T17:04:10.924535+00:00",
