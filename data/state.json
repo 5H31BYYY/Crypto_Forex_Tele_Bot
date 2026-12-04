@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8562835566c3aba99349d078",
+      "link": "https://www.investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
+      "previous": "",
+      "published_at": "2026-12-04T18:49:08+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Brazil’s trade surplus rises 33% as higher oil prices boost exports"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Venezuela puts quake recovery bill at $21.95 billion, UN says"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5475e5602627b0a8b8f453c5",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-      "previous": "",
-      "published_at": "2026-12-03T16:00:00+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did"
     }
   ],
   "ff_cache": {
@@ -3371,6 +3371,7 @@
     "84c29e104aa3cb483140f4d7": "2026-11-30T06:00:39.322489+00:00",
     "84d69e508983ee1ccbaba893": "2026-11-30T20:15:29.768099+00:00",
     "852a6144a3563fb7d1cd214f": "2026-12-02T12:45:26.246521+00:00",
+    "8562835566c3aba99349d078": "2026-12-04T19:15:27.053540+00:00",
     "85b8bbbb33bdbd4bbee0a45a": "2026-12-01T06:30:36.011740+00:00",
     "862f982df2086cd3cb6b256a": "2026-11-28T08:16:46.503039+00:00",
     "87f2d8f5f9c392082baf6c54": "2026-12-02T22:00:39.119967+00:00",
@@ -4222,6 +4223,7 @@
     "966093ab7c8cb441": "2026-12-03T10:30:41.608086+00:00",
     "96cb1cdb00a27820": "2026-12-03T20:45:30.607831+00:00",
     "971da325a4e12c4f": "2026-12-03T10:00:40.124399+00:00",
+    "97c7c76edc30c3ee": "2026-12-04T19:15:27.053540+00:00",
     "97ddbcbe90b99be5": "2026-11-29T18:30:35.286729+00:00",
     "988e658a9afe694c": "2026-11-28T12:18:37.946202+00:00",
     "98b3cea9c6b573e7": "2026-12-04T11:15:38.007890+00:00",
