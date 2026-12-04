@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "47d4371a9ce14137dc28ddf8",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yM2dHYVZLbUgtS04xTmVPbE9odGhMVHRsX2M0QjVpRkdTM1FoQjUyWXg0cTAxMXpUNXpsMzVCZERfTzFKRXgzZk5vNERFdzdLdGtpejk4b0ZPRzZQSlpzS1dPeDhGbTQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T09:18:33+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "'It's an Eli Lilly vs Novo Nordisk market' in weight loss drugs | The Exchange"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "CoinDesk",
       "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within...",
       "title": "Zcash developers line up quantum-resistant upgrades as NSA urges faster shift"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2ad26e7e35919d1fce02716e",
-      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
-      "previous": "",
-      "published_at": "2026-12-03T12:10:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Ethereum Falls 10% In Selloff"
     }
   ],
   "ff_cache": {
@@ -3173,6 +3173,7 @@
     "47580e7f13b3f0e65c52ac0a": "2026-12-03T15:00:45.344309+00:00",
     "47aab9806e83be41817060de": "2026-11-30T13:45:27.161674+00:00",
     "47b2ec7ac54b5007a457a1ea": "2026-11-30T20:45:25.265225+00:00",
+    "47d4371a9ce14137dc28ddf8": "2026-12-04T09:30:36.495761+00:00",
     "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
     "482b50a81439acbab8c8a05e": "2026-12-04T08:15:29.737573+00:00",
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
@@ -4393,6 +4394,7 @@
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
     "dd4bec67f3726e78": "2026-12-03T14:00:45.988658+00:00",
     "dd5c62062da366a4": "2026-12-03T05:45:35.136748+00:00",
+    "dd908e4b8dc382a4": "2026-12-04T09:30:36.495761+00:00",
     "dd9d177edf730afd": "2026-12-03T13:00:44.276744+00:00",
     "ddb896566310194b": "2026-11-28T12:30:12.941285+00:00",
     "ddc16b5eb0af30dc": "2026-12-01T22:15:29.665204+00:00",
