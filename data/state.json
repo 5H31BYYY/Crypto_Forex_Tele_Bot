@@ -430,6 +430,19 @@
       "title": "USD/CAD: Dollar Maintains Upward Momentum Ahead of Dual Jobs Reports"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8dcb02259d8e181cce693de8",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUxOelBFenQ0LWNkT3Q4UEllYUtwYUt1U1U2bDA2LVQyNU5YbEtwV2xxYXBwZlNCLTBoWnM5VHBMVlJESnVPSnRQRmxHOGw4T0tyQXIzMzRVTzFnN0wxemlVRkstZlZEUzAzRmhwMU1tb0U1Y1J0RXJ0UVEtQXdhSHFJa2JPYnZ6VXZzZW5QZXFqS3dXZXlORlRTYTVBcFNEeGtUVTlDZHp0WTQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T09:47:57+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Oil trader Mazzagatti sentenced in Milan for money laundering"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Why is Bitmine Immersion stock sliding today? By Investing.com - Investing.com UK"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0541bd8e9a405bcfdbefe34e",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0dJZlUzSm16MEZjeW0wTjRlclVmSUkzWUFJY00zSVhLbDNUT2xBSWRqc0hqZWlUV0FYTlJYWWl5YVFJWUpSVC1SU1hfVm1PazBEWDRmNWdSUS1VQ2o0dVMtR21VaGJqYWZIUEh6c0N1d1RRWGE5NVdiMHJ2R1Ruc1poLWd2Ty1hYVVHc2dicTFvNlhUY24tNFM0bzQ2bVpGajM5cnI4eVNkakxFWDIzb3Q3MGpYNGxl?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T14:12:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Why is Trump Media & Technology Group stock sliding today? By Investing.com - Investing.com UK"
     }
   ],
   "ff_cache": {
@@ -3400,6 +3400,7 @@
     "8d5033afef552a1d5a01dc68": "2026-12-03T03:45:27.212955+00:00",
     "8db098cbb5d777c048da2d6d": "2026-12-02T14:00:42.152662+00:00",
     "8dc156cd6ce8d8fb212dbc28": "2026-12-01T07:45:32.594371+00:00",
+    "8dcb02259d8e181cce693de8": "2026-12-04T14:15:28.631754+00:00",
     "8dfbe469259880f9684dd123": "2026-12-04T02:45:26.632834+00:00",
     "8dfddbf7edc0bcdd1418d3e2": "2026-11-28T13:15:27.546430+00:00",
     "8e0b0a2a85be665c6c9af9af": "2026-11-27T17:04:10.924535+00:00",
@@ -4009,6 +4010,7 @@
     "4b6771ff639836b3": "2026-12-02T15:44:12.056719+00:00",
     "4b69b027e70adc72": "2026-12-03T16:15:28.513763+00:00",
     "4b812a60dd717523": "2026-11-29T20:00:41.421622+00:00",
+    "4bafec3803148414": "2026-12-04T14:15:28.631754+00:00",
     "4bc1abc8a5b73073": "2026-12-03T03:45:27.212955+00:00",
     "4c28ed320c2d9df4": "2026-11-27T17:04:10.924535+00:00",
     "4c3a3e6ecc5fa305": "2026-11-28T12:32:57.123908+00:00",
