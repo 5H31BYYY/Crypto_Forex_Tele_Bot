@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "fccefa983ced57254068e6ab",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T02:23:46+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -3159,6 +3172,7 @@
     "fba918df23c919c689ea5124": "2026-12-02T17:30:34.920830+00:00",
     "fc7d43c0646d009b576a0b94": "2026-12-01T05:15:39.655811+00:00",
     "fcb055ebb56cf572ef903779": "2026-12-01T00:45:27.666272+00:00",
+    "fccefa983ced57254068e6ab": "2026-12-04T02:30:33.624837+00:00",
     "fd661a63660c8e53560d2d19": "2026-11-28T12:30:12.941285+00:00",
     "fdee0e81212ae7492b5468a5": "2026-12-03T18:00:42.910670+00:00",
     "fe4f627ca9eca765a1ba259c": "2026-11-30T07:45:32.824522+00:00",
@@ -3789,6 +3803,7 @@
     "dff29f0845291c1a": "2026-11-28T20:45:25.210007+00:00",
     "e01e6d2d9deee13d": "2026-11-30T07:45:32.824522+00:00",
     "e0e23ddde809ee48": "2026-11-30T07:00:41.994938+00:00",
+    "e1597ebca8e64bbf": "2026-12-04T02:30:33.624837+00:00",
     "e17a3a7798e60503": "2026-12-03T20:30:37.221107+00:00",
     "e23c05e460bc40b4": "2026-11-30T14:30:36.603290+00:00",
     "e26de057482ee565": "2026-12-02T04:45:30.235124+00:00",
