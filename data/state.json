@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "482b50a81439acbab8c8a05e",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWEt0SmZvNXNNZTRVdE9QQ2ZJUnlldm4tbEZTdUJxOUxnX0pkOVRGd05Mekdham9UNjdYVTdISUR0ZjRQcGhwUDlBbHY3ZkhRa1FHaTcxQ2pDYVVqOERfTDNVeWtWdEE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T08:02:46+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Why rumors of AI breakthroughs have bitcoin spooked"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -155,6 +168,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "80aa17b894516582c2416fed",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUNSVWRmMGtSRkR5cnlTMXNhd24ycnBBcUNWTDB3dDhTaTBzMkJHamtzLS1zNDZWcjRZekJtd1QxOVNSYjlPd3AzRFNhZ00waDZkdl9KTDBMaWJsMzJzQTlVdWNBUWxFdk5nOUQ5U2pSUW5JbmpPT3MwbzJteEk0WDIxSjh0Y2xxdDluN3ZuVVJNbHp3b3hyU05hdmtTS3I4REE2VHhoRW84OUVENDFJcGJ4NVhPUGIxSjAxMGdSWjNhZHVZ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T05:14:09+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "India's foreign exchange reserves fall below $700 billion in week ended November 27"
     },
     {
       "category": "forex",
@@ -2573,32 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "U.S. futures slide, Bitcoin tumbles as AI security warnings dent risk appetite By Investing.com - Investing.com South Africa"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "afeba6a3f34b49b7ec8f2e5f",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmExczNvdXY2VXJJektjbWNpT05kWmI1Y1FMTml1Y0kzbzlyamVmSFBYSmVRd0MxcTZQWW9haWZsVEtmUkw3enctYXhLcWxBYnM4VDY4VGlrMVFoTWVPcEhMcUkzY3gzdVZLeFpBVmNrU2RXeWlySGY4ZFYxaURVVURuUzBMMG9VSTUwMURMOERaLXZ0MHhFa0Npb2tpaXUyZFVIaHplVnRBdVJzdVV1dWU1MA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:04:05+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Justin Mateen buys $4M in American Bitcoin shares"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "ecbb1faa65981804718adb3f",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnd5STFsbGEwRlRhUEtDdVhPZ0ZaQ01NaUFfWDNLZVpwb21kS3J2VGlqZzBOYXRnTjhpbmVkREc2WWw4dzNnMVp0bTNaSUZ5WlNOVGZDTHdsVlBEaWU1ZUU3WUhaUDR4bk1aMGI3TmFwaWlyaldWakltTTBrdWFxalBoaTNqemNYWFAwVnZBTGI1OEN1SHpkUENZS3hMRU9IWWlZbEgwZ2ZOdzRfMnc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:04:02+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Justin Mateen buys $4M in American Bitcoin shares By Investing.com - Investing.com Australia"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T07:00:48.799112+00:00"
+    "fetched_at": "2026-12-04T08:15:29.737573+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3172,6 +3172,7 @@
     "47aab9806e83be41817060de": "2026-11-30T13:45:27.161674+00:00",
     "47b2ec7ac54b5007a457a1ea": "2026-11-30T20:45:25.265225+00:00",
     "47ef193dae33a4941e916be4": "2026-11-30T14:30:36.603290+00:00",
+    "482b50a81439acbab8c8a05e": "2026-12-04T08:15:29.737573+00:00",
     "495440a5d6439eb7961afa74": "2026-11-30T17:30:44.105213+00:00",
     "4a503459ec828be39dd805b5": "2026-12-03T02:30:36.808764+00:00",
     "4af649871a06afdc097bee65": "2026-11-30T16:00:40.958022+00:00",
@@ -3329,6 +3330,7 @@
     "7f5e1acccbf313567dafef92": "2026-12-02T03:00:49.679005+00:00",
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "7f9bbc0d7b77d2681e6b47f6": "2026-12-02T20:00:41.243772+00:00",
+    "80aa17b894516582c2416fed": "2026-12-04T08:15:29.737573+00:00",
     "80d6a8484a66ae70bcaac1e9": "2026-12-02T17:00:47.788875+00:00",
     "80ed40aa982a581b3a8bb227": "2026-12-04T03:30:37.332351+00:00",
     "8122414acabe9fdb5b909c9f": "2026-11-30T23:15:26.487449+00:00",
@@ -3843,6 +3845,7 @@
     "2cd2a7a3c5ca7e1f": "2026-11-28T08:16:46.503039+00:00",
     "2d880ed6b791279b": "2026-12-01T13:15:35.949234+00:00",
     "2dc4bf69f0ca7c84": "2026-12-02T09:30:35.327972+00:00",
+    "2e6c5f623b656527": "2026-12-04T08:15:29.737573+00:00",
     "2e913a994554fbd0": "2026-11-30T12:00:45.330887+00:00",
     "2e9390ac94bbdb31": "2026-12-04T07:00:48.799112+00:00",
     "2edc058b0a7a1f60": "2026-12-02T01:00:42.838560+00:00",
@@ -4293,6 +4296,7 @@
     "c1c6dc1a7fea6f46": "2026-11-30T12:11:15.484249+00:00",
     "c2440d23c2a6ccfb": "2026-12-03T12:45:28.774603+00:00",
     "c2cac7ee3a5f1cdd": "2026-11-30T07:45:32.824522+00:00",
+    "c3c5b32fa709aa4c": "2026-12-04T08:15:29.737573+00:00",
     "c493c9c106a4ec0a": "2026-12-02T03:15:27.987012+00:00",
     "c4e4ae1c74fe0e05": "2026-11-30T10:30:38.109947+00:00",
     "c54acd96ff654174": "2026-12-02T09:00:42.778498+00:00",
