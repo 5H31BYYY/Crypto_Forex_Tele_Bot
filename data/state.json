@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "0a6979092726f6835a4d8d65",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYk1xNllLZ0JBb3lwd1hXeTRKQjhMcDM3N1NXbk9YTmw4TFl0c1FCXzlmX280TGItZ3dOYmc5TVpNbnZ3dFNTX1B6amVtUVYzWlZvQkNzeFp0SlVRX0d1NXRmYkgybnV5RTVFTXcyNFNJV3RHRFlPZ3NoNFhYcHdxOWl1Z0NEU0tGNzhHb3pjT1A2eVUzekhFMkQ2YlpqSThOc2x4SjNMRlQ0VDFjYlEtSm9TOHZHSXBGUlE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T11:01:10+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "01b9e7fa3619d4abbe06183a",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1BWaDZTUHdPRHh1UnI3cXBQa1NMTmJ3dTJ4SElaMWU2QW4yMXZHdG9JODl0YlQycW9SdGdVcm91ZzZ4dTZxVmFXU1Jldk5lc0o4RjFsaUFuX1RncHdtZHA1d1lOWVJOeXlRdWdyTTJVaTFLcnp3dFA5alpaUWZKWVczcEtQRERCMXdXOXRael9aUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T10:54:59+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "PODCAST: Bitcoin's OpenAI problem"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -116,6 +142,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "UK construction PMI hits 5-month low as housing slumps in Nov"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a56de4ccd128394d81026dff",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOTVaa0dGbHdwN2R4S2k0UTFSSjRPU0pzT01BVnR5UmVOZ0JnOTV3dU5NZ0hJbS1sYVJRMXhDTV94UVdnT29vMkNZNUFsZGRWbjlFbEZudDVNNXhxYmRfZ1dYcWRQaDdueDF6RVUyOGFNTDVUTWNreVpFVk84bzNEcm4zQzdvZGF0d2RqNEExOE1vcmh5T21IeGFHc9IBoAFBVV95cUxOU08xOXdjVEEyWUlsYWdRY1VEUEFSdmF4YlIzTWdrMlhSX0FFYV9xSWU2NmNZWnA1aHZzOTg0Wm5EVzNVcUZtYzk2WkZQT0ZDckZTTnRPSjZ4NE13dEdaaGZIWUlOdWdiMWY3dTRaTW15N243NllDZC1wNmkxYVUtYWZHRnpkRGlyUHZ4TGowcEYtUDR6elRXQnF5bTAtRHpi?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T09:57:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "USD/CAD: Dollar Maintains Upward Momentum Ahead of Dual Jobs Reports"
     },
     {
       "category": "crypto",
@@ -2560,45 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Why is Galaxy Digital stock crashing today? By Investing.com - Investing.com South Africa"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d0028efc38043df381b0c775",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejJxSlVxY2d3cFRFT2N5S0pMRHBPeWhva29LdDBxODN4clRTRUR6ZTkwRXhFMFBlM21rOFBPdEg1dEZEdTQta3RValduQy16WUlmeUpVWWdSX1dOWUlyS3dWbjU0bU02UWN4a2Q0YmZYY212cm9WMXJldEVqYkdkX0tZeWR2QW1Ia2FDTmowellSR1BtN2o3b2FPcnlkZUY2ODFVc3E0NWE5WG9hNkJ5QUxyLUw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:54:03+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "South African rand steady as investors weigh mixed economic signals"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "81a626036b219d36f7411c86",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDN6U01PRU83TXAySjdubzJQNmpTSVpxUXc3VDQxbU5DZHBqQ1pwU3d6Zm1Yd0ZILTF4UndWTTBnX0J5UnNNQW84Vkhhd01OeDNpV0dWSHhaZGsyYUN5b0djZ3BlbEVubi1VVHZvZFpuTkpyQ2FZbTNLVjFpVWpSX1BzWTIwcGtYaWFaSjhPNXJDcXlqeDZfaEV1Z2Myb0NnZGYwNV93?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:54:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Why is Galaxy Digital stock crashing today? By Investing.com - Investing.com UK"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "de8e9fc4b955d1b3a3166d66",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmtzS25CNnJlX2tYdFFyRk5NUlhqdk9MeklPWGYyNVVHd0VZUnhsWUw3ODRSV2RHdXBYYVNfQWx2NnNFUW1XZWEzV1VoRW9vakJ4Y1NMbF9XcnF1MVFQaERNVzk5YzN5ZVl3NGExWEt6aGZGNk9maTR2V1o1OXUtaktELTNIbU9KV25oRWN4djd4OE82SjdmYTEzd1RIbWdFTGhYZ3RUblM3V0tiZWxvdjh5TGNURUhIV1pKSnE1RXExQlpHZm1v?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:53:04+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off By Chainwire"
     }
   ],
   "ff_cache": {
@@ -2940,6 +2940,7 @@
     "014e79f40fdf9ed3a9b5d5cb": "2026-11-27T17:04:10.924535+00:00",
     "015fc66e9d54ba0e8388d6e1": "2026-11-30T23:45:26.572343+00:00",
     "01b312321b4c88f3c9bf3ed4": "2026-12-02T06:30:40.426598+00:00",
+    "01b9e7fa3619d4abbe06183a": "2026-12-04T11:15:38.007890+00:00",
     "020de9f414462207fd52d2eb": "2026-12-04T04:00:41.501298+00:00",
     "027118ee2e21268d5a491f9c": "2026-12-04T08:00:43.243256+00:00",
     "02da1012a81ca95e1219e0be": "2026-12-02T20:00:41.243772+00:00",
@@ -2968,6 +2969,7 @@
     "09b52cfdfdc07799dc1e744f": "2026-11-27T17:04:10.924535+00:00",
     "09d67a10237f3547c2a5b152": "2026-11-30T19:15:27.676535+00:00",
     "0a2791454683dadc1ffdbc00": "2026-11-28T12:18:37.946202+00:00",
+    "0a6979092726f6835a4d8d65": "2026-12-04T11:15:38.007890+00:00",
     "0aeab725e65ca053a898e17c": "2026-12-03T21:45:30.547927+00:00",
     "0bc672b89c0f41c0695f74ec": "2026-11-30T03:00:50.705907+00:00",
     "0c685c8adfe1b964fbcabe07": "2026-12-01T09:15:27.649441+00:00",
@@ -3451,6 +3453,7 @@
     "a4804ec4fda92de6734aafb3": "2026-12-01T14:00:41.815989+00:00",
     "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a50957d175dd0a9738644925": "2026-12-03T12:00:41.804082+00:00",
+    "a56de4ccd128394d81026dff": "2026-12-04T11:15:38.007890+00:00",
     "a6441c860fd1c1ce9b3276fb": "2026-12-04T07:00:48.799112+00:00",
     "a65ba8db0743985eba8c88e4": "2026-12-03T15:30:36.953222+00:00",
     "a67ff548ef28eb1148b93bf1": "2026-12-01T16:00:43.769612+00:00",
@@ -3910,6 +3913,7 @@
     "3a5afaced7e4bf7a": "2026-12-03T20:30:37.221107+00:00",
     "3a5cb4f779c24401": "2026-12-01T04:00:41.423309+00:00",
     "3ac3dc31763e85bd": "2026-12-02T07:45:31.429668+00:00",
+    "3ae09ddc54f733b9": "2026-12-04T11:15:38.007890+00:00",
     "3b2f0ec48b7dcef1": "2026-12-02T19:15:32.396695+00:00",
     "3b56f48e24814789": "2026-12-02T18:30:46.931288+00:00",
     "3c21c055829e3f45": "2026-12-01T11:00:43.251119+00:00",
@@ -4190,6 +4194,7 @@
     "971da325a4e12c4f": "2026-12-03T10:00:40.124399+00:00",
     "97ddbcbe90b99be5": "2026-11-29T18:30:35.286729+00:00",
     "988e658a9afe694c": "2026-11-28T12:18:37.946202+00:00",
+    "98b3cea9c6b573e7": "2026-12-04T11:15:38.007890+00:00",
     "99d3a4b0d85759c0": "2026-12-03T13:00:44.276744+00:00",
     "99e2027d6ff1c074": "2026-12-03T13:30:49.705732+00:00",
     "99e5884928bde129": "2026-12-03T09:00:40.963118+00:00",
@@ -4375,6 +4380,7 @@
     "ce51f1fd0d0bfdfa": "2026-11-29T06:30:32.904418+00:00",
     "ce6dc3b61710567b": "2026-12-01T10:15:28.825794+00:00",
     "ce6e2ddfda125524": "2026-12-01T04:15:37.474934+00:00",
+    "cf66f26bbab9fddc": "2026-12-04T11:15:38.007890+00:00",
     "cf9b8edc6710f4c9": "2026-12-03T12:15:27.637389+00:00",
     "cfc1cd9a340444b8": "2026-12-01T15:00:46.154528+00:00",
     "cfd27bb6f5036fb0": "2026-11-27T17:04:10.924535+00:00",
