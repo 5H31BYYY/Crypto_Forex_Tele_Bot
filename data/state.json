@@ -53,6 +53,19 @@
       "title": "XRP Falls 10% In Bearish Trade"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ae679925d14d4f0e89638ded",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3RjZVdjQVdodWxHZW1ZbE42c0tfZlMyZWdKSThtTE54eXBRSGowUW40NVJJVnpsMlFJc3RmeDh0Q1pFeUM4bm04WVdCN0VlTUNsT2J2LUVMYVFab1NDRS1Ud2V6MUR0U1UtajRiWFhQTWNseHJ3RlRKZWtjVGdBM3BtM19Xd194RDhuMTVBWlVQOXZGb1h30gGcAUFVX3lxTE1zdUx2anJLdUJJVlpIVVozUFotR09qYm9aNlBMLUl4NXRidFIyanBIM1V3WjVTdzQ5c0ZBbjk2eWl5Qk9xUldlVEVsenBsR1F5anNnS3lzejhVdVJGT2Z4TkFIc1RxNFpkb3FqbXNmVFdKb1lkUHJfWGdpbzFnZkdGSEJKQ3hOemRKZlIzUlNibVVfMEdySlhuNXkxbg?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T19:44:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Global FX Market Summary – Nonfarm Payrolls Whiplash, Central Bank Rate Hikes, and Middle East Tensions Shake FX and Gold"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -64,6 +77,19 @@
       "source": "The Block",
       "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
       "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9eed07e64063ba63cdff68e9",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9idHJvU2JfeEZ0SjZQQkx4RmhYbXF5T1dMTWY3Qll6M2lPc1dLWlpPa1I2X05QZW9QRlY4TmZ0M2hXTkpuWHRUeGtuakxBUmU4ODlsd21tNA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T19:35:32+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "2027 Look Ahead"
     },
     {
       "category": "crypto",
@@ -2573,32 +2599,6 @@
       "source": "The Block",
       "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
       "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a097e8985cc470d15b804bb8",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWkdMWnhhWXZlZk1tZ1RvQXBwOGptcjZnTUQ1UTJXcHViM2ZxZXhlSEF0cGV3NjFpeW5fWmt4LTg5Und1bkNnZHF3M09RMlItZFdFSkVqOFJMLVdYWE5LSXFNNFFoMDBBOWJtdmJnZTdLNHNzS1NwUklsSnczRWIweERTdU1scUpNdFN3REMwZDBnUVZRWGfSAZsBQVVfeXFMTldOb0YxXzQwMWV4MDF1YnlycUlvc1ZSUVBNcjJxRTducU9yUl84WGh6V2oteUNjUE1ZejRNa01sRkNZeTFPTmVwcks4Zi1Sc3h5WjRiSmRxcTdJTW9Sd3V6M2hqZzV3ZWJCQzJQUks2bzY2T3FyRy14NVVmNXlhNHc3S2t6b0FreEVvNERvSVQ5RmNQZ2NIOVJUcTg?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T17:45:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Gold Breaks Out as Quantum Fears Overtake Bitcoin"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "773bead2a3abe2f24654264c",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T17:36:28+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say"
     }
   ],
   "ff_cache": {
@@ -3462,6 +3462,7 @@
     "9e5ffa547f97995a87959cf2": "2026-12-03T12:00:41.804082+00:00",
     "9eb09662e92f623814007817": "2026-12-02T08:45:27.439130+00:00",
     "9ed9140d32bafa712d0735af": "2026-12-02T00:00:53.302846+00:00",
+    "9eed07e64063ba63cdff68e9": "2026-12-04T21:00:38.478079+00:00",
     "9f11588bba2b1486d8b8123b": "2026-11-30T13:00:47.675671+00:00",
     "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
@@ -3520,6 +3521,7 @@
     "ae0aafef75510ff69bef00f6": "2026-12-02T20:15:28.597304+00:00",
     "ae142b91d196cf95760c7d42": "2026-11-30T07:15:28.850851+00:00",
     "ae3b7632d5dbf57d3f518074": "2026-12-03T22:45:26.927173+00:00",
+    "ae679925d14d4f0e89638ded": "2026-12-04T21:00:38.478079+00:00",
     "ae6ecb705ad14ff51148c59f": "2026-12-03T09:15:28.449822+00:00",
     "af222f6fca636509d0e23bc5": "2026-12-03T10:45:44.628956+00:00",
     "af4a32ce4dde67252c3462a8": "2026-11-30T13:00:47.675671+00:00",
@@ -4094,6 +4096,7 @@
     "65b61d6d1339e0cb": "2026-11-28T13:15:27.546430+00:00",
     "65bd6bd3336deea7": "2026-11-30T18:00:49.125837+00:00",
     "65beac1957bb2843": "2026-12-01T18:00:42.134692+00:00",
+    "65ee2632278d36eb": "2026-12-04T21:00:38.478079+00:00",
     "663a8eeb5d35aa0c": "2026-12-03T19:00:49.081433+00:00",
     "666b103b262e46b3": "2026-11-30T05:15:26.262185+00:00",
     "66a181e10b93a85a": "2026-12-04T07:00:48.799112+00:00",
@@ -4119,6 +4122,7 @@
     "6de05f89645964cc": "2026-12-01T02:06:40.194853+00:00",
     "6e6132ddc2490684": "2026-12-02T06:30:40.426598+00:00",
     "6ed94bc2e9fae744": "2026-12-01T04:30:33.570066+00:00",
+    "6efd6d19cfe5ee33": "2026-12-04T21:00:38.478079+00:00",
     "6f0cf1be96137daa": "2026-11-30T18:15:26.502579+00:00",
     "6f282056a1a02a18": "2026-12-04T18:00:38.898090+00:00",
     "6f3587f06ca1425d": "2026-12-02T13:00:50.209323+00:00",
