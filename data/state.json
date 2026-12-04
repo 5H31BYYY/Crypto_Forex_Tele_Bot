@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "0ead06159d73c5797642cf43",
+      "link": "https://www.investing.com/news/economic-indicators/canadas-ivey-pmi-falls-to-fourmonth-low-in-november-5067644",
+      "previous": "",
+      "published_at": "2026-12-04T15:18:24+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Canada’s Ivey PMI falls to four-month low in November"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -25,6 +38,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Michigan consumer sentiment rises, surpassing expectations"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "988a9d91925e2156725fd486",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T14:52:21+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%"
     },
     {
       "category": "crypto",
@@ -2573,32 +2599,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Readout: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "59c95973f9ef83f661a9ebf5",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW1ZbUJ4RkpzWE1BRVdDazJvUlFieDdXejlSRi1yNWk5VkxUMUpGeHdfem52cnZXak94UU5QQU4xQWthTVp5NDlHeVI1UUdLRDF2dWZzTVdHdTF3OW51cVVkUkFqQWxHTU9KV3AtRy0yT3FfMUp5SWxnQklIclR5LUwxOXBDRlMtN0JRdFdXLXZvNjc0VVN2cldSaGE5VC01dzVjNW1FUTdLbjh2bDVmWFprelh4NkQ2QTVnSUNB?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T14:36:02+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "EXCLUSIVE: Struggling Trump-linked crypto venture files share consolidation plans under threat of delisting"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b292ff7e11b6d083212c243b",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHB3Q2NBR3ZXc1NnRW1pSG9ZSURaODJpa1FCOU5na1gwUDF4MTlZSVRjX3JSOWFBZzNSaUdROXpFc2I1WW5Vc1V1anJLZTgwVGZWTWh2NTEwMEhiZDJxZElORFZRVWJQa2YyVC1fdEV0V0ZrMFpQcVdldDhNRWNlcjNoRXJxb3RoR1FFTlFxRUxEeXJ3c0ZyWWRrcjPSAaIBQVVfeXFMTUdQRkROTE1MN09sMEVkbElha3JOT2paeWpoQXpodHVaYTZsRGsxNTFQWmlyZ1VITGI3Z0dsQkpzLUNEcWlGQVZSOG10bjE0RTVmTDJFZFNRZWZrbV9sWGpWR3BlX3dOWFFVVC1KSDc3bXpwVEVMdU5VdWdSM01ET0EtakJ6T0xyT04wTmYwVGN1cUU3ZFp5N0czQlFfSWhMN3pR?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T14:35:40+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Japan Finance Minister Katayama held an online meeting with US Treasury Secretary Bessent"
     }
   ],
   "ff_cache": {
@@ -2981,6 +2981,7 @@
     "0e0ca3433e31d66a247e68e6": "2026-12-01T03:00:39.444614+00:00",
     "0e7222cb09f10643339aec31": "2026-12-01T14:00:41.815989+00:00",
     "0e827775b700a8376d30ad23": "2026-12-02T14:00:42.152662+00:00",
+    "0ead06159d73c5797642cf43": "2026-12-04T15:30:44.113949+00:00",
     "0ed20b89c67977fe3ea2f9e3": "2026-12-02T09:00:42.778498+00:00",
     "0f128621ed8dc1d8e5baac6d": "2026-12-01T10:00:41.192693+00:00",
     "0f66cf0a9598798f33df9571": "2026-12-03T10:00:40.124399+00:00",
@@ -3446,6 +3447,7 @@
     "97cc4a62bc17d81e434f1f0e": "2026-11-29T23:15:28.458983+00:00",
     "97d95f1421953d5b724da00f": "2026-11-27T17:04:10.924535+00:00",
     "9832a5689a56094bdd0577cd": "2026-12-03T04:45:26.794124+00:00",
+    "988a9d91925e2156725fd486": "2026-12-04T15:30:44.113949+00:00",
     "98bee0d2f10967c1cc27164b": "2026-12-03T06:00:40.393872+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
     "98f0e5a9e64de7e78da0f84e": "2026-12-04T12:15:27.041975+00:00",
@@ -4169,6 +4171,7 @@
     "7b06fc68a84869d9": "2026-12-01T14:30:36.086842+00:00",
     "7b1b3a0b8f8e7afa": "2026-12-02T16:00:44.927743+00:00",
     "7b3d4f241f91cadd": "2026-11-30T12:45:31.672051+00:00",
+    "7b76e5a5f8a9c67b": "2026-12-04T15:30:44.113949+00:00",
     "7bd87bc6fffa267b": "2026-12-01T15:00:46.154528+00:00",
     "7bdcc23293bd0b48": "2026-12-04T05:45:28.345975+00:00",
     "7be3cd8a1fa2ed09": "2026-12-03T10:15:30.239394+00:00",
@@ -4499,6 +4502,7 @@
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
     "dce4a8ff40d93329": "2026-12-02T12:15:31.200876+00:00",
     "dcf9668635802f0c": "2026-12-01T09:15:27.649441+00:00",
+    "dd1a5c3912e02373": "2026-12-04T15:30:44.113949+00:00",
     "dd4bec67f3726e78": "2026-12-03T14:00:45.988658+00:00",
     "dd5c62062da366a4": "2026-12-03T05:45:35.136748+00:00",
     "dd908e4b8dc382a4": "2026-12-04T09:30:36.495761+00:00",
