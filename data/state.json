@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "c0eb242912d89345696c6ed3",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "previous": "",
+      "published_at": "2026-12-04T22:13:31+00:00",
+      "source": "The Block",
+      "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "f96f1ee9b5ce1c738704f500",
       "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Why is Strive stock sliding today?"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fba040cfef9107a2ac751a95",
-      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "previous": "",
-      "published_at": "2026-12-03T18:27:37+00:00",
-      "source": "CoinDesk",
-      "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets"
     }
   ],
   "ff_cache": {
@@ -3586,6 +3586,7 @@
     "c054b4663bfb14e5f2259fb4": "2026-12-01T11:30:45.917765+00:00",
     "c0796e391065fc4ebd6070b1": "2026-12-03T20:45:30.607831+00:00",
     "c0e9f6c40492211dd55f4567": "2026-12-03T07:15:27.185166+00:00",
+    "c0eb242912d89345696c6ed3": "2026-12-04T22:15:29.646511+00:00",
     "c0ebd965c045b689d531ec8e": "2026-11-28T12:18:37.946202+00:00",
     "c11979d173612f14d104cf1b": "2026-12-04T13:00:43.287229+00:00",
     "c2150fd40c30392becdefea2": "2026-12-04T16:45:27.376994+00:00",
@@ -4522,6 +4523,7 @@
     "e25b0bdc50215ca6": "2026-12-04T17:30:36.412107+00:00",
     "e26de057482ee565": "2026-12-02T04:45:30.235124+00:00",
     "e3729565ecf81968": "2026-12-03T18:00:42.910670+00:00",
+    "e39de50558dc9df4": "2026-12-04T22:15:29.646511+00:00",
     "e3d2ab08bcc43f3f": "2026-12-02T14:45:28.247547+00:00",
     "e532f9ec945d07f1": "2026-11-30T16:45:27.618600+00:00",
     "e62624a28f5752bd": "2026-11-30T08:30:34.181514+00:00",
