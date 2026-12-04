@@ -1461,6 +1461,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "f646e11afe178d113b5acc06",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ZVRUQwMHl4Y0xKZjZoS2txTmdIaXhITnRaX1ZvWk9uTXhYQ3phOU0xN2FxMEE1Yk9nSjJoMGFNN0VPUFRROEpTeGNwMnp3MTFJLUJ3SC1PS21lZksxRVZkNXJYRk9yekpSZklNQ3pEc0xZcy04bVRxX3NlQmZsN04xR3h4MEgxeTlrRjVFaUsxMmIxdmZCRDFvenhHV0s1UlJDdXRMZGFrWkZVTUdGY29IWVROYUNfdWc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T08:20:35+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "b49e191613033287781fd589",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bullish Inc stock hits 52-week low at 17.45 USD By Investing.com - Investing.com UK"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fb065d510c76f782a2572715",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVZncS15T19hOWhvekxMVzBzUVBDTHJJRG4wS2xkYWdjRkYxT1Z1Y0pYd1R3OXhEa3RLa3liQjRoV3Q2QVhqNGszVE84YkRqbFpHV19wejBLM3lVV1pZMFBXY1FORVRvQ1FJd2NTNUR4SkVCa3pnbDJRTHg0a09aNE5KbEt4aGk2U0FJNXpnX2VvZDlqR0VNdmNzc2pyNDJNSzB4Vzdn?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T19:57:33+00:00",
-      "source": "CoinDesk",
-      "summary": "CoinDesk",
-      "title": "- CoinDesk"
     }
   ],
   "ff_cache": {
@@ -3759,6 +3759,7 @@
     "f51ec32ccc125a6380dd0dbe": "2026-11-29T23:45:25.220784+00:00",
     "f54b446d49b589add69239cd": "2026-11-30T12:00:45.330887+00:00",
     "f642140e677b75b3aa13bd0b": "2026-11-30T15:30:37.673964+00:00",
+    "f646e11afe178d113b5acc06": "2026-12-04T23:30:35.913389+00:00",
     "f654941b6a593cfd1f0d6bb4": "2026-12-01T08:45:29.862645+00:00",
     "f6aaaadf048d78d7b2bb4c13": "2026-12-01T22:45:29.664523+00:00",
     "f721177d9fc2107616fb8039": "2026-12-02T07:00:40.620868+00:00",
@@ -3852,6 +3853,7 @@
     "1447aa3174c56f55": "2026-12-03T16:15:28.513763+00:00",
     "14c19f12eb70fd6f": "2026-11-30T07:45:32.824522+00:00",
     "14d4a8e7c7b2a73b": "2026-12-03T07:30:36.641847+00:00",
+    "14e690f55cee5213": "2026-12-04T23:30:35.913389+00:00",
     "14efa8dc9af2663d": "2026-12-01T03:30:39.139221+00:00",
     "15470f2f6968e2ae": "2026-11-28T13:15:27.546430+00:00",
     "156f512e2be96281": "2026-12-03T15:15:29.495087+00:00",
