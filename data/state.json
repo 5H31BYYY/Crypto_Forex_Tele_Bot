@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c5b857c02d5c7fe6338d7023",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWhLN2s4RTE3SzZ4VEJEeXlaakZFeXFTUTNwNUJFUlRhRGZ1THA0Vm5fNTk1VGRQWlhRbmcyQTRTa3R5NHo4QnJkSnR4U3RBemNsd0lfYmRReEVBZGQwS2NBdHRwZi1OWVZWUG9HN0w4M3ZJZF9hZ1J6Z3c4aUpNRGp3VGVRY0drMm11alEtcmttbmQtYWppRTdCZkExMHRiakRTb0pWRHgzcWxTTzV1S0FQZTM?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T13:37:04+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -40,6 +53,19 @@
       "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4db075ade7a1dc531e9e04e3",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVGxMdkFMT2xkNGp6bmxlamstWHE2cjlqNko2WUxQM2c2dmJvV19GU0NrNW5XcEZXUU05Z0ZscktmaGFUamFiZmZHM2F3bFdXdnNBdDJoWE1yY1lOMEh3elFNUGVRVjV5UjhKQ3JGejRKckd0MWNmSC1tM2tfRUlfYjNBN0FYRDZOY1ViQWhhZm5LQdIBkgFBVV95cUxOVGxMdkFMT2xkNGp6bmxlamstWHE2cjlqNko2WUxQM2c2dmJvV19GU0NrNW5XcEZXUU05Z0ZscktmaGFUamFiZmZHM2F3bFdXdnNBdDJoWE1yY1lOMEh3elFNUGVRVjV5UjhKQ3JGejRKckd0MWNmSC1tM2tfRUlfYjNBN0FYRDZOY1ViQWhhZm5LQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T12:33:17+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Friday's US jobs report is expected to show a labor market that's back to slow growth"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -51,6 +77,19 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "Crypto Daily"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "8c9ca75a7132cb637a4b6f13",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3d4cW1iMHVzc1hjRDBmRkpwUkJKMXI5MGhXVzkxeGd4MzBVYUdEQVRUTlhmaDBSLWhwXzVseHR1dEdZQ3hwZlVYd3ZXaG02ZVBLS1lqaXRReWVIVDN3NzlhSzJwa2N1UWVVbHVPdlBaZGFpbnBlS014RUJ1bW9fU05Rd3U3a0ZOa21wTUdsZHBZeWlKMVhHV2xmWkhzNllR0gGmAUFVX3lxTFBsdzF3c3BSNWdEeU5weEVydFZfcjY1SmZkUTBoTGs0cEVuaFo0R1lUZDRFRFZnN0o3U3pyaU1XaEpWY2FqZklIMV9SZVR4eFFocENGRUd0bG9yU1VnS0M2aW9ZcUFWMTNTZFNYckhsZUcydG1qOGhtNUM5ckgyNUZ3YjNsMGJCZzFkNmtiWDdlam4wOTBMRy05dDdMcXd6bWRHYlZmQWc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T12:17:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Stocks Slump and the Dollar Jumps--Employment Report Ahead"
     },
     {
       "category": "crypto",
@@ -623,6 +662,19 @@
       "source": "The Block",
       "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
       "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "a44275c422996a12c076c5a5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEsyMGExT1RLc1ZvcWUzLVIzRlZhTWR4XzViX1g3TXFlRUhucTM4bUZTR0RNZVNBZ2gxM0kyT0J0Z0FQTjFGNTB2ejhP?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T05:41:57+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "VIEW India raises policy rate by a surprise 50 bps as inflation risks grow"
     },
     {
       "category": "crypto",
@@ -2547,58 +2599,6 @@
       "source": "CoinDesk",
       "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
       "title": "Sequoia backs new crypto trading platform Twilight"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bee8f5f4e12e0b60c2a3913a",
-      "link": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-      "previous": "",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "source": "The Block",
-      "summary": "Lido has launched a lending platform that aims to stop users from borrowing against stolen crypto and address liquidity risks.",
-      "title": "Lido expands into lending with checks for stolen crypto collateral"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3aab7f287bef45ccc074078e",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXVaMk1odFl4YkVZRlZGeUhiWGs4Unpab3J0Mi1oM0xKZndia3JaQ1NTNDRYZUVWMlNTdEFlaU9KQWFTX2JkYV9jYnFkN0Vza1U2S3djeHktYjdNbm1vTXEycWFaOXpMbzhWVEZwT053cl9lUExYLTZma0ZfWFNYRW05a2hBZ1o3VEdXaC1RMm1nYjRZSEJudlRmMGtqaGpiMlRhYw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T13:49:04+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Santa’s Rally Gets Hammered by a Crypto Storm - Investing.com Australia"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1d9ecd8f60623edab67d3ac6",
-      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-      "previous": "",
-      "published_at": "2026-12-03T13:48:25+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "US weekly jobless claims decline further"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "160fa2a70f72f2ed987975c3",
-      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "previous": "",
-      "published_at": "2026-12-03T13:45:02+00:00",
-      "source": "CoinDesk",
-      "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees"
     }
   ],
   "ff_cache": {
@@ -3205,6 +3205,7 @@
     "4d8520cb3d9569f1ca8bd558": "2026-12-02T22:30:45.389787+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
     "4d963e2c63524b247ec4dc17": "2026-12-03T14:00:45.988658+00:00",
+    "4db075ade7a1dc531e9e04e3": "2026-12-04T13:45:27.220427+00:00",
     "4f4b0069e5925daf937cc76e": "2026-12-04T10:30:37.828310+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
@@ -3388,6 +3389,7 @@
     "8b5f7e6290b05c06e8d83047": "2026-12-03T12:30:37.317521+00:00",
     "8b7cdda7d9d4a7cd2610a7d0": "2026-12-03T08:30:34.235034+00:00",
     "8c87b12ad21dfe944316f060": "2026-12-04T03:45:27.032305+00:00",
+    "8c9ca75a7132cb637a4b6f13": "2026-12-04T13:45:27.220427+00:00",
     "8cc8c1df5247fa8ccdaab507": "2026-12-02T04:15:38.643201+00:00",
     "8cdb192c7acbe21898725f51": "2026-12-01T10:15:28.825794+00:00",
     "8d009843a0fe89d0b31201e9": "2026-12-01T08:00:41.803282+00:00",
@@ -3466,6 +3468,7 @@
     "a2deb1a711d2729e974a8c9b": "2026-12-03T16:00:52.103196+00:00",
     "a3cb483ef8cfd8c39a00d274": "2026-12-04T08:00:43.243256+00:00",
     "a3e089db3feefbf951472b20": "2026-12-02T10:45:28.956015+00:00",
+    "a44275c422996a12c076c5a5": "2026-12-04T13:45:27.220427+00:00",
     "a4804ec4fda92de6734aafb3": "2026-12-01T14:00:41.815989+00:00",
     "a4e7ffa7d0c845fc42913cbb": "2026-11-30T14:00:41.741494+00:00",
     "a50957d175dd0a9738644925": "2026-12-03T12:00:41.804082+00:00",
@@ -3585,6 +3588,7 @@
     "c4ee80fedd510a7e3fb6834e": "2026-11-30T19:30:35.864299+00:00",
     "c5371418a6c8e405be35edd3": "2026-12-04T07:15:28.229446+00:00",
     "c58cf485fd7f96ac49467001": "2026-11-30T10:30:38.109947+00:00",
+    "c5b857c02d5c7fe6338d7023": "2026-12-04T13:45:27.220427+00:00",
     "c5d716b3fe5260c9917583b0": "2026-12-02T01:00:42.838560+00:00",
     "c5f4f2e5acd222dba0b05e43": "2026-11-28T12:18:37.946202+00:00",
     "c5f6874adc26255bd8b10dcc": "2026-12-03T09:45:27.036241+00:00",
@@ -3778,6 +3782,7 @@
     "02435d12992ec625": "2026-12-02T15:15:29.592688+00:00",
     "0275401ed2f673c2": "2026-12-03T16:00:52.103196+00:00",
     "027cd3693b4916b4": "2026-12-01T15:15:30.274730+00:00",
+    "029d88a5de334206": "2026-12-04T13:45:27.220427+00:00",
     "030863d3f3fdf9a3": "2026-11-29T12:45:27.736498+00:00",
     "03c4aac40f6467ef": "2026-12-03T15:30:36.953222+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
@@ -3815,6 +3820,7 @@
     "121f1c5614ef35db": "2026-12-04T05:30:36.619298+00:00",
     "123c5640f9570be2": "2026-12-01T01:30:37.851253+00:00",
     "125f0dea839e9ded": "2026-12-01T00:00:49.323613+00:00",
+    "138e77ca2176d162": "2026-12-04T13:45:27.220427+00:00",
     "139fe46c022129f1": "2026-12-02T14:00:42.152662+00:00",
     "1423998819f1d45b": "2026-12-04T07:00:48.799112+00:00",
     "1447aa3174c56f55": "2026-12-03T16:15:28.513763+00:00",
@@ -3834,6 +3840,7 @@
     "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
     "17bb93fb58a466de": "2026-11-30T17:30:44.105213+00:00",
     "17c7dbcb3829da8c": "2026-12-02T14:00:42.152662+00:00",
+    "17fe430f370f12f1": "2026-12-04T13:45:27.220427+00:00",
     "18325a48e81403d2": "2026-12-03T14:00:45.988658+00:00",
     "1962f0a950be3fa6": "2026-12-04T10:30:37.828310+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
@@ -3910,6 +3917,7 @@
     "310e014d6a36da10": "2026-12-04T13:15:28.959267+00:00",
     "3133fd64273f0c64": "2026-12-01T15:15:30.274730+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
+    "3156cc4bd6d39b3d": "2026-12-04T13:45:27.220427+00:00",
     "316c33f7e09ee04c": "2026-12-02T11:30:36.222017+00:00",
     "31714f705030c8a2": "2026-12-03T00:15:26.279555+00:00",
     "31a72438ccc5f9bf": "2026-12-03T12:30:37.317521+00:00",
