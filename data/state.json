@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "448625aed23eea970a89dcae",
+      "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
+      "previous": "",
+      "published_at": "2026-12-04T09:00:46+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -12,6 +25,19 @@
       "source": "Reuters",
       "summary": "",
       "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "467f6bb1941bec5779d20ec7",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQnNQeFpwNy1xcm1MMVFCT1M2ZmNZeDh3ZTR4aXh4anVqUHc4bU1nYUVHSzlyU2toOW1MSXhUTElkRzFCYXFsbmtGZ2JjbklDMVpadE9HNlZlMlBNd25Fd3lodlphNVphazRTX2VKakhlQlpKSVBra2ZkUzVYWUNBcUtKSEVkbmZVNnAxZGpwZ3g2cHBR0gGUAUFVX3lxTE9Cc1B4WnA3LXFybUwxUUJPUzZmY1l4OHdlNHhpeHhqdWpQdzhtTWdhRUdLOXJTa2g5bUxJeFRMSWRHMUJhcWxua0ZnYmNuSUMxWlp0T0c2VmUyUE13bkV3eWh2WmE1WmFrNFNfZUpqSGVCWkpJUGtrZmRTNVhZQ0FxS0pIRWRuZlU2cDFkanBneDZwcFE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T08:32:32+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "USD/CAD Pulls Back Off Session Highs to Trade at About 1.4257"
     },
     {
       "category": "crypto",
@@ -2573,32 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Ethereum Falls 10% In Selloff"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2442173b8b55eac0659bdc91",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS3I1MTBnV3lGRGtBOFNfeHhXMldUV0Q4MThzOG1lOEFfeEllVW54NGJVaWFmUWZsRFhWckN3YWR1V3BTb29FSVJjeFNuZ3lpRm1uQXBRVDlxaWpkdmhOeXZSVmJYaTNCc3ctVk43U0dMbnQ0QnJ6MjBqamRWR0tlb2doRGEwVUhyM3ozUVBaa2JnUQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:10:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Ethereum Falls 10.08% In Selloff By Investing.com - Investing.com UK"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "84e5781cd9e8f8ecbdaef050",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkwwTUxxUnFuVlhMcnpyNUY4VkN6c2EzSlFUNG4xODlJdTJsUWQ4RlRBWUo4bmVlb0ExaVFPYi1BWEhPSi1PSGFNUjNFZGhDYV9ZV3N2VHVVRlpsakxzM2NBTlBsdFl6R3hEVl9GM0JzS1VET3FFYVJyVklfbUxnbE41MHlWU25PYTQ5djc1bnVCdDlBYW9URDRacHdJSmFMbEdXM2JpQmJiRUFMMmc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:07:59+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Justin Mateen buys $4M in American Bitcoin shares By Investing.com - Investing.com Nigeria"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T08:15:29.737573+00:00"
+    "fetched_at": "2026-12-04T09:19:13.801130+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3157,11 +3157,13 @@
     "443bd68f85c9973607841c2c": "2026-12-01T16:30:35.201975+00:00",
     "44447fbbd287c84b5b673a4e": "2026-11-27T17:04:10.924535+00:00",
     "4449e1486b188504cf9b53fb": "2026-12-01T03:30:39.139221+00:00",
+    "448625aed23eea970a89dcae": "2026-12-04T09:19:13.801130+00:00",
     "45686af118c080a82cf9cfbe": "2026-12-04T04:30:36.179362+00:00",
     "457e001044517704d201b1bf": "2026-12-03T14:30:36.176280+00:00",
     "45f9b220325ed5af1ff42892": "2026-12-03T10:45:44.628956+00:00",
     "461b05ca1bb865d46b122ecb": "2026-11-28T12:18:37.946202+00:00",
     "464134388d5207e7f35286c8": "2026-11-30T06:00:39.322489+00:00",
+    "467f6bb1941bec5779d20ec7": "2026-12-04T09:19:13.801130+00:00",
     "46accf0c52e2966c9d0af38d": "2026-11-27T17:04:10.924535+00:00",
     "46b53ff5a2c0e4df8d51d4a6": "2026-12-01T15:15:30.274730+00:00",
     "47147cac1cf3819084a949ba": "2026-12-01T07:00:40.305769+00:00",
@@ -4048,6 +4050,7 @@
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
     "7158c82edecba0cd": "2026-12-03T17:30:38.104124+00:00",
     "715cd505f3290328": "2026-12-04T04:45:31.350020+00:00",
+    "716d75c6696521a8": "2026-12-04T09:19:13.801130+00:00",
     "717bbbaaaa4aede0": "2026-11-30T08:00:41.126944+00:00",
     "724937233e3cf899": "2026-11-30T11:30:38.118422+00:00",
     "7266505e2c685390": "2026-12-01T08:45:29.862645+00:00",
@@ -4193,6 +4196,7 @@
     "a15851bf402c02da": "2026-12-03T17:15:39.807448+00:00",
     "a1868925ae46b0ce": "2026-11-30T13:00:47.675671+00:00",
     "a1d3c713d1912837": "2026-11-28T12:30:12.941285+00:00",
+    "a1e1b2f62e1ca8a9": "2026-12-04T09:19:13.801130+00:00",
     "a1f04fab67923daf": "2026-12-02T13:45:29.108001+00:00",
     "a20ea94d87a486eb": "2026-11-30T16:45:27.618600+00:00",
     "a3302fd9affac35a": "2026-12-03T10:00:40.124399+00:00",
