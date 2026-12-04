@@ -252,6 +252,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "98f0e5a9e64de7e78da0f84e",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T10:02:26+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "3028f9904699d66ae7583287",
       "link": "https://www.investing.com/news/economic-indicators/uk-construction-pmi-hits-5month-low-as-housing-slumps-in-nov-93CH-5066676",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "U.S. Initial Jobless Claims Fall, Surpassing Expectations"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "10778a5e6726e3d41fb44a4d",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajhrbHpBTjdKSFY3eHV4bGJ5Wng5aDFRaURZSndwOEc1enlGR0pqam5UeERrNDNvdWtfREVTVFdkRnBIT2hSOVctWS03Z0VTX3NFZWZTR3dBY01hYXc3b3ByUlBVWnVzczl3ZDV1Z2hUS011alNGM1ZaUTQweWlxbGIwbkdnOWJiN3cybkxUd3pFeHp1XzduSUZB?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T13:30:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Why is Strive stock sliding today? By Investing.com - Investing.com UK"
     }
   ],
   "ff_cache": {
@@ -3430,6 +3430,7 @@
     "9832a5689a56094bdd0577cd": "2026-12-03T04:45:26.794124+00:00",
     "98bee0d2f10967c1cc27164b": "2026-12-03T06:00:40.393872+00:00",
     "98d950c0e64f66ce1fa09399": "2026-11-30T13:30:35.232568+00:00",
+    "98f0e5a9e64de7e78da0f84e": "2026-12-04T12:15:27.041975+00:00",
     "99c15bbb4f93abb3961b4803": "2026-12-02T11:30:36.222017+00:00",
     "99f083643ec14c931c3aca71": "2026-12-03T13:45:27.012860+00:00",
     "9a1cfeefa88fbcf793caedbf": "2026-12-04T03:15:26.907147+00:00",
@@ -4370,6 +4371,7 @@
     "c5a2bff76687f879": "2026-12-03T07:15:27.185166+00:00",
     "c5fafc7eaeb192a0": "2026-12-02T05:30:38.627162+00:00",
     "c614a9b8a6de4cd1": "2026-11-30T11:30:38.118422+00:00",
+    "c66b05d824039691": "2026-12-04T12:15:27.041975+00:00",
     "c6900e1038090f4c": "2026-12-02T18:45:30.241441+00:00",
     "c6c21a81889fd3e7": "2026-12-03T05:45:35.136748+00:00",
     "c758f168502c60ec": "2026-11-27T17:04:10.924535+00:00",
