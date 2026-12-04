@@ -5,6 +5,32 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "12f2849c980cd0c8883b5799",
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "previous": "",
+      "published_at": "2026-12-04T20:37:43+00:00",
+      "source": "The Block",
+      "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "6ed1f88ac6acf56f59a512e8",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0xwQXVOakFCNjM5R01BZ1ZsR1JkRDZMUzkxQUVvUWI2V1JjcFhvVklvdmp1UnVkUDFlOEpIT0htd3VESFBta0Yzay0tcDI5QlhXdkpZTldqZ0hMRy00SkdhSmpSVWRSMERHSVA4M0xVWnYzRzBrUEctbndDWmEtWGJrUDNjZm42VU1ET9IBkgFBVV95cUxNbGxuNFBYQWs3LXpGa0dtLVRWeDhUVkZXSTc0ei10SUFqamprQTgwSUZYVW5LbnFTamhJbFdYWUZQWUxCVkF4VTV0T0ROY1hmRHN5MTV6YWVUNE40bE9XOG9JVEY0b3ROOTZmakdzVzI4Rk9hVUVfN015Y1ptV3JmN2w4OF9EQVFGX3JDLU9xNkhZZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T20:24:26+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Trump: We Have To Lower Interest Rates, Have To Get Fed To Change Way Of Thinking"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "79b5731a47cd9b45bd7d8752",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
       "previous": "",
@@ -2573,32 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "827f9ac1ffffa72c673fd573",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak01S3B2OHpUZ0ZXT0RISDlhYVg3ZHFfWWVJQTU2cXBBUHpyMEl4LUdEZ1dZOVhSNjVrQ3pVdk5IR211TWpDLU1RX2YzdHVJcjB0dGU2bkZfU01wWHAycXJoNFh5YUY3ZlhnRXdnZC1fSnhzM0RVeTdoWjNSU1FCU01zZ1VVdzVHbHJpaVh1dkctMjNTMkUzdFI2NDg2YWlkN2RMWTdhREpDWXc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T17:34:46+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Why is Twenty One Capital stock sliding today?"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c309071bf2d3b9fab07d8744",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T17:16:37+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T19:30:36.489426+00:00"
+    "fetched_at": "2026-12-04T20:45:29.337957+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -2995,6 +2995,7 @@
     "11b73850908ab0b2fd5e557e": "2026-12-03T09:00:40.963118+00:00",
     "11eb9a8d98bd7794d341f58e": "2026-11-30T16:45:27.618600+00:00",
     "125c078f8ee1828d7770e2e9": "2026-11-30T12:45:31.672051+00:00",
+    "12f2849c980cd0c8883b5799": "2026-12-04T20:45:29.337957+00:00",
     "12fbf3d3c71216b2e4e68c7e": "2026-12-04T04:30:36.179362+00:00",
     "130c6f79fbb436644bb21ab1": "2026-12-03T18:15:47.424465+00:00",
     "1351908be892a14fe01a6266": "2026-11-30T15:00:53.296621+00:00",
@@ -3312,6 +3313,7 @@
     "6e183cc66b5852446cf2694b": "2026-12-01T13:00:54.364528+00:00",
     "6e4a2bf99d633f3f5e88c340": "2026-11-28T15:45:31.596423+00:00",
     "6ec8ac769c19acf9b44bf3c0": "2026-12-04T19:00:45.394694+00:00",
+    "6ed1f88ac6acf56f59a512e8": "2026-12-04T20:45:29.337957+00:00",
     "6f3d53c122c14cfb78d28d48": "2026-12-04T18:15:29.236313+00:00",
     "6f9479564a524c3eb327e6e3": "2026-11-30T10:30:38.109947+00:00",
     "6fb122613c4ebbd93e94a863": "2026-12-01T00:45:27.666272+00:00",
@@ -4048,6 +4050,7 @@
     "570cefde50546a9d": "2026-11-30T19:15:27.676535+00:00",
     "570d01735baae01d": "2026-12-04T18:30:34.323644+00:00",
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
+    "58d4d07cf6ed08b5": "2026-12-04T20:45:29.337957+00:00",
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
     "5966a78491d51821": "2026-12-04T12:45:40.320387+00:00",
     "59b6503c5c4f1f16": "2026-12-04T18:30:34.323644+00:00",
@@ -4295,6 +4298,7 @@
     "a6412706ded5477c": "2026-11-30T16:00:40.958022+00:00",
     "a6677d904761eec6": "2026-12-01T10:00:41.192693+00:00",
     "a6d75e3e60c22260": "2026-12-03T14:00:45.988658+00:00",
+    "a6e9a9e6a26f0c44": "2026-12-04T20:45:29.337957+00:00",
     "a76652bd424c212e": "2026-12-04T08:00:43.243256+00:00",
     "a7c4cfe060664e2a": "2026-12-03T10:15:30.239394+00:00",
     "a8bbd3e2bff1c967": "2026-12-03T12:30:37.317521+00:00",
