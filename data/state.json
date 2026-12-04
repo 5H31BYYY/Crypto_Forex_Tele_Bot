@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "abfed3f2ef35ea9486c74073",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFN6SlRlZ2xnd2ZNMWtTdUFMVzIweWI5Rk9yakdpMXhpZ1ptNlRaME9NZXVQWF9qbk5KWlEtcWpqLWZ6QkxGZmVwNWQzQ2RQdFNwX1BUVUEwX1pNb1dkbmlYZVY2LUl4ZU82LXZDaE9uQ2VGSi1yQXdEZnFfQ0RLcXpZYw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T05:37:44+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "From AI jitters to crypto nerves"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "3b907e2b61ccc5f14b3ed6db",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+      "previous": "",
+      "published_at": "2026-12-04T05:28:41+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2573,32 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin Falls 10.45% In Bearish Trade By Investing.com - Investing.com South Africa"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "baf6fae243808a577c8d328b",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmlhTmJZZWFsN21IcnhIcTNuQnYzTHJaT1djSndUWVB3N1p3T3pmNEdRVjFhd0VhQ1lFenlWdFhnMk5rdzR3cGhCRGF4WmtGVDctd0tnaHRUVVp4NS1tYVA4V2hhQ0ItdzhoU1AwQ0F6Mm5ESm5pUEVhZXd6OExRTmRyQzhsazZoUzhXY0pmYU5qTGpvd0hhTHJsU01QQzl3VXFOSGJmaDBqc25iVXBMM19ha3k4VE1L?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T10:07:30+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4ce63137883af225afc55c80",
-      "link": "https://www.investing.com/news/economic-indicators/euro-zone-business-growth-tops-forecasts-in-november-on-german-strength-5063782",
-      "previous": "",
-      "published_at": "2026-12-03T10:06:35+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Euro zone business growth tops forecasts in November on German strength"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T04:45:31.350020+00:00"
+    "fetched_at": "2026-12-04T06:00:40.614603+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3128,6 +3128,7 @@
     "3b37982298dfc18a2b1f664f": "2026-12-03T06:00:40.393872+00:00",
     "3b42aa7c5330480c29281ff7": "2026-12-02T15:15:29.592688+00:00",
     "3b67f463288d21fb03b876fb": "2026-11-29T21:30:38.384514+00:00",
+    "3b907e2b61ccc5f14b3ed6db": "2026-12-04T06:00:40.614603+00:00",
     "3c02c6a07b2a0e73e80c00bf": "2026-12-03T03:15:24.598196+00:00",
     "3c11b6997ae13b9bc37becec": "2026-12-02T01:00:42.838560+00:00",
     "3c903f2a7ab4f355c200ea3b": "2026-11-30T19:30:35.864299+00:00",
@@ -3439,6 +3440,7 @@
     "ab6a627817d69d2847d687f0": "2026-11-27T17:04:10.924535+00:00",
     "abb4380eec3f01e5d1795749": "2026-12-02T05:30:38.627162+00:00",
     "abb80691400fc7717c08fd87": "2026-12-02T09:30:35.327972+00:00",
+    "abfed3f2ef35ea9486c74073": "2026-12-04T06:00:40.614603+00:00",
     "ac0fce7d3f7af14eb720310a": "2026-11-27T17:04:10.924535+00:00",
     "ac17db66c5bdfcb1fa209d8c": "2026-12-02T16:30:48.009893+00:00",
     "acbfecc726fcf085cd25d09e": "2026-11-30T17:00:44.129248+00:00",
@@ -4074,6 +4076,7 @@
     "8b4d9cfd38080f04": "2026-12-02T19:45:26.643883+00:00",
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "8b868b4127593535": "2026-12-01T16:15:28.777623+00:00",
+    "8cb1b3983a5a3674": "2026-12-04T06:00:40.614603+00:00",
     "8cc55a23f7cc8473": "2026-12-01T09:45:30.656364+00:00",
     "8e41bb39d868745b": "2026-12-02T13:45:29.108001+00:00",
     "8f4a3e6e83aed5f0": "2026-12-01T09:00:39.509518+00:00",
@@ -4208,6 +4211,7 @@
     "b29ccabda36d83a7": "2026-12-01T14:00:41.815989+00:00",
     "b2eaec935db5cf6c": "2026-11-30T23:30:47.688764+00:00",
     "b326c6f43fa403dc": "2026-12-03T01:00:41.724486+00:00",
+    "b4265621ce94d534": "2026-12-04T06:00:40.614603+00:00",
     "b50b9ccdf5ee7146": "2026-12-02T01:00:42.838560+00:00",
     "b5229c80a07d0b58": "2026-12-03T10:15:30.239394+00:00",
     "b543c04629b1daca": "2026-12-03T11:15:28.181850+00:00",
