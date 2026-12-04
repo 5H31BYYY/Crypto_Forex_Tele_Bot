@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4f4b0069e5925daf937cc76e",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0prc1p1c1BwdUZpRVlMZGNuOFJpQUZmZDFIR2NFVWV5Qy1TWmZPa0hEdmdlX0J6dFlLSG9uZ1lhWkVJcmZ6RG5SNHplaEptSlRwbm1GVTd6aGJCRFBlalUyLS0yWkU0X0JnUWRILUxLRFBacXVYV3ZXVnVScHlEa2lFWGItb0dselpNYXJKZDhWU1ljdlczNnppTnVJd1FUX0JLR3dsRjV2dGx2QXNaSzZVcVA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T10:27:10+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "OpenAI revenue shortfall sends Nasdaq 100 futures down 2.2%"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "39a96053f2fb3ea3409308ae",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5QjFEUC1pZUVfT3NyYzBVS1JNUEJOV2V0V2JHRkpLU2xqelpBcDlQcnpyZGVPM1BZekprM0tyX0tLWmU5QjZmenFDdmNPUDhWUk1KR3ZkV08zMWowRjB5anRvcXB0ZGZScWVQeHUxVU5MSmotdU1uQVB3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T10:24:36+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -2573,32 +2599,6 @@
       "source": "CoinDesk",
       "summary": "Your day-ahead look for Dec. 3, 2026",
       "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "7bf33e87bcfefb6ae58aa903",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWZuLXdrMUpQYzl0Tm1qMlUyREdpNWtILVFvRlJOVFJIa0FRLUZqbTU4cUg5TGVmbXZFN0R2ZXg3ZXo1UFo5NldFcUJvZTV0bTVoSUFTbFowTTFvdjhSWmNidUhfcjg5NG4wSWhfSlJRemtiWnoxc3BhcG9TalBxdGI3Z28zZTNvWEpiT0dTMEJTQkVkU3c0bl9wT01Uck9lSk5oUnhtZFNURWVab21VMUN0MlBpbkRZ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:38:49+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "As the bitcoin (BTC) price wilts, quantum-resistant tokens are forging ahead: Crypto Daily"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9b4e77fdefe9a87f9fd7708b",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2xEdzNOT2VsblNMaDF5NzZNMjFta0UzTXBocE5oV3VQRmtQNHYydFRpM0c4VnpUNkFkWVhRLWNEYnVIR3laZ1hnNkl3TF9qZ1RzZkp0ZW1fRlpxei0wSGhMckhfdUdjbHBZMVpmTk0zeks2bmpqZ3Q3Wk1SUU4tTzJEY2Joc1pfYWpQdDRYaHZaRWhnV2dzSVBCS2E5SFNIYTczYlJDekZTUTN4ckxEVlIwWk5TbHVITGluOThTNV9DU1dKVGc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:38:41+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Form 4 American Bitcoin Corp: Justin Mateen (Director) For: 2 December - Investing.com Canada"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T09:19:13.801130+00:00"
+    "fetched_at": "2026-12-04T10:30:37.828310+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3126,6 +3126,7 @@
     "3890d4d9e5d46481fc248807": "2026-12-02T07:15:27.407760+00:00",
     "38e68862e5a8416633daae67": "2026-12-03T12:45:28.774603+00:00",
     "39178c6f1e05d6470e961220": "2026-12-01T20:45:28.027522+00:00",
+    "39a96053f2fb3ea3409308ae": "2026-12-04T10:30:37.828310+00:00",
     "3a3e64e56b99e73f71dae144": "2026-12-03T16:00:52.103196+00:00",
     "3a679e4b219ded690ceb709f": "2026-12-01T06:00:52.666847+00:00",
     "3afffb76ca21f43391c89802": "2026-12-01T09:15:27.649441+00:00",
@@ -3192,6 +3193,7 @@
     "4d8520cb3d9569f1ca8bd558": "2026-12-02T22:30:45.389787+00:00",
     "4d8df4b2126583a954374a2c": "2026-12-01T14:30:36.086842+00:00",
     "4d963e2c63524b247ec4dc17": "2026-12-03T14:00:45.988658+00:00",
+    "4f4b0069e5925daf937cc76e": "2026-12-04T10:30:37.828310+00:00",
     "4fd63d65bbe2433d8536a36b": "2026-11-27T17:04:10.924535+00:00",
     "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
     "50060c9ddb55130747ccf5b6": "2026-12-02T17:30:34.920830+00:00",
@@ -3802,6 +3804,7 @@
     "17bb93fb58a466de": "2026-11-30T17:30:44.105213+00:00",
     "17c7dbcb3829da8c": "2026-12-02T14:00:42.152662+00:00",
     "18325a48e81403d2": "2026-12-03T14:00:45.988658+00:00",
+    "1962f0a950be3fa6": "2026-12-04T10:30:37.828310+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
     "1aaa96cd3c129791": "2026-12-01T06:30:36.011740+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
@@ -4403,6 +4406,7 @@
     "db9420c61e7ddf89": "2026-11-27T17:04:10.924535+00:00",
     "dc0bfc1eb741c4f7": "2026-11-28T12:30:12.941285+00:00",
     "dc414a9bdbb26b6a": "2026-12-03T01:00:41.724486+00:00",
+    "dc50b92a7fefba36": "2026-12-04T10:30:37.828310+00:00",
     "dca5bc6f4104c604": "2026-12-02T10:30:33.724370+00:00",
     "dcad509c21ddcf1c": "2026-12-03T05:45:35.136748+00:00",
     "dccbb6ebc3787ff0": "2026-12-01T14:00:41.815989+00:00",
