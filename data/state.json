@@ -57,6 +57,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a9f0302c943ac1d35a2a2739",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOalR1bDRPTzdCVGoxc2VjUWVMNVFzUzBWT25PN3o5RHZtME5pSWdhdTJ2dmtaeUFKTGkwN1A5LWI4dHhZX29GZndyM2ZfTmkySU01TWo4Wi1lcTE2dmpYTlR2RWIzVFNLSzBNc0dTbUF6Q2RfdzVka0paMVpJenpCckRpYWJ2cXk4S0c0YThZRmFKVWNNNkJN0gGcAUFVX3lxTE9LNS0wVENUUGpQbFRJbUl0YUd5VmlQcGhrcFRsT1dsZV9FeWFLUTlpV0lRblE1RTMxa2M1M2Q0TC1yMEdpa1FCUl9BNlV3WkRnTDd3MVM2ank4M1NwQThNQWVORm1yLVkzLTM5cFo4NkNMXy1TR1JpdzNzamptR0ZmLS1Kcy1oaXVFVkZHTEo5R1lWbmlhbGNOSEtSRA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T03:29:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "9a1cfeefa88fbcf793caedbf",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcURLbXR3TlgyRW9heDdGUDNrb0dSbU9PWlNUcTY5UFdWYjNEQlFvb09oTkVGUHdZeGpyczRyNlNod2xKSkFYaFViQTBBNWxzb003SW1sRGU4SUo1U05mU1dzZlFCclN1QWR6c01YS19XTHh1M2JIVThmWnl6bTNXdkVJd3BTSEZoUlBoWS1hcUtOa09uWmxTZl9vRDd3UdIBowFBVV95cUxNUEFibjRNVHRTNWtueHNQWlpEZDc3S3F0a2ZBd0ZwelZ2ZkUtRE9FYW5iWXRhNHg3NllxS05lRHl5VlNPZEZzLVVheXlYM1BSamwyeUFpUTM4eG5LUDJ0bnZjdTNhQ0J5dXh0a3VKcGlHQm1oakNtb1AwQ1J3TjFYZjNPOERnYjJ6ZHN5Q2ExdHB4UFlVRVJRMnJIeUt3T3U4elpv?oc=5",
       "previous": "",
@@ -1773,6 +1786,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "f39ff4cf586079bb9cfa0bef",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnBKaE1UVjIyenVCZzlkZEpqVk5qTjJhMDFWNG8zam9DTDBpTUtHdl96VTBCRmhvSk1hQkt2bmltby1DaUxiUkxpUkNSNDNOZ0FoUkp0dF9nVU5pWWZ3Snc2anh5UUhDSUpsTGhGODExcmlkbFpLenBxTTRDRkJNTmRNb3lxU3V3TmF2WUVtNjAzV2ZlQXg5LUNheEM4dmZ5SHFYN0loTQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-03T13:25:09+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Key quotes from ECB nominees ahead of confirmation hearings"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "99f083643ec14c931c3aca71",
       "link": "https://www.investing.com/news/economic-indicators/uk-food-price-inflation-to-accelerate-in-2027-says-industry-researcher-5064429",
       "previous": "",
@@ -2573,32 +2599,6 @@
       "source": "The Block",
       "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
       "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2b552dcdc17db23f95bf77c2",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
-      "previous": "",
-      "published_at": "2026-12-03T09:53:00+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin Falls 10% In Bearish Trade"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c851928f65cb5664e5db7622",
-      "link": "https://www.investing.com/news/economic-indicators/france-services-pmi-rises-to-477-in-november-but-stays-in-contraction-93CH-5063762",
-      "previous": "",
-      "published_at": "2026-12-03T09:45:25+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "France services PMI rises to 47.7 in November but stays in contraction"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T03:30:37.332351+00:00"
+    "fetched_at": "2026-12-04T04:45:31.350020+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3320,6 +3320,7 @@
     "82c3240340e3957bf5bb1b2f": "2026-12-01T14:30:36.086842+00:00",
     "8329582064e2151b84dd67bc": "2026-12-01T08:45:29.862645+00:00",
     "836448bcf3d9eec37c8850c7": "2026-12-03T05:45:35.136748+00:00",
+    "839b9cee031e8b720ed11817": "2026-12-04T04:45:31.350020+00:00",
     "83a2440cf04a6831a8f17d52": "2026-11-27T17:04:10.924535+00:00",
     "840dd4664dfe73fa3f15a8a4": "2026-11-28T12:31:20.350160+00:00",
     "8467e968c47d600db98d26eb": "2026-11-30T08:00:41.126944+00:00",
@@ -3423,6 +3424,7 @@
     "a94292122cf7f5d19798cde2": "2026-12-03T01:00:41.724486+00:00",
     "a95ba35670bd00e14b0ccdce": "2026-11-28T15:30:39.472443+00:00",
     "a9b2b574e11ded8176b31145": "2026-11-29T09:45:26.189080+00:00",
+    "a9f0302c943ac1d35a2a2739": "2026-12-04T04:45:31.350020+00:00",
     "aa03fb8804afc40b4c1c95c8": "2026-11-27T17:04:10.924535+00:00",
     "aa143e8116790bb00e744c04": "2026-11-30T11:30:38.118422+00:00",
     "aa3ceb434f2a4acaccd69a96": "2026-12-01T19:15:30.871091+00:00",
@@ -3646,6 +3648,7 @@
     "f2a09457b2674fca7000af79": "2026-11-28T12:30:12.941285+00:00",
     "f350982f7274b2813d695b34": "2026-12-01T10:15:28.825794+00:00",
     "f3732a9b2904c909a2d3834f": "2026-12-03T01:30:37.848411+00:00",
+    "f39ff4cf586079bb9cfa0bef": "2026-12-04T04:45:31.350020+00:00",
     "f4a073e08d69580005d3fa23": "2026-11-29T20:00:41.421622+00:00",
     "f4f8828724c8397de31d82d3": "2026-12-02T00:45:26.875555+00:00",
     "f51ec32ccc125a6380dd0dbe": "2026-11-29T23:45:25.220784+00:00",
@@ -3803,6 +3806,7 @@
     "2edc058b0a7a1f60": "2026-12-02T01:00:42.838560+00:00",
     "2efa128d7306dac6": "2026-12-02T17:00:47.788875+00:00",
     "2f2ec14b92447725": "2026-11-30T08:15:27.039070+00:00",
+    "2f2f7d84dfe7c1f1": "2026-12-04T04:45:31.350020+00:00",
     "3035749951162be5": "2026-11-27T17:04:10.924535+00:00",
     "30c369efe09fb28c": "2026-12-04T01:15:27.636506+00:00",
     "30d091bec61fd443": "2026-12-01T19:45:27.913256+00:00",
@@ -3967,6 +3971,7 @@
     "67040cad0d25500c": "2026-12-01T12:15:29.540372+00:00",
     "673806412ea319c3": "2026-12-04T04:30:36.179362+00:00",
     "673bd43ce12017fc": "2026-12-03T09:00:40.963118+00:00",
+    "689fa8bdbc3ad837": "2026-12-04T04:45:31.350020+00:00",
     "6a3c1006747597e4": "2026-12-02T16:00:44.927743+00:00",
     "6a810128688ed4a0": "2026-11-30T10:00:41.644786+00:00",
     "6afab707e8abed12": "2026-12-02T22:30:45.389787+00:00",
@@ -3986,6 +3991,7 @@
     "6fe0438ca28b6421": "2026-12-01T16:00:43.769612+00:00",
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
     "7158c82edecba0cd": "2026-12-03T17:30:38.104124+00:00",
+    "715cd505f3290328": "2026-12-04T04:45:31.350020+00:00",
     "717bbbaaaa4aede0": "2026-11-30T08:00:41.126944+00:00",
     "724937233e3cf899": "2026-11-30T11:30:38.118422+00:00",
     "7266505e2c685390": "2026-12-01T08:45:29.862645+00:00",
