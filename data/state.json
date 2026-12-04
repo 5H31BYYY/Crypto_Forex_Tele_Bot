@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "2c8f7d5912fc4011098b539a",
+      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-falls-10-in-rout-5068249",
+      "previous": "",
+      "published_at": "2026-12-04T22:42:00+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Litecoin Falls 10% In Rout"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c0eb242912d89345696c6ed3",
       "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Wall Street mixed amid crypto rout, Nasdaq turns higher as Huang grilled by Senate - Investing.com India"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2b40367838f720c69b9186cf",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSzdybE5kV0pHdmdHYkxYOXlENzZpd3EwZ1QxS01VUS1DeEphRFFoZFIzV0t3enJweW1yTjVfV3paVWpDMXRkT3NEZEE1c1F3UE9OWHVzSWRwby1xbFdKZkJoM0NranRxdndGWWdicXgtSk5tVUxqVnUydXJVUFJCZGJYX0VzM3RJSTI4YlJ2ZlVmbHJhUjNSU3Fncw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T18:38:05+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Why is Strive stock sliding today?"
     }
   ],
   "ff_cache": {
@@ -3101,6 +3101,7 @@
     "2b31cfbd34e55d9265982665": "2026-12-02T19:15:32.396695+00:00",
     "2b552dcdc17db23f95bf77c2": "2026-12-03T10:00:40.124399+00:00",
     "2c60946b491a1fc561132395": "2026-12-04T14:00:42.282194+00:00",
+    "2c8f7d5912fc4011098b539a": "2026-12-04T22:45:26.559377+00:00",
     "2cf5e444a18b4b2d497e5c97": "2026-12-03T13:30:49.705732+00:00",
     "2d59c6ed4e155e8c43deee35": "2026-11-30T22:15:26.615699+00:00",
     "2dd7b2f378f94aff13e4ef4e": "2026-12-03T21:00:42.329206+00:00",
@@ -4304,6 +4305,7 @@
     "a487ccb06b9575cd": "2026-12-01T03:00:39.444614+00:00",
     "a49051e69972b9a6": "2026-12-01T06:45:30.223476+00:00",
     "a4d780e2a98d8ea8": "2026-12-01T05:45:29.896348+00:00",
+    "a4e191a1a36fe272": "2026-12-04T22:45:26.559377+00:00",
     "a4fa06c4d70c0238": "2026-11-30T01:45:26.141928+00:00",
     "a53bb885248ecfa6": "2026-12-01T07:30:37.848845+00:00",
     "a611c3b97efc1fa9": "2026-11-30T23:00:41.695459+00:00",
