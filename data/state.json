@@ -14,6 +14,32 @@
       "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "1606bf69c1b75a32238c9921",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
+      "previous": "",
+      "published_at": "2026-12-04T09:38:09+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "54d35433de448ef15248a236",
+      "link": "https://www.investing.com/news/economic-indicators/uk-housebuilding-slump-hits-broader-construction-sector-pmi-shows-5066641",
+      "previous": "",
+      "published_at": "2026-12-04T09:36:22+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "UK housebuilding slump hits broader construction sector, PMI shows"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2573,32 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "U.S. futures slide, Bitcoin tumbles as AI security warnings dent risk appetite - Investing.com Nigeria"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c4b578a49a31fc0d36e0a712",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWmlCZlJ2cVd5b0dqUnhnenJRZWtGSF8yN3IzMDZQeUpXRUh4bmFkdW1HaExhcmVNbkkzZnJmenByZFJ1OFZWTDg2d0NDWjBRLWc0LXF4RWkzU0pnNDRUSV9VbjZaTkxoNGJxa3NRdVktd2kxcWtQTXZZUXQ2dW1vLXc4M2VBMFotSk5aM3NJZ1hLN0x4NVZnaDJWS3VNQTZPMXE4WnRRR0NnUjR0RTVqb2twbTluN3ROdlE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:15:34+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "ZEC news: Zcash developers line up quantum-resistant 'Bonsai' upgrade as NSA warns of AI risks"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c1051e7234f62319fe638e28",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGN1aEI5UlQxbUdLY2xUTFdqSnhINjJuT2JoV0xpOTh3YzNfaE41VW5BX1Mza1JzLXpDWVl0LXhSUnRtdnJfVlNyUEJhVWRlSWVIdF9rU1VReGd6eVZvYnFYLUhPRi0tVW1xOVpwVDhkM1NwZE9PUGFKSHpOQTNIaTA3NFFjTEVPUDkwejlUUkpIRzIxZmxNcmxqQU0zVXo1QUpRUXgzempIM2hNckE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T12:12:46+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Justin Mateen buys $4M in American Bitcoin shares By Investing.com - Investing.com South Africa"
     }
   ],
   "ff_cache": {
@@ -3005,6 +3005,7 @@
     "158c08415e283e42d6883588": "2026-12-01T15:00:46.154528+00:00",
     "15b0f456310ecbd0264a9a4c": "2026-12-03T12:45:28.774603+00:00",
     "15be83113e8d2c3c068717ad": "2026-12-01T11:00:43.251119+00:00",
+    "1606bf69c1b75a32238c9921": "2026-12-04T10:00:40.143437+00:00",
     "160fa2a70f72f2ed987975c3": "2026-12-03T14:00:45.988658+00:00",
     "16217f1317b9b8bf119dfe27": "2026-12-04T04:15:26.519836+00:00",
     "167604810c01bd5275b112f2": "2026-12-01T22:15:29.665204+00:00",
@@ -3210,6 +3211,7 @@
     "54663add3a0d846690a0a9e6": "2026-11-30T22:15:26.615699+00:00",
     "5475e5602627b0a8b8f453c5": "2026-12-03T16:00:52.103196+00:00",
     "54d1afd9daca48d798822dad": "2026-12-01T13:00:54.364528+00:00",
+    "54d35433de448ef15248a236": "2026-12-04T10:00:40.143437+00:00",
     "554027ab295a56feba512732": "2026-12-01T10:00:41.192693+00:00",
     "554e60e4f17a7f52d960ca6d": "2026-12-01T05:00:40.769622+00:00",
     "5679cf9a85af057e09621d21": "2026-12-04T07:00:48.799112+00:00",
@@ -3955,6 +3957,7 @@
     "4c83424e1a6eb1c3": "2026-11-27T17:04:10.924535+00:00",
     "4c8a1b9697c7ebca": "2026-11-30T17:00:44.129248+00:00",
     "4c9a2cf7f96e386c": "2026-11-28T08:16:46.503039+00:00",
+    "4d4f9249eda18c51": "2026-12-04T10:00:40.143437+00:00",
     "4d5c970367ec161a": "2026-11-27T17:04:10.924535+00:00",
     "4e2aa83a330dbc56": "2026-11-27T17:04:10.924535+00:00",
     "4e99c84316816148": "2026-12-03T02:15:30.207801+00:00",
@@ -4104,6 +4107,7 @@
     "84a76022769994c7": "2026-12-01T02:45:28.754829+00:00",
     "84ad5cb9959d91eb": "2026-12-03T10:15:30.239394+00:00",
     "84c46486aff27d2b": "2026-11-30T09:45:29.178714+00:00",
+    "84e537389b1675b7": "2026-12-04T10:00:40.143437+00:00",
     "856fad1d270cb84f": "2026-11-30T22:15:26.615699+00:00",
     "85782d652964c3c1": "2026-12-01T17:30:35.485332+00:00",
     "8579cd7cb24cc70a": "2026-12-03T12:30:37.317521+00:00",
