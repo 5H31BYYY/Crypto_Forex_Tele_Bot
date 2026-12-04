@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "16217f1317b9b8bf119dfe27",
+      "link": "https://www.investing.com/news/economic-indicators/philippine-cpi-eases-more-than-expected-in-nov-at-lower-end-of-cbank-range-5066076",
+      "previous": "",
+      "published_at": "2026-12-04T03:53:24+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Philippine CPI eases more than expected in Nov, at lower end of c.bank range"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "9a1cfeefa88fbcf793caedbf",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcURLbXR3TlgyRW9heDdGUDNrb0dSbU9PWlNUcTY5UFdWYjNEQlFvb09oTkVGUHdZeGpyczRyNlNod2xKSkFYaFViQTBBNWxzb003SW1sRGU4SUo1U05mU1dzZlFCclN1QWR6c01YS19XTHh1M2JIVThmWnl6bTNXdkVJd3BTSEZoUlBoWS1hcUtOa09uWmxTZl9vRDd3UdIBowFBVV95cUxNUEFibjRNVHRTNWtueHNQWlpEZDc3S3F0a2ZBd0ZwelZ2ZkUtRE9FYW5iWXRhNHg3NllxS05lRHl5VlNPZEZzLVVheXlYM1BSamwyeUFpUTM4eG5LUDJ0bnZjdTNhQ0J5dXh0a3VKcGlHQm1oakNtb1AwQ1J3TjFYZjNPOERnYjJ6ZHN5Q2ExdHB4UFlVRVJRMnJIeUt3T3U4elpv?oc=5",
       "previous": "",
@@ -2183,19 +2196,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "7d2e86f75d53abbb2665989a",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcS1OVkI2RS1YU1lEQWJlUWZhajRXUUxwVXYtZ3NtenhDV1h6a2MyODloajZiOW85ZFhubVhycks1TnJCUnNGYkNxNUtFTTJLblVYLV9lbDRmbDdRaVhIUHpqNkdFbGkxOWI2OHNVSmdlZF9vRk8wREtKTkZ5SDNsTWl6cTl6YW5TSEpBMUVuZXBZNUd2QVVTOVJjLURhODVTY3NQaC1n?oc=5",
-      "previous": "",
-      "published_at": "2026-12-02T22:07:27+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: TRADING DAY AI nerves, dollar's verve"
     }
   ],
   "ff_cache": {
@@ -2600,6 +2600,7 @@
     "15b0f456310ecbd0264a9a4c": "2026-12-03T12:45:28.774603+00:00",
     "15be83113e8d2c3c068717ad": "2026-12-01T11:00:43.251119+00:00",
     "160fa2a70f72f2ed987975c3": "2026-12-03T14:00:45.988658+00:00",
+    "16217f1317b9b8bf119dfe27": "2026-12-04T04:15:26.519836+00:00",
     "167604810c01bd5275b112f2": "2026-12-01T22:15:29.665204+00:00",
     "16b7027feac30b5f313eed23": "2026-11-30T11:30:38.118422+00:00",
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
@@ -3693,6 +3694,7 @@
     "9d70530b3bd9906d": "2026-11-30T13:15:25.771455+00:00",
     "9e46395c5b909f4a": "2026-11-27T17:04:10.924535+00:00",
     "9e8d4f753102ef78": "2026-11-29T22:45:26.145544+00:00",
+    "9e99c8f4064065bd": "2026-12-04T04:15:26.519836+00:00",
     "9eb7a53fc6b84071": "2026-12-02T14:00:42.152662+00:00",
     "9ed2b1cd3b828858": "2026-12-03T06:00:40.393872+00:00",
     "9f126c95d67151e5": "2026-12-03T09:15:28.449822+00:00",
