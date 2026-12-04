@@ -1,6 +1,32 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "27dd3d5056210a57ea9282d0",
+      "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+      "previous": "",
+      "published_at": "2026-12-04T05:10:38+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "2b309c3e0f1dbbe62304865b",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T04:54:20+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -25,6 +51,19 @@
       "source": "CoinDesk",
       "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its...",
       "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7143f55c3842e6e558913250",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0FjWFpGcnc5c1N1NWFrS29WSmJhaDBFcTRlNGZGb0FEOUVSTUR5cnRqMDd1UlJfRUhrVlliWW1zeEE4bHlQMVNfYTVTdE9fS3VTWElpMVY5SjRHMUtQTzdyb1JGdEpDSDhzWXhIb05raEtFMF92VDNZd2UyTkQ5MWpZaURLSEloRzlzRTlhWdIBlAFBVV95cUxQWkRVeUVjSEV3QUtVMzloSUdaWTNPR0pLT3BDczhYMkxIN19kSkxKaGdVaXNDM0xFMFVQRTNtMks5dzN5NWxGSHR0WnRsTXpCMUVXQUZPRVJ3Q3kxQVFocDVCMl9SbHJ2aTJWa20wOWVCWFZsOElGaFdoSU1hZ2o1dVZFU0tQRVd3U0xrSTRSdzdxYW1r?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T04:14:00+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY"
     },
     {
       "category": "crypto",
@@ -2560,45 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Euro zone business growth tops forecasts in November on German strength"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "200360ce9a7318ffaf1ba763",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6ei1PZndnc0E1SEJXbVdZcHlIWG9KYS1kUjVBZVpuVndZOGktVWlDTGFQTk95S1RlSUg5MUlqRTRBM05WbElnWng1Ym9qaEM4azlCMXJYU2xWRUpkbG1uZzdBdmM3UQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T10:04:39+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "'Inflation has surpassed wage growth' | The Exchange"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "267c040e0e0bd7d2d2018d72",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQelRSUENDVEh5WmMwZmRJVDdya2JJZVpKbFV0N1lldWpUN2k5UWx1MXJVdnNmVTM2RFNhRmZTWGdBcUwxODN0b1JSQWtPREhoMHAwdmhGU3JRcE9raW5SSXhYb0FyQ1NyeXFlalItaXkzWUVzUEVWQkFIMXRxZ1ZXQ29fTDNFRE9mdFFFQjR30gGTAUFVX3lxTE84THVkSTRWWnVCcEw1ZG9GSHZmcUxFZHpKbGtPTktGVmd0aDhabTlHQTF6dEhOeHB6UWlDX1JKemN5ZmhqbmxWTHFOTXZ0OHIzR2F5ZVQ5QlBPbnpXb0dkX0VuT09heC1MbTB2X29SNDNLdTB0WjNMV3ptSWU1dnkxUHY1N1hGemFOS1Z2eHBQbERSaw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T10:03:03+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Industrial producer prices up by 1.7% in both the euro area and the EU"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "35890f85485711ac59b5334d",
-      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "previous": "",
-      "published_at": "2026-12-03T10:00:49+00:00",
-      "source": "CoinDesk",
-      "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
-      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning"
     }
   ],
   "ff_cache": {
@@ -3066,6 +3066,7 @@
     "277f8585986e11ca3e1d408c": "2026-12-01T12:15:29.540372+00:00",
     "27a40558b3caa3bcfae25da3": "2026-12-03T07:00:50.815883+00:00",
     "27c529c7b53e99ec379993b6": "2026-11-30T09:45:29.178714+00:00",
+    "27dd3d5056210a57ea9282d0": "2026-12-04T05:30:36.619298+00:00",
     "28766774cbdbfb1020124363": "2026-11-30T12:45:31.672051+00:00",
     "28774589fe898c0ae02580e4": "2026-12-02T12:45:26.246521+00:00",
     "287c320a80edca12a00d040a": "2026-12-02T12:15:31.200876+00:00",
@@ -3078,6 +3079,7 @@
     "2ad26e7e35919d1fce02716e": "2026-12-03T12:30:37.317521+00:00",
     "2adc1f5685d0513c76415f3e": "2026-12-03T16:15:28.513763+00:00",
     "2b2fa8ae78888251e49780b2": "2026-12-03T15:00:45.344309+00:00",
+    "2b309c3e0f1dbbe62304865b": "2026-12-04T05:30:36.619298+00:00",
     "2b31cfbd34e55d9265982665": "2026-12-02T19:15:32.396695+00:00",
     "2b552dcdc17db23f95bf77c2": "2026-12-03T10:00:40.124399+00:00",
     "2cf5e444a18b4b2d497e5c97": "2026-12-03T13:30:49.705732+00:00",
@@ -3274,6 +3276,7 @@
     "6fb122613c4ebbd93e94a863": "2026-12-01T00:45:27.666272+00:00",
     "70cd404744c00161ae19784f": "2026-12-01T12:00:41.389962+00:00",
     "711a9f204d27236ae8ee5482": "2026-11-30T04:00:46.015903+00:00",
+    "7143f55c3842e6e558913250": "2026-12-04T05:30:36.619298+00:00",
     "721ff54bee908503b01b9488": "2026-11-28T12:30:12.941285+00:00",
     "7223c7ddf9fbb1ae902755bf": "2026-11-28T12:32:57.123908+00:00",
     "72938c1aa6c5a7c34958a57a": "2026-12-03T09:00:40.963118+00:00",
@@ -3730,6 +3733,7 @@
     "10abde72e736d13c": "2026-12-01T13:15:35.949234+00:00",
     "116a0bd4a7fa96ff": "2026-11-30T23:15:26.487449+00:00",
     "11f6b4d3ac758646": "2026-12-01T15:45:28.388697+00:00",
+    "121f1c5614ef35db": "2026-12-04T05:30:36.619298+00:00",
     "123c5640f9570be2": "2026-12-01T01:30:37.851253+00:00",
     "125f0dea839e9ded": "2026-12-01T00:00:49.323613+00:00",
     "139fe46c022129f1": "2026-12-02T14:00:42.152662+00:00",
@@ -3753,6 +3757,7 @@
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
     "1aaa96cd3c129791": "2026-12-01T06:30:36.011740+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
+    "1b40ee560b6e1b4a": "2026-12-04T05:30:36.619298+00:00",
     "1b69724f334ef03c": "2026-12-01T18:00:42.134692+00:00",
     "1bcf8f5aae78748f": "2026-12-02T20:00:41.243772+00:00",
     "1bfb31c01c5b8906": "2026-12-03T06:00:40.393872+00:00",
@@ -4142,6 +4147,7 @@
     "a3d1bf078b0214de": "2026-12-02T10:15:32.516292+00:00",
     "a40f0e6f2c0d0a2f": "2026-12-02T15:00:46.211113+00:00",
     "a431ab89be3ed930": "2026-12-01T21:30:37.635129+00:00",
+    "a45ea9ad2cabea05": "2026-12-04T05:30:36.619298+00:00",
     "a469347ca82b2557": "2026-12-01T06:30:36.011740+00:00",
     "a487ccb06b9575cd": "2026-12-01T03:00:39.444614+00:00",
     "a49051e69972b9a6": "2026-12-01T06:45:30.223476+00:00",
