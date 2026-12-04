@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "ac539e8e66e5c5ac7a49f888",
+      "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
+      "previous": "",
+      "published_at": "2026-12-04T13:10:38+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "266bbf81629b5b90ee0dd3f5",
       "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "CoinDesk",
       "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
       "title": "Polygon brings payments to rival Base, even though its POL token gets no fees"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "eaa28e2363b689ef01af8693",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkNXT1hzTElzS2xNYThlaTVqVGFlUGw2WkcwQjFJWDhjSU9ZczZoN1ozTHZ2c21RdnFsS0pWaElKaENxNEk4UzZnb1J2b1hNbHRRQXV5bnloRV9Rc0dTNnZ6a3ZZa0lXWU13VXBTNEZyREw5aTZxeG50T3hKRF9QT0huYWZSa3Z2NDJoNGIweXhhUnRwYWtxcmxQSEtOblJXQ1dqMU5oTTlBWnhTTnYtMzlrM0YxN19SUzJiajkwMXBwTExlN0F1Q3BsZ0RoeEgwd0FMTXozMU8?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T13:41:46+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Strategy (MSTR) drops below 52-week low as Bitcoin selloff and index removal weigh"
     }
   ],
   "ff_cache": {
@@ -3498,6 +3498,7 @@
     "abfed3f2ef35ea9486c74073": "2026-12-04T06:00:40.614603+00:00",
     "ac0fce7d3f7af14eb720310a": "2026-11-27T17:04:10.924535+00:00",
     "ac17db66c5bdfcb1fa209d8c": "2026-12-02T16:30:48.009893+00:00",
+    "ac539e8e66e5c5ac7a49f888": "2026-12-04T13:30:35.080608+00:00",
     "acbfecc726fcf085cd25d09e": "2026-11-30T17:00:44.129248+00:00",
     "ad0c8c2340bae226f8b85fed": "2026-12-02T12:00:42.623863+00:00",
     "ad0f1acff21dea3bf04dd9e2": "2026-12-03T09:00:40.963118+00:00",
@@ -3981,6 +3982,7 @@
     "454fd6420816ba31": "2026-12-01T08:00:41.803282+00:00",
     "455f3dfed08af7b3": "2026-12-03T09:45:27.036241+00:00",
     "459e52730d3f0abf": "2026-12-03T01:30:37.848411+00:00",
+    "47a1bf1e07990b36": "2026-12-04T13:30:35.080608+00:00",
     "47d8d89b9d44564f": "2026-12-01T03:45:26.840142+00:00",
     "47e926b02e617241": "2026-12-01T17:30:35.485332+00:00",
     "47fe811bad822d96": "2026-11-27T17:04:10.924535+00:00",
