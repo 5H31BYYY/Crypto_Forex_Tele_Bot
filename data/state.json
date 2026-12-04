@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c22f88b36152debea6e0cc1f",
+      "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678",
+      "previous": "",
+      "published_at": "2026-12-04T16:00:23+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "US consumer sentiment improves further in early December"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Gold Surges Past $3,740 Amid Bitcoin Drop: Bull Trap or Breakout Before Jobs Data?"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "75cb329a7708bb9a1e33bccd",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGR0eHN0d3ZXeGwzXy1MM0RxaEZjeFJva2MzbDAzQ1MzLXlONGJmUkFiLW54WVp5N2pZdHZIM3FadFNvNkV1d19PODJQWnU2dHJ0WVgxUFRnUVVHekotVC1KVUJEelBVMTVzNjI4aTZBbWdKSGRNWmdUV244VGtrOHNpdGYwZTlrVU9zeVBDVGpiMXJzN1BoSVhPRXliblZJenc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T14:48:03+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "MicroStrategy stock hits 52-week low at $70.28"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T15:00:43.770415+00:00"
+    "fetched_at": "2026-12-04T16:15:29.596298+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3595,6 +3595,7 @@
     "c0ebd965c045b689d531ec8e": "2026-11-28T12:18:37.946202+00:00",
     "c11979d173612f14d104cf1b": "2026-12-04T13:00:43.287229+00:00",
     "c227b5aa4a7181774013fcbf": "2026-11-27T17:04:10.924535+00:00",
+    "c22f88b36152debea6e0cc1f": "2026-12-04T16:15:29.596298+00:00",
     "c29dad66c64c7543b8a43e76": "2026-12-03T09:15:28.449822+00:00",
     "c2c2e4610bb146328beba56c": "2026-12-02T12:00:42.623863+00:00",
     "c2cb486bbaa1afba3fde703f": "2026-12-03T13:00:44.276744+00:00",
@@ -4297,6 +4298,7 @@
     "9f893307f8cd1d58": "2026-12-03T10:15:30.239394+00:00",
     "9f8c66413a6da715": "2026-12-04T04:30:36.179362+00:00",
     "9fc86d067ac3ce3b": "2026-12-02T14:00:42.152662+00:00",
+    "a03eba8ad3654b2a": "2026-12-04T16:15:29.596298+00:00",
     "a067f6d8b6963587": "2026-12-03T09:15:28.449822+00:00",
     "a0c66607f013b740": "2026-11-30T18:45:28.632432+00:00",
     "a108a641219f381f": "2026-12-03T16:30:49.675253+00:00",
