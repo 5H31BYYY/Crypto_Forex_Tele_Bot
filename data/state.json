@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "f96f1ee9b5ce1c738704f500",
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "previous": "",
+      "published_at": "2026-12-04T21:46:45+00:00",
+      "source": "The Block",
+      "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "e768a163c34587de34f1231c",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-selloff-5068011",
       "previous": "",
@@ -129,6 +142,19 @@
       "source": "The Block",
       "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
       "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "4160f6f3ae4dfaed7e9f8bc5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T18:52:27+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: Bank of England urged lenders to upgrade quantum security as soon as possible, sources say"
     },
     {
       "category": "forex",
@@ -2573,32 +2599,6 @@
       "source": "CoinDesk",
       "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
       "title": "CFTC proposes new protections for retail investors as it embraces prediction markets"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "bd0052f3d2c03ba07b520927",
-      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
-      "previous": "",
-      "published_at": "2026-12-03T18:23:03+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "XRP Falls 10% In Selloff"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a91f152811c4b7a31b4d7aa0",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjU2Y1lWbWlrUEhJNHB1RkNHb3Vlc040NjNyRDRvTng1VVJqaktyUHhkTnY2WjFicUtKSkI1WUNxczZLUGlLQkVSUTFmZExWb3o0R1lmY0tvaWNRVWdqekhLWTFNclczS0dxRmQxVHIwZU5vcG55c2lqX3d5TXhPcE5NaTVsNmIzMTVNOUlHTU85UdIBlwFBVV95cUxOMmVHckFwNXFWeVhWaHBadEJrUE9MMlV2cFVTMUVsck9hTnNzTjU4TTFrdGwzTzVxOGhOc2hvMG5KN0c1V2FfWjFNWHNVdWZfQlJ0V2hVbFBXejQ4MXZMM2ktSlFHOVFPTS1naE14LUgwQk9xQkJSOEpSSjluVV9vb0hOOHBVdWdWQy01UjRDVFdzN1FtX21z?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T18:22:21+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "US dollar climbs on Fed rate hike expectations, safe-haven boost"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T20:45:29.337957+00:00"
+    "fetched_at": "2026-12-04T22:00:53.402467+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3168,6 +3168,7 @@
     "3f9377c60ed86526020a1b49": "2026-12-02T21:00:45.967400+00:00",
     "4098edf0b1a587eb37e04fae": "2026-12-03T16:15:28.513763+00:00",
     "4149cff038710da0c5e5cf16": "2026-12-01T19:15:30.871091+00:00",
+    "4160f6f3ae4dfaed7e9f8bc5": "2026-12-04T22:00:53.402467+00:00",
     "42a60df999cf88c52b9ac022": "2026-12-01T12:15:29.540372+00:00",
     "4376a9a6bdc06cf15944e16a": "2026-11-30T05:15:26.262185+00:00",
     "4398337964dc2119b7180e6d": "2026-12-02T13:00:50.209323+00:00",
@@ -3762,6 +3763,7 @@
     "f84bc141e5bcc31fef5ed78e": "2026-11-28T12:30:12.941285+00:00",
     "f8587d0e1f39b790a5d74d04": "2026-12-01T04:30:33.570066+00:00",
     "f907957be67e8eaef679c7a9": "2026-11-28T22:15:29.414309+00:00",
+    "f96f1ee9b5ce1c738704f500": "2026-12-04T22:00:53.402467+00:00",
     "fa1daa2b463c78aea3e3c96f": "2026-11-30T14:15:40.667179+00:00",
     "fa3075bd36da61397a370f5c": "2026-12-03T10:00:40.124399+00:00",
     "fa392bfc9a25b7fa4bf1074e": "2026-12-04T11:30:35.211658+00:00",
@@ -3855,6 +3857,7 @@
     "17fe430f370f12f1": "2026-12-04T13:45:27.220427+00:00",
     "18325a48e81403d2": "2026-12-03T14:00:45.988658+00:00",
     "1962f0a950be3fa6": "2026-12-04T10:30:37.828310+00:00",
+    "1973c44082fe6090": "2026-12-04T22:00:53.402467+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
     "1aaa96cd3c129791": "2026-12-01T06:30:36.011740+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
@@ -4261,6 +4264,7 @@
     "9ab06f285177b3d7": "2026-12-03T16:00:52.103196+00:00",
     "9ab93aa0387b6849": "2026-11-28T12:31:20.350160+00:00",
     "9ae11bd12a5bc618": "2026-12-02T13:15:33.651076+00:00",
+    "9b1821a7ebc339c8": "2026-12-04T22:00:53.402467+00:00",
     "9b8302f9ae251112": "2026-12-03T04:45:26.794124+00:00",
     "9bc2f546fa987fe0": "2026-12-02T22:00:39.119967+00:00",
     "9c13abc739ba9d00": "2026-11-30T08:00:41.126944+00:00",
