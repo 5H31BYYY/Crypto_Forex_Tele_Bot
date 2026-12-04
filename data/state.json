@@ -326,6 +326,19 @@
       "title": "Indonesia central bank remains in the market to stabilise rupiah after new record low"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "6ac2996e3056a793b36afde5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T01:26:30+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Settlers return to West Bank outposts after Israeli raid"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "CoinDesk",
       "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
       "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "aae87f826b29a90b61e9f54b",
-      "link": "https://www.investing.com/news/economic-indicators/uk-services-growth-beats-forecasts-despite-accelerating-job-cuts-5063772",
-      "previous": "",
-      "published_at": "2026-12-03T09:57:32+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "UK services growth beats forecasts despite accelerating job cuts"
     }
   ],
   "ff_cache": {
@@ -3258,6 +3258,7 @@
     "6a4b26c481f8a9e437ab09aa": "2026-11-29T22:30:35.124693+00:00",
     "6a60ad88167396b636673c82": "2026-12-02T08:45:27.439130+00:00",
     "6a87a48b13eef4bc0c9d4efd": "2026-11-30T18:00:49.125837+00:00",
+    "6ac2996e3056a793b36afde5": "2026-12-04T05:15:30.099778+00:00",
     "6ac65c8296357f4b17d36560": "2026-11-29T06:30:32.904418+00:00",
     "6acb7bbd02bc7baefec9d035": "2026-12-02T15:30:37.208207+00:00",
     "6b25860728bfc45813ea2568": "2026-12-02T07:15:27.407760+00:00",
@@ -3703,6 +3704,7 @@
     "04c43cb0479b9fb7": "2026-12-01T22:45:29.664523+00:00",
     "04d26907b5957d2e": "2026-12-03T07:00:50.815883+00:00",
     "053606520009e952": "2026-12-01T00:45:27.666272+00:00",
+    "056698b649be64cd": "2026-12-04T05:15:30.099778+00:00",
     "0670e7c69d75d0ee": "2026-12-01T15:15:30.274730+00:00",
     "0717a8a49212eb22": "2026-12-01T04:30:33.570066+00:00",
     "079b205164ec700c": "2026-12-01T09:15:27.649441+00:00",
