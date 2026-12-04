@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "c71ee935d59c49857167ed4a",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "previous": "",
+      "published_at": "2026-12-04T04:53:55+00:00",
+      "source": "CoinDesk",
+      "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "0088dc6433b675a560fd2bd8",
       "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "UK services growth beats forecasts despite accelerating job cuts"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0f66cf0a9598798f33df9571",
-      "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-      "previous": "",
-      "published_at": "2026-12-03T09:55:28+00:00",
-      "source": "The Block",
-      "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
-      "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns"
     }
   ],
   "ff_cache": {
@@ -3520,6 +3520,7 @@
     "c65545d533857b1d1944084a": "2026-12-03T03:00:39.760034+00:00",
     "c6b136900a32ff7458da9e0b": "2026-11-30T10:30:38.109947+00:00",
     "c700afccbe9d996e50d9794d": "2026-11-29T10:45:25.543881+00:00",
+    "c71ee935d59c49857167ed4a": "2026-12-04T05:00:41.096056+00:00",
     "c82ac4e46210014388824e71": "2026-12-03T19:45:30.126283+00:00",
     "c8459e684d0e0073a6719a4d": "2026-12-02T09:30:35.327972+00:00",
     "c851928f65cb5664e5db7622": "2026-12-03T10:00:40.124399+00:00",
@@ -4052,6 +4053,7 @@
     "88003976a83f5e33": "2026-12-02T16:30:48.009893+00:00",
     "880d61d3704bfea9": "2026-11-30T23:45:26.572343+00:00",
     "88659767caa0b500": "2026-11-30T01:15:30.720787+00:00",
+    "88dd62b4a7d4264e": "2026-12-04T05:00:41.096056+00:00",
     "88f767048f221b7b": "2026-12-03T09:15:28.449822+00:00",
     "892a9cdfb2754ba0": "2026-12-03T17:32:26.180067+00:00",
     "8940498a5d4770cc": "2026-12-01T16:45:28.212371+00:00",
