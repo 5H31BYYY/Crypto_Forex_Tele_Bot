@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "1797faac6036938be7c46930",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "previous": "",
+      "published_at": "2026-12-04T12:39:57+00:00",
+      "source": "The Block",
+      "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
+      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "84aa0caff9e9d0e3f603fad8",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWFxWGdEN25JVW1Dc1l5QW96ZWRZVDhFRFBHMUlheVhkQ2tsZmgwYS14Qmpha193aTFaUEFrZEw3M2d6SWNVc21FZi1zckVsVDd2NzZRempraWh1Y1p3b2JqT3BCcFBtekxfRF9kWDRmR3VLT2JHNmUtQVRxTThzekVWbDVfaWQ5dk9SVDVZQ0RmZ3didHdtSDctcHFDN21nZVpHU0dvbzdFUTdyOWlCWkl3UEltNFRDbXZNNDV3?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Coinbase stock: bull and bear cases as shares trade near 52-week lows"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d9093a421fe85d1a63cf386f",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaE9abm5MdkZKYjc3QmJuV2d3Y0FWZzFaZGdQeGtIOTVJYzhjWGl0VGdyRi1mUEZYNmRuaGU1dS1XSnlEbV91RnpfRzlwXzN0SFZEYzZpam1UMWZPblcxMHdrQzJERm1fcFNSWWp6TXFGc1k3eXk0NFF4UWpkVDJ4S3JGbV9KOEcz0gGOAUFVX3lxTFBHTDc4STZKTktnaFdTc0dOc0xkQUNRZjJ6ZzJJNlJpbGQwTzlKY1libl9yUEtDa0c5THp5UXJTcGF3REtOZkgwSzRMVHhfNXpuQkktbVJBMWFfTFlDQmxwN3p6VnluLXEwTXp5bGFielJfNFNYWmVsR3l6RE1TemQyZU9sRlphQ3ZoczE2VlE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T13:33:58+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "US Unemployment Insurance Weekly Claims"
     }
   ],
   "ff_cache": {
@@ -2929,7 +2929,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-04T11:45:26.863114+00:00"
+    "fetched_at": "2026-12-04T12:45:40.320387+00:00"
   },
   "last_digest_date": "2026-12-04",
   "seen_ids": {
@@ -3019,6 +3019,7 @@
     "17371b0b45350ca7b6b8a406": "2026-12-01T13:30:37.168935+00:00",
     "1789b399473a2c40419a0bc8": "2026-12-03T01:00:41.724486+00:00",
     "178c81730d4128e0775a20af": "2026-12-04T07:00:48.799112+00:00",
+    "1797faac6036938be7c46930": "2026-12-04T12:45:40.320387+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
     "186a256f4bde0e8cf8a152f2": "2026-12-03T10:30:41.608086+00:00",
     "1876543d88cecd4e67427f90": "2026-12-03T04:45:26.794124+00:00",
@@ -4026,6 +4027,7 @@
     "57ed6494483affc1": "2026-11-28T12:31:20.350160+00:00",
     "58c22c6cde370b87": "2026-11-27T17:04:10.924535+00:00",
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
+    "5966a78491d51821": "2026-12-04T12:45:40.320387+00:00",
     "59d9430187a27574": "2026-12-04T07:00:48.799112+00:00",
     "5a940889eee0f5d8": "2026-11-29T04:15:30.864474+00:00",
     "5a974bffd0283e35": "2026-12-02T18:15:31.157289+00:00",
