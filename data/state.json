@@ -1,6 +1,19 @@
 {
   "daily_items": [
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "266bbf81629b5b90ee0dd3f5",
+      "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
+      "previous": "",
+      "published_at": "2026-12-04T12:51:25+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Forex option expiries for the NY cut on Dec. 4, 2026"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Strategy (MSTR) drops below 52-week low as Bitcoin selloff and index removal weigh"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2339de4054ac71cb8b551b4b",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFJTZjZ6SEREajFocGFucmxWYjJxMXZKNUlmTlIzb1JnUkhIVkNPTG1LWHQ2WnFOZFR0OTl1YU8wRGhSNExjS21pVVMtaWt2RWpfd0JiWWVhQ2IyV1p0Q3lNY3hZV0lEdzBLbjd3clgwZDJwZHVtZVZZNGdkQkR4U3VDVU9NMjFrTGxpN3pfc2RTb1Fib0VVMEZR?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T13:39:20+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Sterling trades around 20-month low versus dollar"
     }
   ],
   "ff_cache": {
@@ -3070,6 +3070,7 @@
     "2545a2e83297bdbd46998307": "2026-12-03T17:15:39.807448+00:00",
     "2554a58ccf41ed3009b1a9ea": "2026-12-04T13:00:43.287229+00:00",
     "2561f9d302fc696f4fab5581": "2026-11-29T20:15:27.000238+00:00",
+    "266bbf81629b5b90ee0dd3f5": "2026-12-04T13:15:28.959267+00:00",
     "267c040e0e0bd7d2d2018d72": "2026-12-03T10:15:30.239394+00:00",
     "26c18529f97d06f65393a0b3": "2026-11-29T17:30:35.416717+00:00",
     "26e08f83e29945e8d186ab7f": "2026-12-03T17:00:51.443112+00:00",
@@ -3905,6 +3906,7 @@
     "3035749951162be5": "2026-11-27T17:04:10.924535+00:00",
     "30c369efe09fb28c": "2026-12-04T01:15:27.636506+00:00",
     "30d091bec61fd443": "2026-12-01T19:45:27.913256+00:00",
+    "310e014d6a36da10": "2026-12-04T13:15:28.959267+00:00",
     "3133fd64273f0c64": "2026-12-01T15:15:30.274730+00:00",
     "31532e840a95328a": "2026-11-28T12:18:37.946202+00:00",
     "316c33f7e09ee04c": "2026-12-02T11:30:36.222017+00:00",
