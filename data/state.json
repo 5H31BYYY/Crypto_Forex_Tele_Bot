@@ -1858,32 +1858,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b49e191613033287781fd589",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T08:14:32+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "India central bank sees no systemic risk in gold loans, urges restraint on auctions"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "482b50a81439acbab8c8a05e",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWEt0SmZvNXNNZTRVdE9QQ2ZJUnlldm4tbEZTdUJxOUxnX0pkOVRGd05Mekdham9UNjdYVTdISUR0ZjRQcGhwUDlBbHY3ZkhRa1FHaTcxQ2pDYVVqOERfTDNVeWtWdEE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T08:02:46+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Why rumors of AI breakthroughs have bitcoin spooked"
     }
   ],
   "ff_cache": {
@@ -2214,7 +2188,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T13:15:27.271289+00:00"
+    "fetched_at": "2026-12-05T14:15:30.174912+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -2937,7 +2911,6 @@
     "d195aaa3cebd5dcfde510728": "2026-12-04T07:00:48.799112+00:00",
     "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
     "d1bfbbe5bea8f0aadcd4060c": "2026-12-01T01:00:46.678306+00:00",
-    "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
     "d1c646c2d02bba3c41e8f3c2": "2026-12-05T11:30:47.352031+00:00",
     "d21bd315d0b11286527320f2": "2026-12-02T12:45:26.246521+00:00",
     "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
@@ -3728,7 +3701,6 @@
     "cad90b0e952ae596": "2026-12-03T11:15:28.181850+00:00",
     "cadff525c550d6f3": "2026-12-02T16:30:48.009893+00:00",
     "cae4455e2e5163b3": "2026-12-04T04:30:36.179362+00:00",
-    "cafdb40324ad895b": "2026-11-28T14:00:44.672156+00:00",
     "cb64c447821e9bad": "2026-11-30T19:30:35.864299+00:00",
     "cb6c3cd503d6d742": "2026-12-03T15:00:45.344309+00:00",
     "cb97040ba8008302": "2026-12-01T13:00:54.364528+00:00",
