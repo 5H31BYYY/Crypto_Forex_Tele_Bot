@@ -144,6 +144,19 @@
       "title": "World Bank aims to match record $100 billion funding round for poorest nations"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "23ac0d6dcd29ba870b1a590b",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybHFIb096WkNNYlVoY1dTR3hEX1l4VDlmTENpcWwzUzhZNjF0QVdEU0lkS3ZSQi0wNnA2WlNjTzdZS0g1eDFfU0pPbkwxUnJMMFhQRkVBa2FILXd2QkJFMUFGTXNTd3F5Y3NlOFFB?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T11:40:05+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "UBS Core BBG Euro Area Liquid Corp UCITS ETF EURd (UIQL.DE) | Stock Price & Latest News"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1351,19 +1364,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Soft November jobs report complicates Fed math"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d45631f4e633e400e6c92a79",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlJaN29UN09TT2hULUFIUnRBTXk1YkRPY0lNbDNEa01iVGRRWXlnMnoxbXM0cWNMckR0SlhrTm80ZTRWWVh1MzFJbTdRY0twVGthRmhqb0doWnBvaEdJcEF3UUM4MWZWekVpY01WcU1NTS1ieHZXZ09VQzFfYXFaRGV6LUstajlKeWxpY3htaXlTYXZ0TzdxbmpRd0ZNX0lfSFZN?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T14:02:59+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Bank of Canada to raise interest rates on December 9 and again next year"
     }
   ],
   "ff_cache": {
@@ -1825,6 +1825,7 @@
     "22aad543bbc71889886cc3d0": "2026-12-03T05:15:26.564685+00:00",
     "2339de4054ac71cb8b551b4b": "2026-12-03T17:30:38.104124+00:00",
     "2375ab11677ba5a109117f4b": "2026-12-02T16:00:44.927743+00:00",
+    "23ac0d6dcd29ba870b1a590b": "2026-12-05T20:15:27.546018+00:00",
     "243f41705fff6120742ee42f": "2026-11-30T09:00:44.759638+00:00",
     "2453b5ac6be7a753f0f0ad0e": "2026-11-30T20:45:25.265225+00:00",
     "24cf812e83be3a8d7ab43743": "2026-12-02T19:45:26.643883+00:00",
@@ -3261,6 +3262,7 @@
     "d66c01e904ffdae9": "2026-12-03T21:45:30.547927+00:00",
     "d68d3a50f4709e0e": "2026-12-01T14:00:41.815989+00:00",
     "d73edf6ba96c6248": "2026-12-03T17:00:51.443112+00:00",
+    "d75ae301ff034fa2": "2026-12-05T20:15:27.546018+00:00",
     "d786312b29ea54d8": "2026-12-03T04:30:35.084953+00:00",
     "d7a7a869a27547b0": "2026-11-30T12:45:31.672051+00:00",
     "d7b3a4b71896caec": "2026-12-04T18:00:38.898090+00:00",
