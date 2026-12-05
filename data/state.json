@@ -57,6 +57,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d21764f95ca8db7496fe4cae",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vZlNONzU3am1XUVFGSjNNekszdjNIb0l2aUQxYklZSEF5d3h2RHViNEo5MHljXzZPcTY5S3Vaa1hJSXlveUhRV3RlNnlBNzBqU1IzUGFCdFNUc0o3Y2hUY1hnMXhMMHkxQVVjamtR?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T18:43:56+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Calamos Bitcoin 90 Series Struc Alt Pro ETF - Oct (CBXO.N) | Stock Price & Latest News"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "573a59a42e544f139aa7356f",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vZ3JkbGoxU2dmRV9QeElvdGQ4OXBCZmpNNDNZay1EZnlfLUdTSHhUSUV3Y0haVXNpaklzY3Y0eVdBQllMWDYyZHA2enZIallHclVSX1JYNUdxel9JSmJFWjFsUVB3TURodmdZ?oc=5",
       "previous": "",
@@ -1117,45 +1130,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "64909256b01f4544b1abde12",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc01faEdCeVotOURaQmNwRDZfYno0Y095b2NETm12WmFaRDRnMmZhSzdEVlU1OWN4WUVCMmNPdDl3ZEk4WEFrdFZxWWZaMWdsNE5LVWhaSkVoV1Jkb05DVlk1RlctYkVxYTdZY1VjSkpFc3JLNXJyOEtKaUV6MjRuaTRJYS1ueGU0eXAwZzJEaXBENkV2TzVUcXM0RTlUb3FBVnlhWDB4cUJNMXcyLW93Si1NWHJaRC1yVmNEaTBJUQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T16:55:36+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "US unveils prediction market rules for sports, war, affirming support for industry"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "b2dd1adc6a711b81d66667fa",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQS05WE1JeXVlakZ3TUdpdnNmTkdXUE0tTUxQNldJdDVhVkpkTkl0cEVhWlo4SVRublllNEJnbUU2Mk5WYUxFZUY0MUZDMXQwcVRIZGlIYWNIcWdOTXNyc2J3dG8zc0lvbl9YeGNXLU9UU2FhUEpBR2REY0xWWjdMT0dWUURkOHd6QWtjRFNKYVRzVHF3VzVHc21lSEljX2hwYXZ6LTRzNTBYbnJBWFBkeEtfc2psQnkyTU1UNWFDNA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T16:50:33+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "India lenders may get deposit relief as RBI allows general-purpose bonds"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a59f4d77ef139a2c2cee21a1",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-      "previous": "",
-      "published_at": "2026-12-04T16:49:11+00:00",
-      "source": "The Block",
-      "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-      "title": "CFTC moves to cement sports betting oversight with public interest rule"
     }
   ],
   "ff_cache": {
@@ -1486,7 +1460,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T21:45:36.316139+00:00"
+    "fetched_at": "2026-12-05T23:00:39.567648+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -2220,6 +2194,7 @@
     "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
     "d1bfbbe5bea8f0aadcd4060c": "2026-12-01T01:00:46.678306+00:00",
     "d1c646c2d02bba3c41e8f3c2": "2026-12-05T11:30:47.352031+00:00",
+    "d21764f95ca8db7496fe4cae": "2026-12-05T23:00:39.567648+00:00",
     "d21bd315d0b11286527320f2": "2026-12-02T12:45:26.246521+00:00",
     "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
     "d2dba8dddabfeee44dea4193": "2026-12-03T02:15:30.207801+00:00",
@@ -2568,6 +2543,7 @@
     "41a90aa4116c7cf7": "2026-11-30T15:00:53.296621+00:00",
     "422e53f04560b59e": "2026-12-03T00:15:26.279555+00:00",
     "425cec1a5882bf53": "2026-12-04T07:15:28.229446+00:00",
+    "432ac4abda3c79d7": "2026-12-05T23:00:39.567648+00:00",
     "433ee6b21a92f9a5": "2026-12-02T15:30:37.208207+00:00",
     "4397a982194e6644": "2026-12-01T11:45:25.961786+00:00",
     "439e5d9e3b8b2236": "2026-12-02T03:15:27.987012+00:00",
