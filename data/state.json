@@ -183,6 +183,19 @@
       "title": "Ethereum Falls 11% In Rout"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "7f6995a859a4c3c3845bf26f",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWcwMEpvTkZrM1FpVEMwVnJTZk1CWGxHc2REV0pFZ05ELTZCRHR2N3VBVVNiWlFmaDRKbTlWZ0hZc2ZzdDVpd2RwXzR6NTA4cU9WSHVtbHZGdG9VOW5pOFdHZlR0ME9UY2ZVS1BQYWhLWjk5eVNnbzhrWjFlemNidEdrYjPSAYoBQVVfeXFMUGRWdzdUbXM4YWU4SzAxd2hNLWtQQnpiY2llR3hQRXZoTkdvN24zRjhobmN2SHg5amhOMjI3NWNhTEhMbmpON25KenRUMjViY01WdmdjR3VQdEpINkRTMWlxOHljT2hOTDlObDRIV0ZxUFRfbTUtVkJhWXh3SnA3VEZYRHNFTnVVOWt3?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T22:42:31+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -2534,19 +2547,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "79b35ebb0f6538651e2c22e8",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0ZkU1J1U0tQd2p0aEpKaGxwXzhDZzJUZmFxR0lMV0hSbVNxbWp3NEY1enhVWUNuOFZEVC1xeHJFdi1XcjktR2tZY0VDZ1M2MlZmdm94WVlMUGhHM1lENjUxNjM0XzMyYVVVOFVVNTZ6eU5OVmpLdDNxamNEcXFnMnZPTGpWTjdRbGg2RjhYZXp3RS1SZXZmTGFTQTNQdzJHVDFBb2llaFBSVUpEX0lILU1BTE1QUENrenNCN3h3?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T23:42:57+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024"
     }
   ],
   "ff_cache": {
@@ -2877,7 +2877,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T04:45:28.185424+00:00"
+    "fetched_at": "2026-12-05T05:45:28.943104+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -3323,6 +3323,7 @@
     "7f0dea85c82f73ca4c8068c2": "2026-12-04T16:30:36.141457+00:00",
     "7f54cfd3948b2ae55e58eeca": "2026-12-03T09:00:40.963118+00:00",
     "7f5e1acccbf313567dafef92": "2026-12-02T03:00:49.679005+00:00",
+    "7f6995a859a4c3c3845bf26f": "2026-12-05T05:45:28.943104+00:00",
     "7f7f17e9420ddf344ba51699": "2026-12-01T06:00:52.666847+00:00",
     "7f837bdf5a22a4c0452c89ad": "2026-12-04T23:15:28.479298+00:00",
     "7f9bbc0d7b77d2681e6b47f6": "2026-12-02T20:00:41.243772+00:00",
@@ -3984,6 +3985,7 @@
     "454fd6420816ba31": "2026-12-01T08:00:41.803282+00:00",
     "455f3dfed08af7b3": "2026-12-03T09:45:27.036241+00:00",
     "459e52730d3f0abf": "2026-12-03T01:30:37.848411+00:00",
+    "474072c7c5ba805c": "2026-12-05T05:45:28.943104+00:00",
     "47a1bf1e07990b36": "2026-12-04T13:30:35.080608+00:00",
     "47d8d89b9d44564f": "2026-12-01T03:45:26.840142+00:00",
     "47e926b02e617241": "2026-12-01T17:30:35.485332+00:00",
