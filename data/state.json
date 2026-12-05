@@ -209,6 +209,19 @@
       "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "eb38fd8e08fd5cb51661706f",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuTTluSkd0aUJ3TlZpVDF2bDVfVlh0U041T2trOGZPU1Y1WVRHalFpMno2a295YWJrTU9kaWk4cjI4b3o2SXNEMWVHRkhkNVdkMHY1cGE4Tm1zbmhfVE1NbXkySld5QnpQSVE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T04:03:41+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "US Dollar/Ukraine Hryvnia FX Spot Rate (UAH=X) | Stock Price & Latest News"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1468,45 +1481,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Romania says two ships carrying maize, sunflower oil collided on the Danube"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1797faac6036938be7c46930",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-      "previous": "",
-      "published_at": "2026-12-04T12:39:57+00:00",
-      "source": "The Block",
-      "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-      "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9f18cae8559dbb3505ea3f10",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SNlgxU19sdHFWT3RkQ1VPcF84d3RsMEQ4VHVKTDdCOTlmYWFBSFB5blVydEJIaHZQdmp1blk3cTFjTkVPdVBfOU5HQ013ZzZKeUg5UHhyOUFZUlI4N05RdXVLTHVkV2N5c2U2TQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T12:38:13+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Harvest Bitcoin Spot ETF (3439.HK) | Stock Price & Latest News"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4db075ade7a1dc531e9e04e3",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVGxMdkFMT2xkNGp6bmxlamstWHE2cjlqNko2WUxQM2c2dmJvV19GU0NrNW5XcEZXUU05Z0ZscktmaGFUamFiZmZHM2F3bFdXdnNBdDJoWE1yY1lOMEh3elFNUGVRVjV5UjhKQ3JGejRKckd0MWNmSC1tM2tfRUlfYjNBN0FYRDZOY1ViQWhhZm5LQdIBkgFBVV95cUxOVGxMdkFMT2xkNGp6bmxlamstWHE2cjlqNko2WUxQM2c2dmJvV19GU0NrNW5XcEZXUU05Z0ZscktmaGFUamFiZmZHM2F3bFdXdnNBdDJoWE1yY1lOMEh3elFNUGVRVjV5UjhKQ3JGejRKckd0MWNmSC1tM2tfRUlfYjNBN0FYRDZOY1ViQWhhZm5LQQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T12:33:17+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "Friday's US jobs report is expected to show a labor market that's back to slow growth"
     }
   ],
   "ff_cache": {
@@ -1837,7 +1811,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T17:45:28.304690+00:00"
+    "fetched_at": "2026-12-05T18:45:30.213923+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -1863,7 +1837,6 @@
     "04b71c481536388f365a379e": "2026-12-04T15:15:27.179038+00:00",
     "04e2d2ef15e8fe7ab8c51450": "2026-11-30T03:00:50.705907+00:00",
     "04eaf0ada65c704c0e5e5f93": "2026-12-05T00:15:26.731631+00:00",
-    "04f1d7d6b32e3cb76b3831bf": "2026-11-28T18:30:36.819948+00:00",
     "05450ede029f977cde8fc969": "2026-12-02T17:45:36.698544+00:00",
     "05dc1188fd3f6cca561b21f1": "2026-12-04T15:15:27.179038+00:00",
     "066e262dbc16671a8c23b398": "2026-12-02T16:00:44.927743+00:00",
@@ -2380,7 +2353,6 @@
     "9eed07e64063ba63cdff68e9": "2026-12-04T21:00:38.478079+00:00",
     "9f11588bba2b1486d8b8123b": "2026-11-30T13:00:47.675671+00:00",
     "9f18cae8559dbb3505ea3f10": "2026-12-04T23:00:44.097324+00:00",
-    "9f36388ce072d704f35e9ded": "2026-11-28T18:30:36.819948+00:00",
     "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
     "9feaa2f67c74f67505f49d77": "2026-12-04T11:00:39.417851+00:00",
     "a0554b97278cb05ca265ef66": "2026-11-30T17:00:44.129248+00:00",
@@ -2642,6 +2614,7 @@
     "ea861680380a111460f41a03": "2026-12-02T00:30:37.781689+00:00",
     "eaa05af9637fc5682e13dd23": "2026-12-03T13:00:44.276744+00:00",
     "eb009b9c30e17b26a27b43eb": "2026-12-03T20:15:30.361353+00:00",
+    "eb38fd8e08fd5cb51661706f": "2026-12-05T18:45:30.213923+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
     "ec94634dcb4479df2e68073b": "2026-11-30T14:00:41.741494+00:00",
@@ -2772,7 +2745,6 @@
     "16a8c860f3528cf0": "2026-12-04T06:15:27.523403+00:00",
     "173809391ad447e9": "2026-12-02T16:45:29.769167+00:00",
     "1761eb16041a42b7": "2026-12-02T13:00:50.209323+00:00",
-    "17ad2f1074c2faf2": "2026-11-28T18:30:36.819948+00:00",
     "17b1506b6574ff22": "2026-11-30T14:30:36.603290+00:00",
     "17bb93fb58a466de": "2026-11-30T17:30:44.105213+00:00",
     "17c7dbcb3829da8c": "2026-12-02T14:00:42.152662+00:00",
@@ -3147,6 +3119,7 @@
     "8b68682d98f23b2b": "2026-11-30T19:00:40.658710+00:00",
     "8b868b4127593535": "2026-12-01T16:15:28.777623+00:00",
     "8b8d9d1ce11f26c3": "2026-12-04T09:15:26.398474+00:00",
+    "8c6e89c4e9c48337": "2026-12-05T18:45:30.213923+00:00",
     "8cb1b3983a5a3674": "2026-12-04T06:00:40.614603+00:00",
     "8cc55a23f7cc8473": "2026-12-01T09:45:30.656364+00:00",
     "8d4c699b3605d11f": "2026-12-04T18:15:29.236313+00:00",
@@ -3533,7 +3506,6 @@
     "fce27f331ac60772": "2026-12-02T17:30:34.920830+00:00",
     "fda19b5f6d55bc13": "2026-11-30T09:30:39.824061+00:00",
     "fdd36eebce31d7f6": "2026-12-03T06:00:40.393872+00:00",
-    "fecd5e27064ee90a": "2026-11-28T18:30:36.819948+00:00",
     "fed48ffc82bb9bc0": "2026-12-04T03:15:26.907147+00:00",
     "fef87d049aff01be": "2026-12-03T15:30:36.953222+00:00",
     "ff0655d596162802": "2026-12-04T08:00:43.243256+00:00",
