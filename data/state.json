@@ -83,6 +83,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "8bdfbc9e8e309506f70ec92f",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNMndOdW9EaWk1UkJfUENaT2RYZlYtbk4tQXFoVlZPTXE4Sm5CczM4T0J5Y0xrSTFhT1NIM2huX1FWXzJvYXZDRzFEUFI3dGtBMlFRUXhFM0JIUXdjc2U1U3JUZnJXSzFaOTJVS2wzOA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T01:25:50+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Digital Asset Acquisition Corp (DAAQU.O) | Stock Price & Latest News"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "04eaf0ada65c704c0e5e5f93",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5",
       "previous": "",
@@ -2534,19 +2547,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1c5e5a65f82fafdd49ae55c8",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T23:28:24+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Amundi is bullish on China's economy, but wary of its stocks"
     }
   ],
   "ff_cache": {
@@ -3356,6 +3356,7 @@
     "8b0972dea0d02d95b85469dc": "2026-12-04T09:45:27.688294+00:00",
     "8b5f7e6290b05c06e8d83047": "2026-12-03T12:30:37.317521+00:00",
     "8b7cdda7d9d4a7cd2610a7d0": "2026-12-03T08:30:34.235034+00:00",
+    "8bdfbc9e8e309506f70ec92f": "2026-12-05T05:30:34.870174+00:00",
     "8c87b12ad21dfe944316f060": "2026-12-04T03:45:27.032305+00:00",
     "8c9ca75a7132cb637a4b6f13": "2026-12-04T13:45:27.220427+00:00",
     "8cc8c1df5247fa8ccdaab507": "2026-12-02T04:15:38.643201+00:00",
@@ -4024,6 +4025,7 @@
     "51d7dbb84dc97ed6": "2026-11-28T12:30:12.941285+00:00",
     "52937d0f359c2256": "2026-11-28T12:31:20.350160+00:00",
     "52a588bd5eee6c79": "2026-12-02T12:00:42.623863+00:00",
+    "52d64fb967985a5d": "2026-12-05T05:30:34.870174+00:00",
     "52ea4e29ab8a0513": "2026-12-04T04:00:41.501298+00:00",
     "53989daabee20944": "2026-12-01T09:45:30.656364+00:00",
     "53ceff3415863cc9": "2026-12-02T03:45:27.415472+00:00",
