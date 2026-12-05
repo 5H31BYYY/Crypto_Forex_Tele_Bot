@@ -1442,45 +1442,6 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "e441ca65aa8a8592c7fddc9c",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T11:44:28+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "COMMENTARY: Morning Bid: Stocks stumble near the finish line"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "278e5f77b6fe0cd4a74c1eb4",
-      "link": "https://www.investing.com/news/economic-indicators/ireland-gdp-rises-59-in-q3-2026-domestic-demand-up-05-93CH-5066967",
-      "previous": "",
-      "published_at": "2026-12-04T11:36:39+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Ireland GDP rises 5.9% in Q3 2026, domestic demand up 0.5%"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "a1793667b3e37b25659f59b8",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-      "previous": "",
-      "published_at": "2026-12-04T11:31:59+00:00",
-      "source": "The Block",
-      "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
-      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’"
     }
   ],
   "ff_cache": {
@@ -1811,7 +1772,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T16:30:47.337963+00:00"
+    "fetched_at": "2026-12-05T17:45:28.304690+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
