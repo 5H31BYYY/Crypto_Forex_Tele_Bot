@@ -27,6 +27,19 @@
       "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ebbfd575cfc5d61a606b2ecb",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlkya0hxSzRJeDktMTRSbTZkcFUtN2M0Tzd4SW1pbk5CTllMV2tYbmNSVDJzRDdYSURFM1FnX21QODBYV196ZUFTNTZ2ZnZ0X25aV0M3OHJqT1BqZ2VWc095blpFX3B3MG5vX0tucDFJcUljYWdNRnIwZjh3bVNCRjRabUtvZzIwY0FqeVZwRGJNUdIBkgFBVV95cUxQdlkya0hxSzRJeDktMTRSbTZkcFUtN2M0Tzd4SW1pbk5CTllMV2tYbmNSVDJzRDdYSURFM1FnX21QODBYV196ZUFTNTZ2ZnZ0X25aV0M3OHJqT1BqZ2VWc095blpFX3B3MG5vX0tucDFJcUljYWdNRnIwZjh3bVNCRjRabUtvZzIwY0FqeVZwRGJNUQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T21:29:14+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "USD/JPY Weekly Outlook: What will it take to break the dollar?"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1143,19 +1156,6 @@
       "source": "The Block",
       "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
       "title": "CFTC moves to cement sports betting oversight with public interest rule"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "d096e4c5fd8625a51e912c43",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFhMblhSazJsWlF3dlJ3MGUyZVEtd0ZISXhKTWQxMjQ2T19pQjRiWWtjd0Z2ajZLZXpHWFlwdVNJaEZIb2t1YXVrZnhaaEU3XzFPNVN3c2lxODVVbmtkM01LcUxvQVJjcU5EWV9jelNUT0drc2RTTHZ3blhiOE9xZ0J4UE9UMl9rS3J3NnhOUi1rMk90dmREandHNVhFaDFIcUQxSGktcmw5a2V3WVVxTG1EYTF1aHB2STh1V2ZlUWM4VEJfWGc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T16:40:07+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "Bitcoin price news: BTC falls under $50,000 for first time since early 2024"
     }
   ],
   "ff_cache": {
@@ -2295,6 +2295,7 @@
     "eb38fd8e08fd5cb51661706f": "2026-12-05T18:45:30.213923+00:00",
     "eb3dda53b23307983a17853e": "2026-11-30T02:00:39.137604+00:00",
     "eba8dcf9727888881dd80b9f": "2026-11-29T13:30:36.601691+00:00",
+    "ebbfd575cfc5d61a606b2ecb": "2026-12-05T22:45:27.797526+00:00",
     "ec94634dcb4479df2e68073b": "2026-11-30T14:00:41.741494+00:00",
     "ed41c7fc35ae93b014dd33b2": "2026-12-02T14:00:42.152662+00:00",
     "ed4403ac6e0fd29bea861d98": "2026-12-01T00:00:49.323613+00:00",
@@ -2825,6 +2826,7 @@
     "94a75bc454f6507c": "2026-12-02T05:30:38.627162+00:00",
     "9511c08f4c459b1c": "2026-12-01T10:00:41.192693+00:00",
     "9580e974aa96afdc": "2026-12-05T07:15:26.999354+00:00",
+    "958c9e8d07b4f322": "2026-12-05T22:45:27.797526+00:00",
     "95a13880e99ec1b6": "2026-12-01T05:00:40.769622+00:00",
     "966093ab7c8cb441": "2026-12-03T10:30:41.608086+00:00",
     "96cb1cdb00a27820": "2026-12-03T20:45:30.607831+00:00",
