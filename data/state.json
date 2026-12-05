@@ -18,6 +18,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "ede10508dd7f78576e58f575",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObU5jS2wyaERGRE9XYko0X0NETlc2SzZna1c4d1MwSTU0R1dncXk2cWNPSFhheXFpTVk2WENmY0tkNnVlWEx1bWgzNDF1MV9PQzdvYm5FYS1JU2dRNzRXV3NVTE1vMHV5bnU1NXpJZFVKUzFHMURwZG9SWmpfdjNGRFF2a0laVnQ0MWxXeXhILXZhdnRR?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T02:21:47+00:00",
+      "source": "CoinDesk",
+      "summary": "CoinDesk",
+      "title": "- CoinDesk"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "70f5e08429176ee6c99b6307",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0RzTXdmQkE3ME1EdG1aZHVFSkVPbEdDakhranF6LUZLZzdJVzhaMjEzM3c5M01vQlRyTUJ4TnFMaVBNQnllYnRQMVVOTjJzV3Y5M2FZVkFBQ0lHRFlteWtibUtHekJVV3VXdEF0c0JxczgtNTZCTkNGWW1zcUVQcHQxYlRCNU1ubWZCbmlyaV81SHcwbXBNcTNvQjZub3NpQl9WUnhuUmpJTTRoaVRVV3RxTlFQZDFBNHEwUjlwUW5ka09LRS00U0NSMEhaWGp6UVZr?oc=5",
       "previous": "",
@@ -1145,6 +1158,19 @@
       "title": "Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads"
     },
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "178c81730d4128e0775a20af",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUZqUGNJTU1uRjNuYXpOb2MtemVERTEydnJXU0Z1cG1IcHdPMEN1QXdVRW5FLU9IU19fbmJWVzhidkMyVXlqVWZ5eVNndmx2LWdkZUNaeEtuOXgyeDN3dFdORVM0X1lTR2pyM3lmM012NkI0X201N2lpMzFCMHR2d0pJbTFPUVNoa0tWMTdwaTF0U3ZpY2dkZThKSFo1ak9oOEJMM2F3a21hTzc3Wk1iZUtn?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T11:50:01+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1676,6 +1702,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "France industrial output jumps 1.7% in October on transport surge"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "9c229c628a8a3e9b2b63cb60",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjVuRm8zQTJFaUI0alNMd0sxeURsQk5NZm41anhLeFFBOXpaTG1oa0hHb2pmZVgxZmVLOV82dk9SVklvZlRkcTdKZ2h4WkR3Qm1NV0x3bnlyVEhnZmVOOFVoU05zYUp3eEVyZGJ0Qmk0MFl4aFY2LVVIQ0ZZU1BjbVhBUE5CRm1Lc25MaThadTJ6Z2d0OEpfQmNGZWg2eHZPMW9xWDdURmV3VTJ2R2U0?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T07:50:01+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Anthropic’s cryptography scare: 'nothing breaks', but Bitcoin and Ethereum can’t wait"
     },
     {
       "category": "forex",
@@ -2840,7 +2879,7 @@
     ],
     "fetched_at": "2026-12-05T04:45:28.185424+00:00"
   },
-  "last_digest_date": "2026-12-04",
+  "last_digest_date": "2026-12-05",
   "seen_ids": {
     "005e153cd17b194f56f88f7f": "2026-12-02T07:15:27.407760+00:00",
     "0088dc6433b675a560fd2bd8": "2026-12-04T04:30:36.179362+00:00",
