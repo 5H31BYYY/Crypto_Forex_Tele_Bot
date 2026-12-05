@@ -2027,19 +2027,6 @@
       "source": "CoinDesk",
       "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or...",
       "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "6cc5e0861b52a5d0fb932795",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-      "previous": "",
-      "published_at": "2026-12-04T06:00:00+00:00",
-      "source": "The Block",
-      "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
-      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more"
     }
   ],
   "ff_cache": {
@@ -2370,7 +2357,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T10:45:30.967063+00:00"
+    "fetched_at": "2026-12-05T12:00:42.962006+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
