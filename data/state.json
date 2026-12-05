@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "181b9fe8a3b3cf2556753943",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-14-in-rout-5068783",
+      "previous": "",
+      "published_at": "2026-12-05T10:02:58+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "EOS Falls 14% In Rout"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "5b661a29ed0a01d1f0d31737",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
       "previous": "",
@@ -337,6 +350,19 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Bitcoin Falls 10% In Selloff"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "db1fa3591087cb63296d1fbe",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDRfSXNNa01OU092XzRpSlhfR2tFNkdZVkpIVERyeHdfZFphczN1QVd1NHJYZGZubG5XbVVRY2pXd2JlLXZtSkJOaGZDVkJ1aDctb3dTZWVoTEE2ZGJnd1RMY3JNYW1GT3dVR0tlcVczTWFsRXpQTWNibUlTTlIzOGx3RU5tWlNYLWkxXzU3M3hfN0xsdnRxZVp1bHViVXQxUTBXdnhpOXBYYVJXT2ZCR2NMYW95WDY0ZjVhMXdycnpSa3dMLXc?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T20:58:45+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "EXCLUSIVE: Exxon inspected key Venezuela oil project where China has stake, sources say"
     },
     {
       "category": "crypto",
@@ -2131,19 +2157,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "India Central Bank Raises Key Rate By 50bps To 6%; Est. 5.75%"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0088dc6433b675a560fd2bd8",
-      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "previous": "",
-      "published_at": "2026-12-04T04:16:22+00:00",
-      "source": "CoinDesk",
-      "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its...",
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target"
     }
   ],
   "ff_cache": {
@@ -2566,6 +2579,7 @@
     "178c81730d4128e0775a20af": "2026-12-04T07:00:48.799112+00:00",
     "1797faac6036938be7c46930": "2026-12-04T12:45:40.320387+00:00",
     "1812325a84cab5932bfaa69d": "2026-11-30T15:00:53.296621+00:00",
+    "181b9fe8a3b3cf2556753943": "2026-12-05T10:30:38.040468+00:00",
     "186a256f4bde0e8cf8a152f2": "2026-12-03T10:30:41.608086+00:00",
     "1876543d88cecd4e67427f90": "2026-12-03T04:45:26.794124+00:00",
     "18b01dc28018140335f0882a": "2026-12-02T05:30:38.627162+00:00",
@@ -3241,6 +3255,7 @@
     "da03cfb2a760ce12c6325e30": "2026-12-03T06:15:40.085054+00:00",
     "da417e83d9301a6a545dd3bc": "2026-12-04T05:45:28.345975+00:00",
     "da68e1d2496381bf793f7dca": "2026-12-01T08:45:29.862645+00:00",
+    "db1fa3591087cb63296d1fbe": "2026-12-05T10:30:38.040468+00:00",
     "db401e669dce75a0e8a2e1d1": "2026-11-28T12:18:37.946202+00:00",
     "dbde53e4318988e6bd4e41df": "2026-11-28T19:15:34.271835+00:00",
     "dc27b95a7e26e31527db03d1": "2026-12-04T08:00:43.243256+00:00",
@@ -3592,6 +3607,7 @@
     "487e21944c12449b": "2026-11-30T16:00:40.958022+00:00",
     "48a9f1228cad7f6d": "2026-12-03T15:45:40.404144+00:00",
     "48d548d0b8d5b68e": "2026-11-30T21:30:46.429741+00:00",
+    "48e726cba3f75e5f": "2026-12-05T10:30:38.040468+00:00",
     "497da8ac795b0c0c": "2026-12-02T09:30:35.327972+00:00",
     "49b25e2e23dae7b2": "2026-12-01T06:30:36.011740+00:00",
     "4a0d40aef0d4d55b": "2026-11-30T01:00:40.644486+00:00",
@@ -3620,6 +3636,7 @@
     "501db6bdc08b7770": "2026-12-03T20:15:30.361353+00:00",
     "5038014a27806206": "2026-12-03T18:30:39.513086+00:00",
     "5084c98d92d546a6": "2026-11-30T20:45:25.265225+00:00",
+    "50a844a25611fa9f": "2026-12-05T10:30:38.040468+00:00",
     "50c7318fb579745b": "2026-12-02T17:30:34.920830+00:00",
     "50f3db67245c1f05": "2026-12-01T14:30:36.086842+00:00",
     "516c44b255a8d218": "2026-12-02T12:00:42.623863+00:00",
