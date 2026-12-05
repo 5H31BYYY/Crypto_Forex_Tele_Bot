@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a33b05b25fc28625df3041f3",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+      "previous": "",
+      "published_at": "2026-12-05T06:47:35+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Bitcoin languishes below $45k as security fears shake institutional confidence"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "19229a7501c7b5b38937273d",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
       "previous": "",
@@ -2417,19 +2430,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Settlers return to West Bank outposts after Israeli raid"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "58f41ab2875e1499d0153d8b",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81QUlpZEZwLXlyRkhkTEpaSjVqbGZfaWVEdjdDU1BhSThoOWFyYkl2NzFBT0RGc2lBZmhoMkJKaVdBMVJHbXotSXMwWXR0akxGdmlEM2FXSWZyZHZ0QXlLaw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T01:12:10+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "The Policy Protocol | Video Playlist"
     }
   ],
   "ff_cache": {
@@ -3328,6 +3328,7 @@
     "a1e077b9b1dd0eb0fb6b1ca1": "2026-12-01T01:30:37.851253+00:00",
     "a1f6ddf1871063992e69eda3": "2026-12-01T11:45:25.961786+00:00",
     "a2deb1a711d2729e974a8c9b": "2026-12-03T16:00:52.103196+00:00",
+    "a33b05b25fc28625df3041f3": "2026-12-05T07:15:26.999354+00:00",
     "a34f7edb5ae26313401897fa": "2026-12-04T16:45:27.376994+00:00",
     "a3cb483ef8cfd8c39a00d274": "2026-12-04T08:00:43.243256+00:00",
     "a3e089db3feefbf951472b20": "2026-12-02T10:45:28.956015+00:00",
@@ -4120,6 +4121,7 @@
     "949e96a0fbfba508": "2026-12-03T15:15:29.495087+00:00",
     "94a75bc454f6507c": "2026-12-02T05:30:38.627162+00:00",
     "9511c08f4c459b1c": "2026-12-01T10:00:41.192693+00:00",
+    "9580e974aa96afdc": "2026-12-05T07:15:26.999354+00:00",
     "95a13880e99ec1b6": "2026-12-01T05:00:40.769622+00:00",
     "9637a3fa7665a2af": "2026-11-28T08:16:46.503039+00:00",
     "966093ab7c8cb441": "2026-12-03T10:30:41.608086+00:00",
