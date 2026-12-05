@@ -369,6 +369,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "c6e108be100ac357d09b0423",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0UngxeWxlQTNkWW9hRDczVG5rNWZBTFdmWjBIWGlyWFYtY09wckZrWkZNOXhQdGRHM1NiaXREWGhsSVp3bmEyN2xaenJHM1VqVkF4WlgtS0h4XzlkMmlFcktyUkFucUUtcm9zQ2NnRQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T00:10:37+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Invesco EURO STOXX 50 UCITS Acc ETF (SDJE50.DE) | Stock Price & Latest News"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "e1719c13c250dd2b2b7ea282",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1bXd6SEtxeHJrZzhYc0d4bDRGQlV0dUlweG14WDRaTmh1MFNpMG1mdkY1MXZKSEVFU3FvZFFsQkhmSFJIWnFkbmxobEREQ1V0QXhCMklNOVl2VmxtekJfTmxFMURZRWxsV1VMT1hn?oc=5",
       "previous": "",
@@ -1455,32 +1468,6 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "CoinDesk Live at Binance Blockchain Week Presented by Celo | Video Playlist"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "266bbf81629b5b90ee0dd3f5",
-      "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
-      "previous": "",
-      "published_at": "2026-12-04T12:51:25+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Forex option expiries for the NY cut on Dec. 4, 2026"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "29419e48a5c4984da6122e3f",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThPRmJwT0ktTmRZb0EzcGlYdG5ZbVlra0ViRk11cXNFVkRsOGRaVHdnOUwyODEwVGZ1dkNyUkQtZzI1VHg2MHJSTk1SVjVJWnc0X0lpNU15VVNuVktGODVEQ201b0V6djAwWlJ3UXh0UDlYcTdHbUlhcnVKZi1KdldhS2JuQ29hUVBVWW43bmt5S0hqRExzMU5UakhjSlpYQW82Zm95QmtlV3lBYTZyVjhhc2Fpalo5dVdnUE5CSUtaWVk?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T12:49:07+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Romania says two ships carrying maize, sunflower oil collided on the Danube"
     }
   ],
   "ff_cache": {
@@ -2500,6 +2487,7 @@
     "c5f6874adc26255bd8b10dcc": "2026-12-03T09:45:27.036241+00:00",
     "c65545d533857b1d1944084a": "2026-12-03T03:00:39.760034+00:00",
     "c6b136900a32ff7458da9e0b": "2026-11-30T10:30:38.109947+00:00",
+    "c6e108be100ac357d09b0423": "2026-12-05T19:00:40.149656+00:00",
     "c700afccbe9d996e50d9794d": "2026-11-29T10:45:25.543881+00:00",
     "c71ee935d59c49857167ed4a": "2026-12-04T05:00:41.096056+00:00",
     "c82ac4e46210014388824e71": "2026-12-03T19:45:30.126283+00:00",
@@ -3160,6 +3148,7 @@
     "99e5884928bde129": "2026-12-03T09:00:40.963118+00:00",
     "99e6cb3cdacae17c": "2026-12-01T09:15:27.649441+00:00",
     "99fa6d8e50fae9e9": "2026-11-30T15:00:53.296621+00:00",
+    "9a3a8d6cae8eec81": "2026-12-05T19:00:40.149656+00:00",
     "9a55e09ad828ee2e": "2026-12-02T17:30:34.920830+00:00",
     "9a5aeeab47950a3d": "2026-12-03T14:15:29.901576+00:00",
     "9ab06f285177b3d7": "2026-12-03T16:00:52.103196+00:00",
