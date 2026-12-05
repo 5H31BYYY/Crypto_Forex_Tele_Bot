@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "869ed2d564016ef86119b64c",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "previous": "",
+      "published_at": "2026-12-05T21:31:28+00:00",
+      "source": "The Block",
+      "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a3b59eac05ca4ed7732c4b62",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
       "previous": "",
@@ -1208,19 +1221,6 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "Avichal Garg on Anthropic's encryption scare: \"Basically nothing breaks.\""
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "487813b9a90d7216f1adb65e",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-      "previous": "",
-      "published_at": "2026-12-04T15:41:36+00:00",
-      "source": "The Block",
-      "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
-      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight"
     }
   ],
   "ff_cache": {
@@ -1551,7 +1551,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T20:45:35.034191+00:00"
+    "fetched_at": "2026-12-05T21:45:36.316139+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -2010,6 +2010,7 @@
     "852a6144a3563fb7d1cd214f": "2026-12-02T12:45:26.246521+00:00",
     "8562835566c3aba99349d078": "2026-12-04T19:15:27.053540+00:00",
     "85b8bbbb33bdbd4bbee0a45a": "2026-12-01T06:30:36.011740+00:00",
+    "869ed2d564016ef86119b64c": "2026-12-05T21:45:36.316139+00:00",
     "87f2d8f5f9c392082baf6c54": "2026-12-02T22:00:39.119967+00:00",
     "884271aaf04d72dc6a4e8401": "2026-12-01T04:30:33.570066+00:00",
     "888e1fa8ad5af34fee750463": "2026-12-03T06:45:35.853710+00:00",
@@ -2698,6 +2699,7 @@
     "58d4d07cf6ed08b5": "2026-12-04T20:45:29.337957+00:00",
     "58f2455c778e6b7f": "2026-12-01T05:00:40.769622+00:00",
     "58fea56fe161586b": "2026-12-05T19:30:33.317554+00:00",
+    "591d5eacf1a78fe8": "2026-12-05T21:45:36.316139+00:00",
     "5966a78491d51821": "2026-12-04T12:45:40.320387+00:00",
     "59b6503c5c4f1f16": "2026-12-04T18:30:34.323644+00:00",
     "59d9430187a27574": "2026-12-04T07:00:48.799112+00:00",
