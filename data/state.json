@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "1f7cc980b8c0d9fe8f4d31fe",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T01:33:00+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "04eaf0ada65c704c0e5e5f93",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets By Chainwire"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "1ae4a3b4c64b42316e450918",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelE1SWtZYzJUQlhqTkZXcExDTDU4dnE5SmJRREhLSXhMNU1PR3RnZS14YlRnejFYUndLck1LbzNmMk9MdGRzd3dxRmtpX1JRY0k0ekhiVFZ2aGkxQ05hRjBkaUs5eDB4Z3FCazBHVjdMTENuYWNCUnVaalkzQXF6TXc4WlVuM2ZRU0UzcGh4VGjSAZYBQVVfeXFMT2dyQWs3VDg5M3Y0WVRZMWZkUVJZU2tCTlY2MHd6V3BlV1V6a2FfeWU3bWkwcWV5eF9GXzF4QlNoeC1EZ2dUZDczOEpvUFJTRWplZW52TF9obkp3TDNiTFFnQW9BTmZ3ZVRxNW1PUFpseXcyRmM2UnB6Rm9nM0VzQUVnUEZHXzdsQWVYb0JDdDlXUkJKc3VB?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T20:45:00+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "The big November jobs report will be released Friday. Here's what to expect"
     }
   ],
   "ff_cache": {
@@ -3051,6 +3051,7 @@
     "1e7516d6a864c90d6e2395a7": "2026-12-02T13:45:29.108001+00:00",
     "1eb67975f2b663422526064d": "2026-11-29T22:30:35.124693+00:00",
     "1f24b89b6210442822ed90f0": "2026-11-30T12:45:31.672051+00:00",
+    "1f7cc980b8c0d9fe8f4d31fe": "2026-12-05T01:45:25.298819+00:00",
     "1ff8cf7d21654b6905149230": "2026-11-30T13:15:25.771455+00:00",
     "200360ce9a7318ffaf1ba763": "2026-12-03T10:15:30.239394+00:00",
     "20354f3b4a1c08c734177cc9": "2026-12-02T04:45:30.235124+00:00",
@@ -3873,6 +3874,7 @@
     "17fe430f370f12f1": "2026-12-04T13:45:27.220427+00:00",
     "18325a48e81403d2": "2026-12-03T14:00:45.988658+00:00",
     "1879da5cc06dc6c4": "2026-12-04T23:15:28.479298+00:00",
+    "193f1b016311941a": "2026-12-05T01:45:25.298819+00:00",
     "1962f0a950be3fa6": "2026-12-04T10:30:37.828310+00:00",
     "1973c44082fe6090": "2026-12-04T22:00:53.402467+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
