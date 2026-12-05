@@ -66,6 +66,19 @@
       "title": "Bitcoin down 13.8% at $41,399"
     },
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "c2a678d5130f086a3f67c37c",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kSTNvWERmLXZWWkFTTENfa2NkM3gyNlp6dHJYNVJSbDBld3JSRzk1VmVlZEowQkdmXzhQVFdrM19ldWxtS0RMTUY3UUdVRUFKZGtlSjBiNVVNVGxVY2JOT2JLRzZMM1VmMnFlNQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T12:43:48+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "FT Vest Bitcoin Strategy & Target Income ETF (DFII.N) | Stock Price & Latest News"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1468,45 +1481,6 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "67cf97a498340431677cb8ce",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEFkX3QyOHlCVVlTZGc4ODhpc2U4emRVNXBhTk1RcngybjNvMXNLaFYtY2RjMnJ3dXBFU2FYaHV5SXlnRjJfakZPdkFfTmhjRlpnb25ydDB0ak13U1ZqYkxvX3I3TEVCc3ZkNGhEQ2cxaFBGMTQzWnJlN2plOWlxUHBfejgwOWdYV2Fud0lBS3Jsb0VmamN4YkhwbWRkYjhlbWV3aXBwU1V6NzVoNVYxZw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T11:04:29+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Sterling heads for steepest weekly loss against dollar since May"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0679a0c209224f13344f820d",
-      "link": "https://www.investing.com/news/economic-indicators/euro-area-retail-trade-volume-rises-04-in-october-93CH-5066889",
-      "previous": "",
-      "published_at": "2026-12-04T11:03:52+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Euro area retail trade volume rises 0.4% in October"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0a6979092726f6835a4d8d65",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYk1xNllLZ0JBb3lwd1hXeTRKQjhMcDM3N1NXbk9YTmw4TFl0c1FCXzlmX280TGItZ3dOYmc5TVpNbnZ3dFNTX1B6amVtUVYzWlZvQkNzeFp0SlVRX0d1NXRmYkgybnV5RTVFTXcyNFNJV3RHRFlPZ3NoNFhYcHdxOWl1Z0NEU0tGNzhHb3pjT1A2eVUzekhFMkQ2YlpqSThOc2x4SjNMRlQ0VDFjYlEtSm9TOHZHSXBGUlE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T11:01:10+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "Ark Invest buys Coinbase (COIN), Circle (CRCL) shares as crypto market slumps"
     }
   ],
   "ff_cache": {
@@ -2501,6 +2475,7 @@
     "c2150fd40c30392becdefea2": "2026-12-04T16:45:27.376994+00:00",
     "c22f88b36152debea6e0cc1f": "2026-12-04T16:15:29.596298+00:00",
     "c29dad66c64c7543b8a43e76": "2026-12-03T09:15:28.449822+00:00",
+    "c2a678d5130f086a3f67c37c": "2026-12-05T17:15:29.081094+00:00",
     "c2c2e4610bb146328beba56c": "2026-12-02T12:00:42.623863+00:00",
     "c2cb486bbaa1afba3fde703f": "2026-12-03T13:00:44.276744+00:00",
     "c309071bf2d3b9fab07d8744": "2026-12-03T17:30:38.104124+00:00",
@@ -2615,7 +2590,6 @@
     "e51154e53b714e2049332fc7": "2026-12-03T03:45:27.212955+00:00",
     "e5edafbd088ddde3e2653596": "2026-11-30T22:30:38.227622+00:00",
     "e71b5f5c98b878f2ae5667ad": "2026-12-01T17:00:44.794733+00:00",
-    "e738387f7844d4c257a1cd75": "2026-11-28T17:00:42.562024+00:00",
     "e7657e9f87736125dff45199": "2026-11-30T03:00:50.705907+00:00",
     "e768a163c34587de34f1231c": "2026-12-04T21:30:36.910836+00:00",
     "e80a67c847554c798f2f6b49": "2026-12-04T20:30:35.090094+00:00",
@@ -2712,6 +2686,7 @@
     "0396f2699f3f5142": "2026-12-05T16:15:28.058847+00:00",
     "03c4aac40f6467ef": "2026-12-03T15:30:36.953222+00:00",
     "03c6b9668eac6e05": "2026-11-30T04:00:46.015903+00:00",
+    "0489f86d85d7bd94": "2026-12-05T17:15:29.081094+00:00",
     "049b1bd9385da68f": "2026-12-03T18:15:47.424465+00:00",
     "04c43cb0479b9fb7": "2026-12-01T22:45:29.664523+00:00",
     "04d26907b5957d2e": "2026-12-03T07:00:50.815883+00:00",
@@ -2806,7 +2781,6 @@
     "238a1d096d0c2733": "2026-12-01T05:30:49.018420+00:00",
     "23c65045c8569a38": "2026-12-03T16:15:28.513763+00:00",
     "244885bdc03c9432": "2026-12-02T12:45:26.246521+00:00",
-    "247636879125b944": "2026-11-28T17:00:42.562024+00:00",
     "25ec4d058e735c89": "2026-12-01T08:45:29.862645+00:00",
     "2689a0d4dbdc9cd3": "2026-12-02T07:15:27.407760+00:00",
     "26fea2378d5e8f88": "2026-12-01T13:15:35.949234+00:00",
