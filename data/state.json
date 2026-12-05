@@ -473,6 +473,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d15dee8d4e1a82b0522013c1",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVlnVThKa3EzajEtcm1pN0lpdlM5TnBGaWJfQjBiYVpzanNZV3lUNDk0LTZSWEJrYktlcUE5WU01SFh5QjZTTGd3el9iMEo5Zk94X3dyaWh5eUpVdGhoU1lOTVdjTFA2LXVXblNUOGljb1NjWnlIaG1VckxDWUU3b05ndktjeDU5WmNsSVNzMkhnVW0tZWdfN0tSSnUxV1IwaE9YQnF30gGUAUFVX3lxTE9Xd25nTWFoNDF3Z2lVbFNxVFhMUUpPMk9hTUJKb3lGSkFaa3c5YmJDOXdQWkY0MEEtRVExbUFaVHRPOHI0bnpyaEp2S3JZSXIxRTVvNzBvU0s1UzI3dTBpX2pDUTlNd0U1NDRINzhhXzlaX0ZfVktVRGl2NmpoSGU2U1diaUc3WkZPa09xanJkZkpPbHU?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T17:33:05+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Bitcoin Vs. Gold: Who Won The ZeroHedge Debate?"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "2fd276b1833cfa8a9626db04",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW5XVTRMVkFOX1ZtT3RYSEtvekpUdTZ5cTVwc3JRX09fS3FyTDFwN0EyYXlpajVVRXhvd2oxaTVvRHFYOE9GcjB5RWxRVUd5b0hacDVvcDRxaU5ienNvajFaaFJFQWhjS05yZkFGdnJJUlI3WTdHRUlFNndsUG1qYktYcy1oSW9oeF9wT1pIa2Jwd9IBlwFBVV95cUxOaTRkcGhsU0JPX2NJM2FFVVZsRjNrM0FpaWwtLU8wQldSdmF2dS1QRmN5Wm85dDd3RWhVZUdQSnVMLWJLbkY4N082VDlZX3BaelFyb05XZmY3SjhSRVNCNjAyYnVzOVpWUXp5N1hoRUFDMkRlT3Nzc21VejNseTdVRUJ5eDJwcUlMdWZScWUwOVZuZGlxVElv?oc=5",
       "previous": "",
@@ -2586,19 +2599,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "Trump says he spoke with Fed Chair Warsh about strong US economy"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fe9142af20b330f743b589b4",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2YzhOcDFwRFV1aG10ek5MNk5oVEktT09EeVRPb0FiUzd0TU5FR1lpREhjamxKSHMtQ3hnY25kSFZwSU5nRWdYdDdHZ0VZUk50b3p4Uzl1dTRnM3lEbDM1c1dZdWFqWHBZSEZCbGdoOWNJLW5l?oc=5",
-      "previous": "",
-      "published_at": "2026-12-03T21:15:46+00:00",
-      "source": "CoinDesk",
-      "summary": "Grayscale Consensus Miami 2026",
-      "title": "Grayscale - Consensus Miami 2026"
     }
   ],
   "ff_cache": {
@@ -3660,6 +3660,7 @@
     "d055b8df00ace43a9ee6985b": "2026-12-03T09:15:28.449822+00:00",
     "d096e4c5fd8625a51e912c43": "2026-12-04T18:15:29.236313+00:00",
     "d143e2cd54a891ed165d7b7e": "2026-12-02T15:44:12.056719+00:00",
+    "d15dee8d4e1a82b0522013c1": "2026-12-05T03:00:42.960501+00:00",
     "d1924729f2e27ffdc577d711": "2026-12-01T07:30:37.848845+00:00",
     "d195aaa3cebd5dcfde510728": "2026-12-04T07:00:48.799112+00:00",
     "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
@@ -4163,6 +4164,7 @@
     "6f3587f06ca1425d": "2026-12-02T13:00:50.209323+00:00",
     "6f8ddc01d6666418": "2026-12-01T14:15:27.517627+00:00",
     "6fe0438ca28b6421": "2026-12-01T16:00:43.769612+00:00",
+    "70c3001221751063": "2026-12-05T03:00:42.960501+00:00",
     "70cb22163b16dc99": "2026-12-01T12:45:29.496293+00:00",
     "7158c82edecba0cd": "2026-12-03T17:30:38.104124+00:00",
     "715cd505f3290328": "2026-12-04T04:45:31.350020+00:00",
