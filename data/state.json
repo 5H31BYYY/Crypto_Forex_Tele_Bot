@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "91bc6766386be20a22ba006e",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd3ZDUVNIR2wtZ0puaWV3Zkk4VXA0dTNpWnZEdlJpYlZ1b3VkR3kxMFVuU1E5akZOQ1p1aUN3OXU3VkQzLTExZ3ZhRXZmTHNFNTk2eThGZmhYbldIdE1SR21mQTBGN2JFa2dQVnRfOWlSOS1DZ1MzQ0otV1d0T3cxMHF5cWVlMFY3dlZvVGM0R0pDQXpfMjBfMU1YLUoxLXJBQUE?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T16:24:56+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Celo's Markus Franke unveils the onchain FX alliance on CoinDesk Live"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "c1d7e26dd349258783da39db",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVklpM3dXOHc2eVlQbDFtUVZRcUs0R1RyM3JqeE43UW5pT2pYaG1hNGJibDlTaHcwUXY1Ylh0N1dxV0NBaWxOOThXaWxNMV9wV2tubG5IaGl2SkRSX1NqZnhVajMzNXdCTjl0RzlLZk9lYWpaSXpwUkcwOExEcEZxUGdBcWFSMk1hcGdzYVJReDVCQUI2ZGVoem14NGNyaVJMUHRXYWZKNlFuWENoRGZvMmtaYTNLeFA3dU5YcGtUcmJUd2tMWUdmbg?oc=5",
       "previous": "",
@@ -1585,45 +1598,6 @@
       "source": "CoinDesk",
       "summary": "",
       "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c11979d173612f14d104cf1b",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T10:27:43+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Venezuelan crude keeps flowing to Spain at record pace"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "4f4b0069e5925daf937cc76e",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0prc1p1c1BwdUZpRVlMZGNuOFJpQUZmZDFIR2NFVWV5Qy1TWmZPa0hEdmdlX0J6dFlLSG9uZ1lhWkVJcmZ6RG5SNHplaEptSlRwbm1GVTd6aGJCRFBlalUyLS0yWkU0X0JnUWRILUxLRFBacXVYV3ZXVnVScHlEa2lFWGItb0dselpNYXJKZDhWU1ljdlczNnppTnVJd1FUX0JLR3dsRjV2dGx2QXNaSzZVcVA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T10:27:10+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "OpenAI revenue shortfall sends Nasdaq 100 futures down 2.2%"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "39a96053f2fb3ea3409308ae",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5QjFEUC1pZUVfT3NyYzBVS1JNUEJOV2V0V2JHRkpLU2xqelpBcDlQcnpyZGVPM1BZekprM0tyX0tLWmU5QjZmenFDdmNPUDhWUk1KR3ZkV08zMWowRjB5anRvcXB0ZGZScWVQeHUxVU5MSmotdU1uQVB3?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T10:24:36+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "The Week in Numbers: bitcoin gets the jitters, and an 'oracle' departs"
     }
   ],
   "ff_cache": {
@@ -1954,7 +1928,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T15:30:43.552750+00:00"
+    "fetched_at": "2026-12-05T16:30:47.337963+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -2442,6 +2416,7 @@
     "90f623637f7fdcb1cc8e9ca3": "2026-12-03T05:45:35.136748+00:00",
     "91922ce81578aa9a314bbd5f": "2026-12-04T13:00:43.287229+00:00",
     "919a213fbad0008853a341d3": "2026-12-04T07:00:48.799112+00:00",
+    "91bc6766386be20a22ba006e": "2026-12-05T16:30:47.337963+00:00",
     "9208d6060bc3faf43b9a012d": "2026-12-01T05:00:40.769622+00:00",
     "92a45ed070602f65a39e70a4": "2026-11-30T03:00:50.705907+00:00",
     "93cd0f00e8e11635c4da5884": "2026-12-03T05:45:35.136748+00:00",
@@ -3194,6 +3169,7 @@
     "7959912b98182299": "2026-11-29T21:30:38.384514+00:00",
     "798d32822ff8651f": "2026-12-02T17:00:47.788875+00:00",
     "79c20451cbdebcae": "2026-12-02T14:45:28.247547+00:00",
+    "79d0d41dc378fa6d": "2026-12-05T16:30:47.337963+00:00",
     "7a7108f68974c891": "2026-11-30T05:15:26.262185+00:00",
     "7af53487396c8963": "2026-12-01T17:00:44.794733+00:00",
     "7b06fc68a84869d9": "2026-12-01T14:30:36.086842+00:00",
