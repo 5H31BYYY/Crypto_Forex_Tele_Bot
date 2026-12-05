@@ -109,6 +109,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "a07f28e16fb87ff3f40d6aa2",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CWjU2UWdCSzAxRFdmeWJINjMwUnBGVDZSR180d2F5QW5wblpvdU41NGZqUTlUQkcyX2JwRFdodmpUTGVtdVhaUXpCdmJMQl9KdVZoc3gtS3dvNFh1aExiaTMzWW1qM25VRGQtQjZhZw?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T23:59:40+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "QR CME CF Bitcoin Reference Rate FDI Inv no Ext (QBTC11.SA) | Stock Price & Latest News"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "04eaf0ada65c704c0e5e5f93",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5",
       "previous": "",
@@ -2456,19 +2469,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Why is Senetas stock surging today?"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "fbfd6ab83d3e6afb894d2fc3",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMUYwb3JLMERLamcwaW9McFNCb2p1VTBYV290UFB1ZG80cktyYk9hekVwLXRhWE15Q1pSbENGU3lQeEIyYklZcmVVRmVCcmVqS1JPYmswSTBfU19OOXlwRHlaSUFETlBHXzlvZlFjalpJX19TRV9IdFA2YThXSEYtZmdCajNxSXY2QXVyRm5XeWRGenAxaWVTYzFkQ3NFY2QxYXh5NUNEcjY0cTVQbnhELTlpTjZ3Y3VyRmdoaHk2SXN0WVZzLXpld0FZM1lNdTFCWWRZ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T00:25:58+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "TSX edges higher as bank earnings offset crypto rout and global technology selloff By Investing.com - Investing.com South Africa"
     }
   ],
   "ff_cache": {
@@ -3358,6 +3358,7 @@
     "9f5b3b754d68395b34049d01": "2026-12-03T01:45:30.925804+00:00",
     "9feaa2f67c74f67505f49d77": "2026-12-04T11:00:39.417851+00:00",
     "a0554b97278cb05ca265ef66": "2026-11-30T17:00:44.129248+00:00",
+    "a07f28e16fb87ff3f40d6aa2": "2026-12-05T06:30:34.322925+00:00",
     "a097e8985cc470d15b804bb8": "2026-12-03T19:00:49.081433+00:00",
     "a11d5fd94560c0dc5c9adbd7": "2026-12-04T03:30:37.332351+00:00",
     "a155e17b7fc84dcc89121e9b": "2026-12-04T07:15:28.229446+00:00",
@@ -4035,6 +4036,7 @@
     "6db9dfc5e666f6a0": "2026-11-30T10:15:26.302110+00:00",
     "6ddeaf5753cc67cc": "2026-12-03T21:30:41.965828+00:00",
     "6de05f89645964cc": "2026-12-01T02:06:40.194853+00:00",
+    "6e534c9bf3e76e02": "2026-12-05T06:30:34.322925+00:00",
     "6e6132ddc2490684": "2026-12-02T06:30:40.426598+00:00",
     "6ed94bc2e9fae744": "2026-12-01T04:30:33.570066+00:00",
     "6efd6d19cfe5ee33": "2026-12-04T21:00:38.478079+00:00",
