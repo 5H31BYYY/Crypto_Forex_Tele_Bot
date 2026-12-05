@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "d1c646c2d02bba3c41e8f3c2",
+      "link": "https://www.investing.com/news/cryptocurrency-news/binance-to-move-coldwallet-assets-commits-10-mln-to-quantum-security-5068861",
+      "previous": "",
+      "published_at": "2026-12-05T11:18:16+00:00",
+      "source": "Investing.com",
+      "summary": "",
+      "title": "Binance to move cold-wallet assets, commits $10 mln to quantum security"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "181b9fe8a3b3cf2556753943",
       "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-14-in-rout-5068783",
       "previous": "",
@@ -2066,19 +2079,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "AUD/JPY Outlook: Rising wedge meets rising risks"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "3b907e2b61ccc5f14b3ed6db",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-      "previous": "",
-      "published_at": "2026-12-04T05:28:41+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh"
     }
   ],
   "ff_cache": {
@@ -3153,6 +3153,7 @@
     "d1b9c206a8b19c9184c6ac07": "2026-12-02T15:00:46.211113+00:00",
     "d1bfbbe5bea8f0aadcd4060c": "2026-12-01T01:00:46.678306+00:00",
     "d1c41ac4a89646eed1a01adb": "2026-11-28T14:00:44.672156+00:00",
+    "d1c646c2d02bba3c41e8f3c2": "2026-12-05T11:30:47.352031+00:00",
     "d21bd315d0b11286527320f2": "2026-12-02T12:45:26.246521+00:00",
     "d2965f9fa3621e3fe1ecea33": "2026-11-30T13:45:27.161674+00:00",
     "d2dba8dddabfeee44dea4193": "2026-12-03T02:15:30.207801+00:00",
@@ -3434,6 +3435,7 @@
     "2dc4bf69f0ca7c84": "2026-12-02T09:30:35.327972+00:00",
     "2e6c5f623b656527": "2026-12-04T08:15:29.737573+00:00",
     "2e866c4cbdd04c90": "2026-12-04T15:45:32.155606+00:00",
+    "2e8838ce0cbcf8a4": "2026-12-05T11:30:47.352031+00:00",
     "2e913a994554fbd0": "2026-11-30T12:00:45.330887+00:00",
     "2e9390ac94bbdb31": "2026-12-04T07:00:48.799112+00:00",
     "2edc058b0a7a1f60": "2026-12-02T01:00:42.838560+00:00",
