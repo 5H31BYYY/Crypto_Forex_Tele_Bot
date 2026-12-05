@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "5b661a29ed0a01d1f0d31737",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T09:35:43+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "83f7ece0e3ca3cac465ff045",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcF83Z0NTamZ1THY5THJNLW9jTHhYYTg2NmJmQS1SODhoMEU5elk0X1JISUNLSlBOalZubHp4Ml8tcndXby1NSTNQQTIyUzRRZTUzNjBFSVU5YWt6d1BHMEtSQnA1TVU5aEVzRU8zTHhoMDJTTVJYSDRRWUJIYUtDdDZKRDQ3d1NlWFRRc2lYYnpSVGFfbEx1N2FaYVVpTHR2YWhDTE01dnRxYmtUS29SR285OGF1Z2I1Q2dVdXRQNA?oc=5",
       "previous": "",
@@ -298,6 +311,19 @@
       "source": "The Block",
       "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
       "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs"
+    },
+    {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "93ef00e1da86cac737df9b21",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1hLYloyNFNNa3M0NVk3OWpmQUdsTVJSeHQtS1pMNzltbjRQVkoxMVg3UjhVbUJXN1RFVGpsRXdyWmdHTTBnbDFjMEZsR0lsUjFwalY5VTktdWtLeFZnYUJQdzQxd0d0ZnRpNi1ZdVlIYk54MFpkaHJ2b3Nfd2pmeTFnSXVBS00xR19neVFxcHlwbFd3SHR3VNIBngFBVV95cUxPcGxCSUNqbVoxYlJlTUk2YXZJZTNqRjR2V1Zrb2wzb29NQ0pTeUQyelFia054bjhteE9oNnFGVXF5aVZ0YmJDZzZzVlFPRmdrWEhiMFdHUWtXZ1l6bld4cEdWOHJWNWJ3blkzczBmYTB2RDRWZVZNaGNfQS1FdkthV3NSVVBScWJ0emh0V3B2bUdZNHFSd2lndmpJdG9uQQ?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T21:36:27+00:00",
+      "source": "Forex Factory",
+      "summary": "",
+      "title": "Inflation worries driving BoC and Fed interest rate hikes"
     },
     {
       "category": "crypto",
@@ -2170,19 +2196,6 @@
       "source": "Investing.com",
       "summary": "",
       "title": "Philippine CPI eases more than expected in Nov, at lower end of c.bank range"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "45686af118c080a82cf9cfbe",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW93N3hYNnNabWJXanBvMDM3ajQ5MGk0UDdqOVllQTJqTU44blVNaGd0bjV2cWQyaU1fUDBmZVB6cl9sRFlvR0IwSkZ5QVFuQmdDNHVfS3Jjc1BPbU1ueFRreXRJX0VNVlVSUWdBOXZrNTZkeTBTTVhzXzBlMldDT3FCeUxVUWNiQ2FqVTZ2MzFuSVpOUmxhdEl5dHQyWkxSMTJqSHcxSVRXUEtqZlhiVQ?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T03:33:45+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "China’s MiniMax surges after release of new M4 AI model"
     }
   ],
   "ff_cache": {
@@ -2837,6 +2850,7 @@
     "5a66837612657c61994c605e": "2026-12-01T15:45:28.388697+00:00",
     "5aec66a9a981342cc81353d5": "2026-12-05T02:00:39.235092+00:00",
     "5b622353e1ff2286c3ea3744": "2026-12-01T21:30:37.635129+00:00",
+    "5b661a29ed0a01d1f0d31737": "2026-12-05T09:45:36.727633+00:00",
     "5bc20e25cf434fe065d5b2dd": "2026-12-03T18:00:42.910670+00:00",
     "5c0f6bf87028dfdfcf1fc78e": "2026-12-05T03:45:26.900190+00:00",
     "5c18130b7b5ed3dcd494b595": "2026-12-03T08:45:29.127754+00:00",
@@ -3022,6 +3036,7 @@
     "92a45ed070602f65a39e70a4": "2026-11-30T03:00:50.705907+00:00",
     "92ed222f8e6d917b22d4cb40": "2026-11-28T12:30:12.941285+00:00",
     "93cd0f00e8e11635c4da5884": "2026-12-03T05:45:35.136748+00:00",
+    "93ef00e1da86cac737df9b21": "2026-12-05T09:45:36.727633+00:00",
     "94577ac429b321c88505aea1": "2026-11-30T11:00:46.457257+00:00",
     "9473f733caeba4ca519da64a": "2026-11-30T12:45:31.672051+00:00",
     "94bdc651dfaf845d295dd639": "2026-12-04T10:15:28.943955+00:00",
@@ -3399,6 +3414,7 @@
     "0031cf0ace3eed1e": "2026-12-04T17:00:44.918775+00:00",
     "0049eab075989ccc": "2026-12-01T13:30:37.168935+00:00",
     "00739267c3ee60a0": "2026-11-30T20:45:25.265225+00:00",
+    "007cc5b9c15cc0bc": "2026-12-05T09:45:36.727633+00:00",
     "00c4d8eb247b7378": "2026-12-01T10:15:28.825794+00:00",
     "01196473b7cda375": "2026-12-04T15:45:32.155606+00:00",
     "019a46beb5a816c8": "2026-12-01T16:15:28.777623+00:00",
@@ -3948,6 +3964,7 @@
     "a9b82e70ef9713ea": "2026-12-04T04:30:36.179362+00:00",
     "a9c004821e0134b4": "2026-12-04T19:30:36.489426+00:00",
     "a9c80947c7d7c68a": "2026-12-02T00:30:37.781689+00:00",
+    "aa0b9ec5044a3a03": "2026-12-05T09:45:36.727633+00:00",
     "aa46b1fb60b41da6": "2026-12-01T15:00:46.154528+00:00",
     "aa57d505039302ca": "2026-11-28T12:30:12.941285+00:00",
     "aa626c9ed8348e03": "2026-12-01T00:45:27.666272+00:00",
