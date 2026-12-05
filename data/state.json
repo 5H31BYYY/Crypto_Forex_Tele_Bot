@@ -612,6 +612,19 @@
       "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion"
     },
     {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "409280f66e8eb0ab6b405f18",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUtYZjdjRlBLYlk3dlFfOFhNLUJpR3pHSUZBRzhITnJHeHF5MDRqSzVxdFhGQVowTUMyWW5jbDAwWGxneEVISHF5blRMdThXMkdWdmRtYm1KdXJTT0FiU29GcDloNzZ4aFkxbU5IRGhROXlQYjdlTEpfb290YmlQbEc3WXRsV0poTl8tRVNoNFZ1Q1pISGVUQ1ZrR1c1b2Jmd2I0?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T19:07:22+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Arthur Hayes on why an AI crash will spark the next crypto bull market"
+    },
+    {
       "category": "forex",
       "currency": "",
       "forecast": "",
@@ -1468,19 +1481,6 @@
       "source": "The Block",
       "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
       "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "0c138615ed75ea6e8ad3e003",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVN6alVGcUdvbzBkZTRxYnFLVHlvbGlrY24xRk5wWmxnVVQ2cjAydTV1VmVRTWxtV09Tb09BRm5YZTg1VlRJUnVsTlZ6RmJJTGhYbzVDdV9HWnpqZzVhbzBfZVlTMlhBNFctd3BSR3hLVlFQbzV1SG43Nkk0QjZmMFZkYnhhZWEtNTlBWDhGdS1oOVhBdXdFQ21jcHBRNU96bWlmTS1xWC1ZeEFsaDVQVkNkVVZuVnZYWU5tX2Y5RGFldUVBYnBlWjhSVnNMLWFTWWVkcnh3?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T11:20:46+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift"
     }
   ],
   "ff_cache": {
@@ -2046,6 +2046,7 @@
     "3ee46e623f923eae7322b8ca": "2026-12-02T13:15:33.651076+00:00",
     "3f5765d7ee69f049e133518a": "2026-12-05T06:00:42.184217+00:00",
     "3f9377c60ed86526020a1b49": "2026-12-02T21:00:45.967400+00:00",
+    "409280f66e8eb0ab6b405f18": "2026-12-05T17:30:34.215781+00:00",
     "4098edf0b1a587eb37e04fae": "2026-12-03T16:15:28.513763+00:00",
     "4149cff038710da0c5e5cf16": "2026-12-01T19:15:30.871091+00:00",
     "4160f6f3ae4dfaed7e9f8bc5": "2026-12-04T22:00:53.402467+00:00",
@@ -2091,7 +2092,6 @@
     "4d963e2c63524b247ec4dc17": "2026-12-03T14:00:45.988658+00:00",
     "4db075ade7a1dc531e9e04e3": "2026-12-04T13:45:27.220427+00:00",
     "4f4b0069e5925daf937cc76e": "2026-12-04T10:30:37.828310+00:00",
-    "4fea9cd505519744dabceb4c": "2026-11-28T17:30:32.728752+00:00",
     "50060c9ddb55130747ccf5b6": "2026-12-02T17:30:34.920830+00:00",
     "504ebb5a5bfd4f192c636bfc": "2026-11-30T20:30:34.293920+00:00",
     "50a1d45c1b49675367b1e862": "2026-12-04T18:00:38.898090+00:00",
@@ -3039,6 +3039,7 @@
     "73738340cc727067": "2026-12-01T11:30:45.917765+00:00",
     "738260ecaf19a517": "2026-12-04T12:00:45.808298+00:00",
     "7384bfb6de144418": "2026-11-30T10:30:38.109947+00:00",
+    "7399ef07cd0cf6b4": "2026-12-05T17:30:34.215781+00:00",
     "7515f06ad3bc9267": "2026-11-29T23:15:28.458983+00:00",
     "75c027ddf2dff206": "2026-12-05T00:00:43.496982+00:00",
     "76514b2fd61e1d75": "2026-12-03T16:15:28.513763+00:00",
@@ -3223,7 +3224,6 @@
     "ac38e456337692e7": "2026-11-30T23:15:26.487449+00:00",
     "ac8978937eb11b9f": "2026-12-04T07:00:48.799112+00:00",
     "accc9abd07195680": "2026-12-01T22:30:36.537856+00:00",
-    "ad101f5d0ce53a6c": "2026-11-28T17:30:32.728752+00:00",
     "ad73cb876c61abc4": "2026-12-01T15:45:28.388697+00:00",
     "ad94b71abe39204b": "2026-12-04T01:15:27.636506+00:00",
     "ae450514bc5f5786": "2026-12-01T12:45:29.496293+00:00",
