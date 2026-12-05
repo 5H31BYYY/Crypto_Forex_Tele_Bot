@@ -1403,58 +1403,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "ECB's Nagel: Inflation is too high"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "c5b857c02d5c7fe6338d7023",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWhLN2s4RTE3SzZ4VEJEeXlaakZFeXFTUTNwNUJFUlRhRGZ1THA0Vm5fNTk1VGRQWlhRbmcyQTRTa3R5NHo4QnJkSnR4U3RBemNsd0lfYmRReEVBZGQwS2NBdHRwZi1OWVZWUG9HN0w4M3ZJZF9hZ1J6Z3c4aUpNRGp3VGVRY0drMm11alEtcmttbmQtYWppRTdCZkExMHRiakRTb0pWRHgzcWxTTzV1S0FQZTM?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T13:37:04+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "50a1d45c1b49675367b1e862",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjFnbFJ6M2VaUDdBVmM0RExfMmNwbWVmZXRZZ0d4R1VXbENwSWJhWHNwQ192b2FiYXcyVV9Ba3FOMHlhSlVzM2laeTVLYm9zNXhfSVFHY2J1b1VHN1dXTjlfbzJqU3RGT3JXSFY3WUhhTS1Kc0Jqa3ZDOGs3NjhMSnFQNnVqUnVMUG5nUkxMQ0ZLYUNSalhjeGxrX3dXZUhxbzBvOEZmXzRxeDU0ek5oTA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T13:36:52+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Wider Russian Urals discounts fail to stem India's Saudi oil buying"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "45ac4335b331e0c77a2bcb00",
-      "link": "https://www.investing.com/news/economic-indicators/us-payrolls-unexpectedly-drop-in-november-5067412",
-      "previous": "",
-      "published_at": "2026-12-04T13:34:32+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "U.S. payrolls unexpectedly drop in November"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "2c60946b491a1fc561132395",
-      "link": "https://www.investing.com/news/economic-indicators/us-nonfarm-payrolls-unexpectedly-decline-missing-forecasts-93CH-5067402",
-      "previous": "",
-      "published_at": "2026-12-04T13:32:08+00:00",
-      "source": "Investing.com",
-      "summary": "",
-      "title": "U.S. Nonfarm Payrolls Unexpectedly Decline, Missing Forecasts"
     }
   ],
   "ff_cache": {
@@ -1785,7 +1733,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T18:45:30.213923+00:00"
+    "fetched_at": "2026-12-05T19:45:34.455782+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
