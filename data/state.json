@@ -586,6 +586,19 @@
       "title": "Canadian dollar notches weekly gain as jobs data supports rate hike bets"
     },
     {
+      "category": "forex",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
+      "item_id": "ef5993252abc1db8ed594c35",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVlhaFZtYUpTbUtUSUIxUXJIX0VGTHlIY3dtaVNIbEFMak5mNkstSjkwYW40UklaREg0R19fME4zR0VMMHZSajVKR0JEcXJxUXdXcGFWVFJhZU5xa3o3UnozeUZvS0xiX2hISHNBZmRHUzFnNFpFcnQ3Ni1GVmVtUmh1RGdHQnBnamdoYUxIRkdrRE1DSUU3ZmlOcm15aU9hV0RYNUFIRnk?oc=5",
+      "previous": "",
+      "published_at": "2026-12-04T21:47:05+00:00",
+      "source": "Reuters",
+      "summary": "",
+      "title": "TSX notches second straight weekly gain as gold climbs"
+    },
+    {
       "category": "crypto",
       "currency": "",
       "forecast": "",
@@ -1299,45 +1312,6 @@
       "source": "Reuters",
       "summary": "",
       "title": "US economy unexpectedly loses jobs in November; unemployment rate falls to 4.0%"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "5735508517a218e30d6384ed",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T14:45:32+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "Fed seen sticking to rate hike next week"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9cec4452c9b0a4bd120d9eb1",
-      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQR3FRVHJiZVFkWVkxSnZ4b281QTJEQ2Vya3BRNlItbWpxeUdkUnFOWFFWS3pTOXVyVF9vWFM0anY2SW1OajlsckpJaG5ZazM4X2xQY2FRR3J0Q09TTzhYSWRwQUVqMlZyNE54UkR4SW5BV1doTWVRMDA4YnctbEl3TUtOUUJVX3hVNzdvQXBvbHZ5ZC12WTBfUFhjR3N1ejZaWWVSSFhSVE4xZl9DanVMOEJEVkM3MVZCdm9jNkRPYzNEZm5XX3FpT2poT2Q2aHcwU2h2RUlZNmtMQnE2OHFFMy1qOFZEYlJOMDk4aHE0RS1IZzV1R3JOTGYtRTFMRi1HRHF2M0JkdktnamkwRjhTV0ZmQ3RkbXppMG1UVUh4Nm1vZmU0OXU4VUMzSEtkclJHT29qTERLN2FZZkFtZDFlOW1xZHZadnp0S3BJZG1JVE5oYjRybEU5VmJhNmtiTmRFU1UyNDF1ZWFsX3JZeW16TlNXelZ6SDJWcWJPUU9ZVWtzSGdKZHItOC1yRzRmb3Nkc3lhV25STEQzaUZVZE5YRlhpNmJFNzRTeGNvbGxEaGNMaTF0ZVZrajA0WEE5ZWFOMjRhcFlPX05qRnpybEV3MFczYVg3TWlQVXBZMw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T14:42:00+00:00",
-      "source": "CoinDesk",
-      "summary": "",
-      "title": "CoinDesk Chart Builder"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "42cf917966c96614b1f22109",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcE4tR29PNDVLaXhuWGFrRU5QdzgwOTlQXzRNOXdObzd1TjJBZlRuXzFyZHJ5ZWNvd0doZ3kxZGZKaTdHblFpMmZYN3ctUWFMWmI2MFFRVXdkRTRvYW83bTlwMVFHdVd1cU1GTFkta1AwVGpjY25aOGRuSXlFcWlOV25laGZHdnVoNG5qU0hMN3Rzb2F5cHpacGlHRGw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T14:33:18+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "VIEW Soft November jobs report complicates Fed math"
     }
   ],
   "ff_cache": {
@@ -1668,7 +1642,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T19:45:34.455782+00:00"
+    "fetched_at": "2026-12-05T20:45:35.034191+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
@@ -1735,7 +1709,6 @@
     "12fbf3d3c71216b2e4e68c7e": "2026-12-04T04:30:36.179362+00:00",
     "130c6f79fbb436644bb21ab1": "2026-12-03T18:15:47.424465+00:00",
     "1351908be892a14fe01a6266": "2026-11-30T15:00:53.296621+00:00",
-    "136705e463d0c34daad18f33": "2026-11-28T20:45:25.210007+00:00",
     "1386d27d48e566c1052e5418": "2026-12-01T19:45:27.913256+00:00",
     "1393654f16c51c7ea26f0ddf": "2026-12-03T20:30:37.221107+00:00",
     "13debab610296ce3dd4f96ca": "2026-12-02T21:30:35.646530+00:00",
@@ -2479,6 +2452,7 @@
     "ed41c7fc35ae93b014dd33b2": "2026-12-02T14:00:42.152662+00:00",
     "ed4403ac6e0fd29bea861d98": "2026-12-01T00:00:49.323613+00:00",
     "edc11e3ce3e0596054c5029f": "2026-12-02T08:15:29.351578+00:00",
+    "ef5993252abc1db8ed594c35": "2026-12-05T20:45:35.034191+00:00",
     "ef6db76fed0f87c9f7317815": "2026-12-04T04:00:41.501298+00:00",
     "f0536f5c2722b50335271cdc": "2026-11-30T18:15:26.502579+00:00",
     "f0a0ad9338bbf9777911aca6": "2026-12-01T05:00:40.769622+00:00",
@@ -3072,6 +3046,7 @@
     "a6d75e3e60c22260": "2026-12-03T14:00:45.988658+00:00",
     "a6e9a9e6a26f0c44": "2026-12-04T20:45:29.337957+00:00",
     "a76652bd424c212e": "2026-12-04T08:00:43.243256+00:00",
+    "a79f4f646be59812": "2026-12-05T20:45:35.034191+00:00",
     "a7c4cfe060664e2a": "2026-12-03T10:15:30.239394+00:00",
     "a8bbd3e2bff1c967": "2026-12-03T12:30:37.317521+00:00",
     "a8d115df648671ae": "2026-12-03T15:45:40.404144+00:00",
@@ -3269,7 +3244,6 @@
     "de4320483ba4e500": "2026-12-03T12:00:41.804082+00:00",
     "dec878a274a06cef": "2026-12-03T16:15:28.513763+00:00",
     "dfd77f2803bc1b53": "2026-12-04T16:00:40.371199+00:00",
-    "dff29f0845291c1a": "2026-11-28T20:45:25.210007+00:00",
     "e01e6d2d9deee13d": "2026-11-30T07:45:32.824522+00:00",
     "e0e23ddde809ee48": "2026-11-30T07:00:41.994938+00:00",
     "e1597ebca8e64bbf": "2026-12-04T02:30:33.624837+00:00",
