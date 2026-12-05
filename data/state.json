@@ -2131,32 +2131,6 @@
       "source": "CoinDesk",
       "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
       "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning"
-    },
-    {
-      "category": "crypto",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "658b0019a9ea2a0dabfb926f",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tb3J0RUxpdEVvS2Y4dUVlLXlmY1J0Q2FYMVljclNpdFhscC1NeTBtM3l3cWlLazkyMW8wOVNSZ0FOTHpnd2pFdHdHcEdKQ0dwUVQ2WkVLSGNPZW8taU03azlXaHJtb25xMktmcA?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T04:37:36+00:00",
-      "source": "Reuters",
-      "summary": "",
-      "title": "21Shares Bitcoin Gold ETP (BOLD.DE) | Stock Price & Latest News"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "79acfebf329448f0c168cf7e",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRE9odkhqTkhtQnBnbFJaUGhLS21QU1FkN3JwV0c3dVpYWDRYTm5ibWthbjdrTTR2U0otaFNySnhWNzhFdHkyZVlSZkdzMW9KbXlLRlJPdFA0Y1BUVWFMWW41MWp1Q1Q5Uzg4WUJjLWxuQzJYOHlvU0h0YXIzN2FCcF9LNUxNdlJUMkZKNnpB0gGTAUFVX3lxTFBpNGFfVXNWYklPZURwNmdRRjF5WENTbmNPWmhKYVoyS05ueU52NFRzeW1MOEM3VURxZG91S2lvbFF0QkZQMnphQTF6NHIwalhfSE9icTlzMEdJM0RIa0hUY2wyUkZqNDVmUE1SUVo5T0VlaTR6eDRxLUt5Uzk0YUliN3kxcGNBbFhwd3EwOU5kN3dsZw?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T04:33:21+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "India Central Bank Raises Key Rate By 50bps To 6%; Est. 5.75%"
     }
   ],
   "ff_cache": {
@@ -2487,7 +2461,7 @@
         "title": "Prelim UoM Inflation Expectations"
       }
     ],
-    "fetched_at": "2026-12-05T09:30:43.640438+00:00"
+    "fetched_at": "2026-12-05T10:45:30.967063+00:00"
   },
   "last_digest_date": "2026-12-05",
   "seen_ids": {
