@@ -5,6 +5,19 @@
       "currency": "",
       "forecast": "",
       "impact": "",
+      "item_id": "83f7ece0e3ca3cac465ff045",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcF83Z0NTamZ1THY5THJNLW9jTHhYYTg2NmJmQS1SODhoMEU5elk0X1JISUNLSlBOalZubHp4Ml8tcndXby1NSTNQQTIyUzRRZTUzNjBFSVU5YWt6d1BHMEtSQnA1TVU5aEVzRU8zTHhoMDJTTVJYSDRRWUJIYUtDdDZKRDQ3d1NlWFRRc2lYYnpSVGFfbEx1N2FaYVVpTHR2YWhDTE01dnRxYmtUS29SR285OGF1Z2I1Q2dVdXRQNA?oc=5",
+      "previous": "",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source": "CoinDesk",
+      "summary": "",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto"
+    },
+    {
+      "category": "crypto",
+      "currency": "",
+      "forecast": "",
+      "impact": "",
       "item_id": "a33b05b25fc28625df3041f3",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
       "previous": "",
@@ -2183,19 +2196,6 @@
       "source": "Forex Factory",
       "summary": "",
       "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
-    },
-    {
-      "category": "forex",
-      "currency": "",
-      "forecast": "",
-      "impact": "",
-      "item_id": "9a1cfeefa88fbcf793caedbf",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcURLbXR3TlgyRW9heDdGUDNrb0dSbU9PWlNUcTY5UFdWYjNEQlFvb09oTkVGUHdZeGpyczRyNlNod2xKSkFYaFViQTBBNWxzb003SW1sRGU4SUo1U05mU1dzZlFCclN1QWR6c01YS19XTHh1M2JIVThmWnl6bTNXdkVJd3BTSEZoUlBoWS1hcUtOa09uWmxTZl9vRDd3UdIBowFBVV95cUxNUEFibjRNVHRTNWtueHNQWlpEZDc3S3F0a2ZBd0ZwelZ2ZkUtRE9FYW5iWXRhNHg3NllxS05lRHl5VlNPZEZzLVVheXlYM1BSamwyeUFpUTM4eG5LUDJ0bnZjdTNhQ0J5dXh0a3VKcGlHQm1oakNtb1AwQ1J3TjFYZjNPOERnYjJ6ZHN5Q2ExdHB4UFlVRVJRMnJIeUt3T3U4elpv?oc=5",
-      "previous": "",
-      "published_at": "2026-12-04T03:07:34+00:00",
-      "source": "Forex Factory",
-      "summary": "",
-      "title": "BoJ Deputy Governor Himino: Previous monetary easing and government actions boosted economy, supported modest wage and inflation gains"
     }
   ],
   "ff_cache": {
@@ -2983,6 +2983,7 @@
     "8329582064e2151b84dd67bc": "2026-12-01T08:45:29.862645+00:00",
     "836448bcf3d9eec37c8850c7": "2026-12-03T05:45:35.136748+00:00",
     "839b9cee031e8b720ed11817": "2026-12-04T04:45:31.350020+00:00",
+    "83f7ece0e3ca3cac465ff045": "2026-12-05T09:10:40.939829+00:00",
     "840dd4664dfe73fa3f15a8a4": "2026-11-28T12:31:20.350160+00:00",
     "8467e968c47d600db98d26eb": "2026-11-30T08:00:41.126944+00:00",
     "84aa0caff9e9d0e3f603fad8": "2026-12-04T12:30:36.909628+00:00",
@@ -3481,6 +3482,7 @@
     "193f1b016311941a": "2026-12-05T01:45:25.298819+00:00",
     "1962f0a950be3fa6": "2026-12-04T10:30:37.828310+00:00",
     "1973c44082fe6090": "2026-12-04T22:00:53.402467+00:00",
+    "19d09f45b7f595a6": "2026-12-05T09:10:40.939829+00:00",
     "1a3cc743192b0cfe": "2026-12-02T16:15:38.599835+00:00",
     "1aaa96cd3c129791": "2026-12-01T06:30:36.011740+00:00",
     "1aebc105ae649d63": "2026-11-28T12:30:12.941285+00:00",
